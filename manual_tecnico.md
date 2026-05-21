@@ -16,6 +16,24 @@
 
 ---
 
+## Indicaciones de la Actividad
+Dado el caso de uso asignado en clase y siguiendo una metodología de diseño de ontologías realiza un reporte que incluya:
+* **a.** Introducción
+* **b.** Escenario
+* **c.** Preguntas de competencia, mínimo 5 preguntas.
+* **d.** Descripción de clases, jerarquía de clases
+* **e.** Propiedades de dato
+* **f.** Propiedades de objeto
+* **g.** Instancias, mínimo 5, que incluya información de las propiedades
+* **h.** Diagrama de la ontología
+* **i.** Consultas en SPARQL que permitan responder las preguntas de competencia, con impresión de pantalla de la salida.
+* **j.** Conclusiones
+* **k.** Referencias
+
+*2. Anexa estas indicaciones como primera hoja del reporte.*
+
+---
+
 # Manual Técnico: DBLP OntoSystem
 
 ## 1. Introducción

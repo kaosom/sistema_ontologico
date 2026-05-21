@@ -93,13 +93,39 @@ Cada vez que el backend recibe una modificación en los registros mediante los e
    ```
 3. El frontend estará disponible en `http://localhost:5173` y el servidor API correrá en `http://localhost:4000`.
 
+## 7. Manual de Usuario (Funcionalidad del Sistema)
+
+### 7.1. Introducción al Uso de la Interfaz
+La interfaz de **DBLP OntoSystem** está diseñada para gestionar dinámicamente las publicaciones del repositorio y realizar validaciones semánticas en tiempo real.
+
+### 7.2. Gestión de Publicaciones (Altas, Bajas y Cambios)
+En la sección principal (pestaña **"Publicaciones"**), el usuario puede interactuar con el listado de publicaciones científicas registradas:
+
+* **Alta (Registrar una Nueva Publicación)**:
+  1. Presione el botón **"Nueva Publicación"** situado en la esquina superior derecha.
+  2. Seleccione el tipo de publicación: **Artículo de Revista (Journal)** o **Artículo de Congreso (Conference)**.
+  3. Rellene los campos obligatorios (*Clave DBLP*, *Título*, *Autores* separados por comas, *Revista/Conferencia*, *Año*, *Volumen* y *Páginas*).
+  4. Haga clic en **"Guardar Cambios"** para inyectar automáticamente el registro en la ontología `library.owl`.
+* **Cambio (Modificar una Publicación)**:
+  1. Localice la publicación en la tabla y haga clic en el icono de **lápiz** (Editar).
+  2. Modifique los campos necesarios en el formulario y presione **"Guardar Cambios"**.
+* **Baja (Eliminar una Publicación)**:
+  1. Haga clic en el icono de la **papelera de reciclaje** (Eliminar) en la fila de la publicación correspondiente.
+  2. Confirme la eliminación en la advertencia de diálogo del navegador para actualizar la base de conocimientos.
+
+### 7.3. Consultas y Reportes (Pestaña "Ontología & SPARQL")
+El laboratorio semántico permite realizar auditorías al modelo mediante:
+* **Módulos Estadísticos**: Despliegue de métricas en tiempo real (Publicaciones totales, Autores únicos y Venues de publicación) extraídas del procesamiento ontológico.
+* **Consultas SPARQL**: Selección y ejecución interactiva de las Preguntas de Competencia (PC1 a PC7) para listar las relaciones de autores, coautores y años mediante consultas de grafos.
+* **Exportar OWL**: Botón **"Descargar OWL"** para obtener el archivo `library.owl` con los últimos cambios y poder visualizar el diagrama de clases e individuos en herramientas como **Protégé**.
+
 ---
 
-## 7. Conclusiones
+## 8. Conclusiones
 
 La implementación de DBLP OntoSystem demuestra la viabilidad de utilizar ingeniería semántica para resolver problemas de estructuración y consulta de información científica. Mediante la automatización del flujo de traducción desde almacenes estructurados planos (JSON) a grafos formales (OWL/XML), se dota al repositorio institucional de una estructura lista para análisis automatizados, inferencia y web de datos, garantizando una administración escalable de la producción científica.
 
-## 8. Bibliografía
+## 9. Bibliografía
 
 * Antoniou, G., & van Harmelen, F. (2004). *A Semantic Web Primer*. MIT Press.
 * Noy, N. F., & McGuinness, D. L. (2001). *Ontology Development 101: A Guide to Creating Your First Ontology*.

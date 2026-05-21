@@ -130,17 +130,18 @@ A continuación se detallan las propiedades de dato utilizadas en el modelo onto
 \caption{Propiedades de dato (Datatype Properties)}
 \label{tab:datatype_properties}
 \centering
-\footnotesize
-\begin{tabular}{lp{3.1cm}p{1.9cm}p{1.4cm}}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lp{2.8cm}p{1.9cm}p{1.4cm}}
 \hline
 \textbf{Propiedad} & \textbf{Descripción} & \textbf{Dominio} & \textbf{Rango} \\
 \hline
 \textbf{titulo} & Asigna la cadena de texto con el título original de la obra. & \texttt{Publicacion} & \texttt{xsd:string} \\
 \textbf{año} & Almacena el número entero con el año de publicación original. & \texttt{Publicacion} & \texttt{xsd:integer} \\
-\textbf{volumen} & Detalla el identificador de volumen y número para revistas. & \texttt{ArticuloJournal} & \texttt{xsd:string} \\
+\textbf{volumen} & Detalla el identificador de volumen y número para revistas. & \texttt{Articulo}\newline\texttt{Journal} & \texttt{xsd:string} \\
 \textbf{paginas} & Indica el rango de páginas del artículo en el foro. & \texttt{Publicacion} & \texttt{xsd:string} \\
 \textbf{clave} & Cadena de texto con el identificador único DBLP de la obra. & \texttt{Publicacion} & \texttt{xsd:string} \\
-\textbf{nombre} & Almacena el nombre de los autores o foros editoriales. & \texttt{Autor} $\cup$ \texttt{RevistaConferencia} & \texttt{xsd:string} \\
+\textbf{nombre} & Almacena el nombre de los autores o foros editoriales. & \texttt{Autor} $\cup$\newline\texttt{Revista}\newline\texttt{Conferencia} & \texttt{xsd:string} \\
 \hline
 \end{tabular}
 \end{table}
@@ -152,13 +153,14 @@ Las propiedades de objeto definen las relaciones semánticas dirigidas entre las
 \caption{Propiedades de objeto (Object Properties)}
 \label{tab:object_properties}
 \centering
-\footnotesize
-\begin{tabular}{lp{3.1cm}p{1.9cm}p{1.4cm}}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lp{2.8cm}p{1.9cm}p{1.4cm}}
 \hline
 \textbf{Propiedad} & \textbf{Descripción} & \textbf{Dominio} & \textbf{Rango} \\
 \hline
 \textbf{tieneAutor} & Vincula a una publicación con uno o más autores. & \texttt{Publicacion} & \texttt{Autor} \\
-\textbf{publicadoEn} & Asocia una publicación con el foro editorial correspondiente. & \texttt{Publicacion} & \texttt{RevistaConferencia} \\
+\textbf{publicadoEn} & Asocia una publicación con el foro editorial correspondiente. & \texttt{Publicacion} & \texttt{Revista}\newline\texttt{Conferencia} \\
 \hline
 \end{tabular}
 \end{table}

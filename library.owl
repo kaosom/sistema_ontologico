@@ -1,0 +1,469 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ontologies/dblp#"
+     xml:base="http://www.semanticweb.org/ontologies/dblp"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ontologies/dblp"/>
+
+    <!-- Classes -->
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+
+    <!-- Datatype Properties -->
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#titulo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#año">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#volumen">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#paginas">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#clave">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#nombre">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+                    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+    <!-- Object Properties -->
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#tieneAutor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ontologies/dblp#publicadoEn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/dblp#Publicacion"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+    </owl:ObjectProperty>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_cys_SanchezV26">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Comparative Analysis of Machine Learning and Deep Learning Models for Harassment and Discrimination Detection in Text</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</año>
+        <volumen>30(1)</volumen>
+        <clave>journals_cys_SanchezV26</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ComputacinySistemasCyS"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_ijcopi_SanchezV26">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Evaluation of GRU with Attention and DistilBERT in Text Classification Tasks</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</año>
+        <volumen>17(2)</volumen>
+        <paginas>55-61</paginas>
+        <clave>journals_ijcopi_SanchezV26</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_cys_GonzalezVG25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Detection of Depression Using Depression Indicators</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <volumen>29(1)</volumen>
+        <paginas>135-143</paginas>
+        <clave>journals_cys_GonzalezVG25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ComputacinySistemasCyS"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#ErickBarriosGonzlez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MelizaContrerasGonzlez"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_cys_GomezVC25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Applied Unsupervised Learning for Pattern Recognition of Depression cases within a Young Adult Population</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <volumen>29(1)</volumen>
+        <paginas>241-251</paginas>
+        <clave>journals_cys_GomezVC25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ComputacinySistemasCyS"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#OctavioMendozaGmez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MelizaContreras"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_ijcopi_SanchezV25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Detection of Cyberbullying Using Bernoulli Restricted Boltzmann Machine and Multilayer Perceptron Neural Networks</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <volumen>16(4)</volumen>
+        <paginas>497-504</paginas>
+        <clave>journals_ijcopi_SanchezV25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_ijcopi_HidalgoVG25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Four Supervised Models for Identifying Suicide Indicators in Text Data</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <volumen>16(4)</volumen>
+        <paginas>505-514</paginas>
+        <clave>journals_ijcopi_HidalgoVG25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#RicardoUlisesCaballeroHidalgo"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MelizaContrerasGonzlez"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_rcs_Acosta-RuizVR25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Impact of Combined Attacks on Spam Detection: Targeted Poisoning and Backdoors</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <volumen>154(10)</volumen>
+        <paginas>17-30</paginas>
+        <clave>journals_rcs_Acosta-RuizVR25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ResComputSci"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#SamanthaAcostaRuiz"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JosAlejandroReyesOrtz"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_mcpr2_GonzalezVM25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>Synthetic Corpus of Emotions for Detection of Depression in Social Networks</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <paginas>133-143</paginas>
+        <clave>conf_mcpr2_GonzalezVM25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#MCPR"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#ErickBarriosGonzlez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MaraTeresaTorrijosMuoz"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_mcpr2_SanchezV25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>Multi-label Classification of Texts on Harassment and Discrimination with Neural Networks</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <paginas>165-174</paginas>
+        <clave>conf_mcpr2_SanchezV25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#MCPR"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_sepln_SanchezVR25">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>Place Classification and Sentiment Analysis in Reviews of Mexican Magical Towns Using LSTM Networks</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</año>
+        <clave>conf_sepln_SanchezVR25</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IberLEFSEPLN"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JosAlejandroReyesOrtz"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_mcpr2_GomezVG24">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>Detection of Depression Symptoms Through Unsupervised Learning</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</año>
+        <paginas>223-232</paginas>
+        <clave>conf_mcpr2_GomezVG24</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#MCPR"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#OctavioMendozaGmez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MelizaContrerasGonzlez"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_sepln_GonzalezV24">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>BUAP_01 at MentalRiskES 2024: Detection of Depression and Anxiety Using Features Based on Tagging</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</año>
+        <clave>conf_sepln_GonzalezV24</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IberLEFSEPLN"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#ErickBarriosGonzlez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_sepln_SanchezV24">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>Named Entity Recognition in Scientific Texts Using Long Short-Term Memory Networks</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</año>
+        <clave>conf_sepln_SanchezV24</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IberLEFSEPLN"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_ijcopi_LunaVL23">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>A Novel Method for Counting Independent Sets in a Grid Graph</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</año>
+        <volumen>14(1)</volumen>
+        <paginas>11-18</paginas>
+        <clave>journals_ijcopi_LunaVL23</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#GuillermoDeItaLuna"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MaraBeatrzBernbeLoranca"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_ijcopi_GonzalezVRFL23">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Exploring BERT-Based Pretrained Models for Polarity Analysis of Tweets in Spanish</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</año>
+        <volumen>14(1)</volumen>
+        <paginas>27-38</paginas>
+        <clave>journals_ijcopi_GonzalezVRFL23</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#ErickBarriosGonzlez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JosAlejandroReyesOrtz"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#FernandoZacarasFlores"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#PedroBelloLpez"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_ijcopi_VidalC23">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Detection of Risk Factors for Diabetes Mellitus with Machine Learning</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</año>
+        <volumen>14(1)</volumen>
+        <paginas>66-75</paginas>
+        <clave>journals_ijcopi_VidalC23</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JuanManuelCancinoGordillo"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_ijcopi_VasconcellosV23">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Improving Prediction of Polarity in Tourism Domain using Convolutional Neural Network</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</año>
+        <volumen>14(3)</volumen>
+        <paginas>53-60</paginas>
+        <clave>journals_ijcopi_VasconcellosV23</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MarcosALeivaVasconcellos"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_cys_SanchezVR22">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>A Behavior Analysis of the Impact of Semantic Relationships on Topic Discovery</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</año>
+        <volumen>26(1)</volumen>
+        <clave>journals_cys_SanchezVR22</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ComputacinySistemas"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JosAlejandroReyesOrtz"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_rcs_VasconcellosV22">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Prediction of the Polarity of Opinions in the Domain of Tourism through Machine Learning</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</año>
+        <volumen>151(12)</volumen>
+        <paginas>101-110</paginas>
+        <clave>journals_rcs_VasconcellosV22</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ResComputSci"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MarcosALeivaVasconcellos"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_ftc_SanchezVR22">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>Topic Discovery About Economy During COVID-19 Pandemic from Spanish Tweets</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</año>
+        <paginas>521-533</paginas>
+        <clave>conf_ftc_SanchezVR22</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#FTC3"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JosAlejandroReyesOrtz"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#conf_icprai_GonzalezVLR22">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloConferencia"/>
+        <titulo>Extraction of Entities in Health Domain Documents Using Recurrent Neural Networks</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</año>
+        <paginas>395-406</paginas>
+        <clave>conf_icprai_GonzalezVLR22</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ICPRAI2"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#ErickBarriosGonzlez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#GuillermoDeItaLuna"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JosAlejandroReyesOrtz"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_biomedsem_PenaTBM21">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>An ontology network for Diabetes Mellitus in Mexico</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</año>
+        <volumen>12(1)</volumen>
+        <paginas>19</paginas>
+        <clave>journals_biomedsem_PenaTBM21</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#JBiomedSemant"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#CeciliaReyesPea"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovar"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MaricelaBravo"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#ReginaMotz"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_rcc_GonzalezVL21">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Caracterización de complejidad semántica en pasajes tipo TOEFL</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</año>
+        <volumen>22(2)</volumen>
+        <paginas>72-79</paginas>
+        <clave>journals_rcc_GonzalezVL21</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevColombdeComputacin"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MelizaContrerasGonzlez"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#GuillermoDeItaLuna"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_rcs_VidalR21">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Gestión y presentación de información de una biblioteca por medio de XML</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</año>
+        <volumen>150(7)</volumen>
+        <paginas>33-44</paginas>
+        <clave>journals_rcs_VidalR21</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ResComputSci"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#OscarEduardoGonzlezRamos"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#journals_rcs_Cancino-Gordillo21">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#ArticuloJournal"/>
+        <titulo>Clasificación de diabetes mellitus tipo ii detectando factores de riesgo en un conjunto de datos</titulo>
+        <año rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</año>
+        <volumen>150(11)</volumen>
+        <paginas>277-286</paginas>
+        <clave>journals_rcs_Cancino-Gordillo21</clave>
+        <publicadoEn rdf:resource="http://www.semanticweb.org/ontologies/dblp#ResComputSci"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#JuanManuelCancinoGordillo"/>
+        <tieneAutor rdf:resource="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#AnaLauraLezamaSnchez">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Ana Laura Lezama Sánchez</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MireyaTovarVidal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Mireya Tovar Vidal</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#ErickBarriosGonzlez">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Erick Barrios González</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MelizaContrerasGonzlez">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Meliza Contreras González</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#OctavioMendozaGmez">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Octavio Mendoza Gómez</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MelizaContreras">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Meliza Contreras</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#RicardoUlisesCaballeroHidalgo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Ricardo Ulises Caballero Hidalgo</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#SamanthaAcostaRuiz">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Samantha Acosta-Ruiz</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#JosAlejandroReyesOrtz">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>José Alejandro Reyes-Ortíz</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MaraTeresaTorrijosMuoz">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>María Teresa Torrijos Muñoz</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#GuillermoDeItaLuna">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Guillermo De Ita Luna</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MaraBeatrzBernbeLoranca">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>María Beatríz Bernábe-Loranca</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#FernandoZacarasFlores">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Fernando Zacarías Flores</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#PedroBelloLpez">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Pedro Bello López</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#JuanManuelCancinoGordillo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Juan Manuel Cancino-Gordillo</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MarcosALeivaVasconcellos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Marcos A. Leiva Vasconcellos</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#CeciliaReyesPea">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Cecilia Reyes Peña</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MireyaTovar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Mireya Tovar</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MaricelaBravo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Maricela Bravo</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#ReginaMotz">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Regina Motz</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#OscarEduardoGonzlezRamos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#Autor"/>
+        <nombre>Oscar Eduardo González Ramos</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#ComputacinySistemasCyS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>Computación y Sistemas (CyS)</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#IntJCombOptimProblInformatics">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>Int. J. Comb. Optim. Probl. Informatics</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#ResComputSci">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>Res. Comput. Sci.</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#MCPR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>MCPR</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#IberLEFSEPLN">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>IberLEF@SEPLN</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#ComputacinySistemas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>Computación y Sistemas</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#FTC3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>FTC (3)</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#ICPRAI2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>ICPRAI (2)</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#JBiomedSemant">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>J. Biomed. Semant.</nombre>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ontologies/dblp#RevColombdeComputacin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/dblp#RevistaConferencia"/>
+        <nombre>Rev. Colomb. de Computación</nombre>
+    </owl:NamedIndividual>
+</rdf:RDF>

@@ -132,14 +132,18 @@ Para validar el sistema con datos reales de la Dra. Mireya Tovar Vidal, se regis
 \end{enumerate}
 
 \subsection{Diagrama de la ontología}
+Para visualizar gráficamente la estructura jerárquica y las interconexiones del modelo, se generó un diagrama en Protégé mediante la herramienta de visualización OntoGraf (véase la Fig. \ref{fig_diagrama_ontologia}).
+
 \begin{figure}[htbp]
 \centering
-% Agregue aquí la imagen del diagrama de su ontología
-% \includegraphics[width=0.9\columnwidth]{ruta/a/su/imagen.png}
-\vspace{4cm} % Espacio provisional para la imagen
-\caption{Diagrama de la ontología generada (Mermaid).}
+\includegraphics[width=0.9\columnwidth]{diagrama_protege.png}
+\caption{Diagrama de la jerarquía de clases y relaciones de objeto generado en Protégé.}
 \label{fig_diagrama_ontologia}
 \end{figure}
+
+\subsection{Especificación del Código OWL}
+El archivo de ontología completo (\texttt{library.owl}) que define formalmente todas las clases, propiedades e individuos de este sistema ha sido publicado en el repositorio de control de versiones. Debido a su extensión y para garantizar una lectura óptima del documento, el código fuente completo en formato OWL/XML se encuentra disponible y puede consultarse directamente en el siguiente enlace de GitHub: \url{https://github.com/kaosom/sistema_ontologico/blob/main/act8_sistema/library.owl}.
+
 
 \section{Resultados}
 La validación funcional se realizó traduciendo las preguntas de competencia en consultas SPARQL ejecutadas directamente sobre el motor simulado de la aplicación, obteniendo resultados consistentes con la base de conocimiento cargada en OWL.
@@ -244,8 +248,7 @@ WHERE {
 \begin{figure}[htbp]
 \centering
 % Agregue aquí la captura de pantalla de la interfaz principal web
-% \includegraphics[width=\columnwidth]{ruta/a/su/imagen1.png}
-\vspace{4cm} % Espacio provisional para la imagen
+\includegraphics[width=\columnwidth]{imagen1.png}
 \caption{Interfaz web de gestión de publicaciones (Panel Principal).}
 \label{fig_interfaz_principal}
 \end{figure}
@@ -253,14 +256,13 @@ WHERE {
 \begin{figure}[htbp]
 \centering
 % Agregue aquí la captura de pantalla de la validación y ejecución de SPARQL
-% \includegraphics[width=\columnwidth]{ruta/a/su/imagen2.png}
-\vspace{4cm} % Espacio provisional para la imagen
+\includegraphics[width=\columnwidth]{imagen2.png}
 \caption{Ejecución de consultas SPARQL y visualización de resultados.}
 \label{fig_ejecucion_sparql}
 \end{figure}
 
 \section{Disponibilidad del Código}
-El código fuente de la aplicación, incluyendo la interfaz en React, el servidor de la API en Node.js y el archivo ontológico OWL, se encuentra disponible para su consulta y ejecución en el siguiente repositorio de GitHub: \url{https://github.com/tu-usuario/tu-repositorio-act8}.
+El código fuente de la aplicación, incluyendo la interfaz en React, el servidor de la API en Node.js y el archivo ontológico OWL, se encuentra disponible para su consulta y ejecución en el siguiente repositorio de GitHub: \url{https://github.com/kaosom/sistema_ontologico}.
 
 \section{Conclusiones}
 La transición de un esquema tradicional de inventario comercial a una ontología adaptada a los estándares académicos de indexación bibliográfica (DBLP) demuestra la versatilidad de la ingeniería ontológica para estructurar cualquier dominio del conocimiento. Mediante OWL 2, se logró una categorización limpia y una formalización robusta de la trayectoria científica de la investigadora, permitiendo un cruce rápido de coautores y venues a través de SPARQL. La sincronización automática en tiempo real del backend en NodeJS con el archivo \texttt{.owl} final garantiza que los investigadores puedan alimentar la plataforma y exportar inmediatamente el modelo consolidado para su análisis exhaustivo en razonadores externos.

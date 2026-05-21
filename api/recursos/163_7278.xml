@@ -1,0 +1,753 @@
+<?xml version="1.0"?>
+<dblpperson name="Jos&#233; Alejandro Reyes-Ort&#237;z" pid="163/7278" n="48">
+<person key="homepages/163/7278" mdate="2021-02-17">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<url>https://orcid.org/0000-0003-2111-4982</url>
+</person>
+<r><article key="journals/cys/GarciaRobledoCBR25" mdate="2025-11-01">
+<author pid="287/7592">Gabriela A. Garc&#237;a-Robledo</author>
+<author pid="90/5715">Alma-Delia Cuevas-Rasgado</author>
+<author pid="74/2315">Maricela Bravo</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Generation of Feature Vectors for Identifying Medical Entities in Spanish.</title>
+<year>2025</year>
+<volume>29</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>3</number>
+<ee>https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5002</ee>
+<url>db/journals/cys/cys29.html#GarciaRobledoCBR25</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/ijcopi/ReyesOrtizSBP25" mdate="2025-11-06">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="419/2937">Nidia K. Serafin-Rojas</author>
+<author pid="74/2315">Maricela Bravo</author>
+<author pid="419/2662">Jous&#233; Padilla-Cuevas</author>
+<title>Fine-Tuning Large Language Models and Machine Learning for Extracting Entities and Relationships in Spanish Medical Texts.</title>
+<pages>473-485</pages>
+<year>2025</year>
+<volume>16</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>4</number>
+<ee>https://ijcopi.org/ojs/article/view/575</ee>
+<url>db/journals/ijcopi/ijcopi16.html#ReyesOrtizSBP25</url>
+<stream>streams/journals/ijcopi</stream>
+</article>
+</r>
+<r><article key="journals/ijcopi/CruzMiguelRPS25" mdate="2025-11-06">
+<author pid="419/2670">Mario A. Cruz-Miguel</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="233/1170">Josu&#233; Padilla-Cuevas</author>
+<author pid="419/2603">Leonardo D. S&#225;nchez-Mart&#237;nez</author>
+<title>Measuring the Performance of Large Language Models with Hyperparameters Calibration and Machine Learning Approaches for Sentiment Analysis in Spanish Texts.</title>
+<pages>515-526</pages>
+<year>2025</year>
+<volume>16</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>4</number>
+<ee>https://ijcopi.org/ojs/article/view/574</ee>
+<url>db/journals/ijcopi/ijcopi16.html#CruzMiguelRPS25</url>
+<stream>streams/journals/ijcopi</stream>
+</article>
+</r>
+<r><article key="journals/rcs/Acosta-RuizVR25" mdate="2026-04-10">
+<author pid="432/1749">Samantha Acosta-Ruiz</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Impact of Combined Attacks on Spam Detection: Targeted Poisoning and Backdoors.</title>
+<pages>17-30</pages>
+<year>2025</year>
+<volume>154</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>10</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2025_154_10/Impact%20of%20Combined%20Attacks%20on%20Spam%20Detection_%20Targeted%20Poisoning%20and%20Backdoors.pdf</ee>
+<url>db/journals/rcs/rcs154.html#Acosta-RuizVR25</url>
+</article>
+</r>
+<r><inproceedings key="conf/sepln/SanchezVR25" mdate="2026-04-30">
+<author pid="178/7834">Ana Laura Lezama S&#225;nchez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Place Classification and Sentiment Analysis in Reviews of Mexican Magical Towns Using LSTM Networks.</title>
+<year>2025</year>
+<booktitle>IberLEF@SEPLN</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-4098/RESTMEX2025_paper21.pdf</ee>
+<crossref>conf/sepln/2025iberlef</crossref>
+<url>db/conf/sepln/iberlef2025.html#SanchezVR25</url>
+</inproceedings>
+</r>
+<r><article key="journals/ijcopi/GonzalezVRFL23" mdate="2023-03-24">
+<author pid="321/6262">Erick Barrios Gonz&#225;lez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="19/6937">Fernando Zacar&#237;as Flores</author>
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<title>Exploring BERT-Based Pretrained Models for Polarity Analysis of Tweets in Spanish.</title>
+<pages>27-38</pages>
+<year>2023</year>
+<volume>14</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>1</number>
+<ee>https://ijcopi.org/ojs/article/view/336</ee>
+<url>db/journals/ijcopi/ijcopi14.html#GonzalezVRFL23</url>
+</article>
+</r>
+<r><article key="journals/rcs/PerezSGR23" mdate="2026-04-10">
+<author pid="432/4439">C&#233;sar Eduardo Monroy P&#233;rez</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="287/7592">Gabriela A. Garc&#237;a-Robledo</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Sistema geogr&#225;fico para la representaci&#243;n de opiniones asociadas a la vacunaci&#243;n COVID-19.</title>
+<pages>5-16</pages>
+<year>2023</year>
+<volume>152</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>2</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2023_152_2/Sistema%20geografico%20para%20la%20representacion%20de%20opiniones%20asociadas%20a%20la%20vacunacion%20COVID-19.pdf</ee>
+<url>db/journals/rcs/rcs152.html#PerezSGR23</url>
+</article>
+</r>
+<r><article key="journals/rcs/Lagunes-Ramirez23" mdate="2026-04-10">
+<author pid="392/8718">Derick A. Lagunes-Ram&#237;rez</author>
+<author pid="00/6630">Gabriel Gonz&#225;lez Serna</author>
+<author pid="295/0330">Nimrod Gonz&#225;lez-Franco</author>
+<author pid="96/9839">Dante M&#250;jica-Vargas</author>
+<author pid="91/4808">Mar&#237;a-Yasm&#237;n Hern&#225;ndez-P&#233;rez</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="368/2900">Leonor Rivera-Rivera</author>
+<title>Validaci&#243;n de la escala de valencia para repositorios de im&#225;genes emocionales en poblaciones de adultos j&#243;venes mexicanos.</title>
+<pages>67-80</pages>
+<year>2023</year>
+<volume>152</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>9</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2023_152_9/Validacion%20de%20la%20escala%20de%20valencia%20para%20repositorios%20de%20imagenes%20emocionales.pdf</ee>
+<url>db/journals/rcs/rcs152.html#Lagunes-Ramirez23</url>
+</article>
+</r>
+<r><inproceedings key="conf/micai/VelazquezCanoGRGRSV23" mdate="2025-12-07">
+<author orcid="0009-0009-6812-1689" pid="368/3416">Jorge Enrique Vel&#225;zquez-Cano</author>
+<author orcid="0000-0002-1874-9402" pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</author>
+<author pid="368/2900">Leonor Rivera-Rivera</author>
+<author pid="368/2879">Nimrod Gonz&#225;les-Franco</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="36/1451">M&#225;ximo L&#243;pez S&#225;nchez</author>
+<author orcid="0000-0002-7303-3052" pid="375/2599">Blanca Dina Valenzuela Robles</author>
+<title>Method to Identify Emotions in Immersive Virtual Learning Environments Using Head and Hands Spatial Behavioral Information.</title>
+<pages>21-28</pages>
+<year>2023</year>
+<booktitle>WILE/HIS/CIAPP@MICAI</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-51940-6_3</ee>
+<crossref>conf/micai/2023w</crossref>
+<url>db/conf/micai/micai2023w.html#VelazquezCanoGRGRSV23</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/Gonzalez-Beltran22" mdate="2025-03-14">
+<author pid="57/5949">Beatriz A. Gonz&#225;lez-Beltr&#225;n</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="269/9311">Erick E. Montelongo Gonz&#225;lez</author>
+<title>Breast, Lung and Liver Cancer Classification from Structured and Unstructured Data.</title>
+<year>2022</year>
+<volume>26</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>1</number>
+<ee type="archive">https://doi.org/10.13053/cys-26-1-4167</ee>
+<ee>https://www.wikidata.org/entity/Q114598347</ee>
+<url>db/journals/cys/cys26.html#Gonzalez-Beltran22</url>
+</article>
+</r>
+<r><article key="journals/cys/SanchezVR22" mdate="2025-03-14">
+<author orcid="0000-0002-2505-5150" pid="178/7834">Ana Laura Lezama S&#225;nchez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>A Behavior Analysis of the Impact of Semantic Relationships on Topic Discovery.</title>
+<year>2022</year>
+<volume>26</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>1</number>
+<ee type="archive">https://doi.org/10.13053/cys-26-1-4160</ee>
+<url>db/journals/cys/cys26.html#SanchezVR22</url>
+</article>
+</r>
+<r><article key="journals/rcs/Gonzalez-Beltran22" mdate="2026-04-10">
+<author pid="57/5949">Beatriz A. Gonz&#225;lez-Beltr&#225;n</author>
+<author pid="393/9094">Miguel A. V&#225;zquez-Garc&#237;a</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="163/7402">Ra&#250;l Garc&#237;a-Ruiz</author>
+<title>Una revisi&#243;n de chatbots en la salud.</title>
+<pages>113-126</pages>
+<year>2022</year>
+<volume>151</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>8</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2022_151_8/Una%20revision%20de%20chatbots%20en%20la%20salud.pdf</ee>
+<url>db/journals/rcs/rcs151.html#Gonzalez-Beltran22</url>
+</article>
+</r>
+<r><inproceedings key="conf/ftc/SanchezVR22" mdate="2023-03-21">
+<author orcid="0000-0002-2505-5150" pid="178/7834">Ana Laura Lezama S&#225;nchez</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Topic Discovery About Economy During COVID-19 Pandemic from Spanish Tweets.</title>
+<pages>521-533</pages>
+<year>2022</year>
+<booktitle>FTC (3)</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-18344-7_37</ee>
+<crossref>conf/ftc/2022-3</crossref>
+<url>db/conf/ftc/ftc2022-3.html#SanchezVR22</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/icprai/GonzalezVLR22" mdate="2022-06-13">
+<author orcid="0000-0002-2077-7541" pid="321/6262">Erick Barrios Gonz&#225;lez</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Extraction of Entities in Health Domain Documents Using Recurrent Neural Networks.</title>
+<pages>395-406</pages>
+<year>2022</year>
+<booktitle>ICPRAI (2)</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-09282-4_33</ee>
+<crossref>conf/icprai/2022-2</crossref>
+<url>db/conf/icprai/icprai2022-2.html#GonzalezVLR22</url>
+</inproceedings>
+</r>
+<r><article key="journals/fi/Padilla-CuevasR21" mdate="2021-07-29">
+<author orcid="0000-0002-3156-3231" pid="233/1170">Josu&#233; Padilla-Cuevas</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author orcid="0000-0003-3493-9131" pid="74/2315">Maricela Bravo</author>
+<title>Ontology-Based Context Event Representation, Reasoning, and Enhancing in Academic Environments.</title>
+<pages>151</pages>
+<year>2021</year>
+<volume>13</volume>
+<journal>Future Internet</journal>
+<number>6</number>
+<ee type="oa">https://doi.org/10.3390/fi13060151</ee>
+<url>db/journals/fi/fi13.html#Padilla-CuevasR21</url>
+</article>
+</r>
+<r><inproceedings key="conf/micai/SanchezVR21" mdate="2021-11-03">
+<author orcid="0000-0002-2505-5150" pid="178/7834">Ana Laura Lezama S&#225;nchez</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Hypernyms-Based Topic Discovery Using LDA.</title>
+<pages>70-80</pages>
+<year>2021</year>
+<booktitle>MICAI (2)</booktitle>
+<ee>https://doi.org/10.1007/978-3-030-89820-5_6</ee>
+<crossref>conf/micai/2021-2</crossref>
+<url>db/conf/micai/micai2021-2.html#SanchezVR21</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/GonzalezRG20" mdate="2025-03-14">
+<author pid="269/9311">Erick E. Montelongo Gonz&#225;lez</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="57/5949">Beatriz A. Gonz&#225;lez-Beltr&#225;n</author>
+<title>Machine Learning Models for Cancer Type Classification with Unstructured Data.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3367</ee>
+<url>db/journals/cys/cys24.html#GonzalezRG20</url>
+</article>
+</r>
+<r><article key="journals/linguamatica/Reyes-OrtizT20" mdate="2021-02-17">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Extracci&#243;n y an&#225;lisis de las causas de suicidio a trav&#233;s de marcadores ling&#252;&#237;sticos en reportes period&#237;sticos.</title>
+<pages>67-77</pages>
+<year>2020</year>
+<volume>11</volume>
+<journal>Linguam&#225;tica</journal>
+<number>2</number>
+<ee type="oa">https://doi.org/10.21814/lm.11.2.276</ee>
+<url>db/journals/linguamatica/linguamatica11.html#Reyes-OrtizT20</url>
+</article>
+</r>
+<r><article key="journals/rcs/Garcia-RobledoG20" mdate="2023-09-08">
+<author pid="287/7592">Gabriela A. Garc&#237;a-Robledo</author>
+<author pid="57/5949">Beatriz A. Gonz&#225;lez-Beltr&#225;n</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="74/2315">Maricela Bravo</author>
+<title>Extracci&#243;n de respuestas a partir de ontolog&#237;as utilizando patrones estructurales en SQWRL.</title>
+<pages>571-585</pages>
+<year>2020</year>
+<volume>149</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>8</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2020_149_8/Extraccion%20de%20respuestas%20a%20partir%20de%20ontologias%20utilizando%20patrones%20estructurales%20en%20SQWRL.pdf</ee>
+<url>db/journals/rcs/rcs149.html#Garcia-RobledoG20</url>
+</article>
+</r>
+<r><inproceedings key="conf/icprai/VidalRR20" mdate="2021-02-17">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0002-7030-462X" pid="277/2406">Emmanuel Santos Rodr&#237;guez</author>
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Classification of Criminal News Over Time Using Bidirectional LSTM.</title>
+<pages>702-713</pages>
+<year>2020</year>
+<booktitle>ICPRAI</booktitle>
+<ee>https://doi.org/10.1007/978-3-030-59830-3_61</ee>
+<crossref>conf/icprai/2020</crossref>
+<url>db/conf/icprai/icprai2020.html#VidalRR20</url>
+</inproceedings>
+</r>
+<r><article key="journals/ijprai/Reyes-Ortiz19" mdate="2025-01-19">
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Criminal Event Ontology Population and Enrichment using Patterns Recognition from Text.</title>
+<pages>1940014:1-1940014:17</pages>
+<year>2019</year>
+<volume>33</volume>
+<journal>Int. J. Pattern Recognit. Artif. Intell.</journal>
+<number>11</number>
+<ee>https://doi.org/10.1142/S0218001419400147</ee>
+<ee>https://www.wikidata.org/entity/Q128613276</ee>
+<url>db/journals/ijprai/ijprai33.html#Reyes-Ortiz19</url>
+</article>
+</r>
+<r><article key="journals/rcs/Cruz-RuizBR19" mdate="2023-09-08">
+<author pid="233/1182">Isabel Cruz-Ruiz</author>
+<author pid="74/2315">Maricela Bravo</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Ontology-based Population and Enrichment of Researcher Profiles.</title>
+<pages>181-194</pages>
+<year>2019</year>
+<volume>148</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>3</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2019_148_3/Ontology-based%20Population%20and%20Enrichment%20of%20Researcher%20Profiles.pdf</ee>
+<url>db/journals/rcs/rcs148.html#Cruz-RuizBR19</url>
+</article>
+</r>
+<r><article key="journals/rcs/Gutierrez-Rosales19" mdate="2023-09-08">
+<author pid="233/1168">Ariadna Guti&#233;rrez-Rosales</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="74/2315">Maricela Bravo</author>
+<title>Clasificaci&#243;n de eventos acad&#233;micos a partir de su descripci&#243;n textual.</title>
+<pages>405-417</pages>
+<year>2019</year>
+<volume>148</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>7</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2019_148_7/Clasificacion%20de%20eventos%20academicos%20a%20partir%20de%20su%20descripcion%20textual.pdf</ee>
+<url>db/journals/rcs/rcs148.html#Gutierrez-Rosales19</url>
+</article>
+</r>
+<r><article key="journals/rcs/Gonzalez-Beltran19" mdate="2023-09-08">
+<author pid="57/5949">Beatriz A. Gonz&#225;lez-Beltr&#225;n</author>
+<author pid="39/4725">Lizbeth Gallardo-L&#243;pez</author>
+<author pid="163/7083">Roberto Garc&#237;a-Madrid</author>
+<author pid="51/10199">Marco Ferruzca</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>MoCa: Una aplicaci&#243;n m&#243;vil para registrar s&#237;ntomas de pacientes con c&#225;ncer.</title>
+<pages>491-504</pages>
+<year>2019</year>
+<volume>148</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>7</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2019_148_7/MoCa_%20Una%20aplicacion%20movil%20para%20registrar%20sintomas%20de%20pacientes%20con%20cancer.pdf</ee>
+<url>db/journals/rcs/rcs148.html#Gonzalez-Beltran19</url>
+</article>
+</r>
+<r><inproceedings key="conf/cvc/BravoRC19" mdate="2021-02-17">
+<author pid="74/2315">Maricela Bravo</author>
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="233/1182">Isabel Cruz-Ruiz</author>
+<title>Researcher Profile Ontology for Academic Environment.</title>
+<pages>799-817</pages>
+<year>2019</year>
+<booktitle>CVC (1)</booktitle>
+<ee>https://doi.org/10.1007/978-3-030-17795-9_60</ee>
+<crossref>conf/cvc/2019-1</crossref>
+<url>db/conf/cvc/cvc2019-1.html#BravoRC19</url>
+</inproceedings>
+</r>
+<r><article key="journals/jifs/Reyes-OrtizB18" mdate="2021-02-17">
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="74/2315">Maricela Bravo</author>
+<title>Enhancing patterns with linguistic information for criminal event recognition.</title>
+<pages>3027-3036</pages>
+<year>2018</year>
+<volume>34</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-169487</ee>
+<url>db/journals/jifs/jifs34.html#Reyes-OrtizB18</url>
+</article>
+</r>
+<r><article key="journals/rcs/SanchezGR18" mdate="2023-09-08">
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="285/0111">Stephany Anaya Garc&#237;a</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>An&#225;lisis del comportamiento de diferentes algoritmos de aprendizaje autom&#225;tico para catalogar delitos en la zona metropolitana.</title>
+<pages>51-63</pages>
+<year>2018</year>
+<volume>147</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>5</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2018_147_5/Analisis%20del%20comportamiento%20de%20diferentes%20algoritmos%20de%20aprendizaje%20automatico%20para%20catalogar.pdf</ee>
+<url>db/journals/rcs/rcs147.html#SanchezGR18</url>
+</article>
+</r>
+<r><inproceedings key="conf/euspn/BravoRCGP18" mdate="2021-02-17">
+<author pid="74/2315">Maricela Bravo</author>
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="233/1182">Isabel Cruz-Ruiz</author>
+<author pid="233/1168">Ariadna Guti&#233;rrez-Rosales</author>
+<author pid="233/1170">Josu&#233; Padilla-Cuevas</author>
+<title>Ontology for Academic Context Reasoning.</title>
+<pages>175-182</pages>
+<year>2018</year>
+<booktitle>EUSPN/ICTH</booktitle>
+<ee type="oa">https://doi.org/10.1016/j.procs.2018.10.165</ee>
+<crossref>conf/euspn/2018</crossref>
+<url>db/conf/euspn/euspn2018.html#BravoRCGP18</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/TovarFRC18" mdate="2026-03-13">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0002-1394-9288" pid="213/8100-3">Gerardo Flores 0003</author>
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author orcid="0000-0003-3375-4493" pid="59/6631">Meliza Contreras</author>
+<title>Validation of Semantic Relation of Synonymy in Domain Ontologies Using Lexico-Syntactic Patterns and Acronyms.</title>
+<pages>199-208</pages>
+<year>2018</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-92198-3_20</ee>
+<crossref>conf/mcpr2/2018</crossref>
+<url>db/conf/mcpr2/mcpr2018.html#TovarFRC18</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/Reyes-OrtizPS17" mdate="2023-09-08">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="216/5483">Fabi&#225;n Paniagua-Reyes</author>
+<author pid="187/5433">Leonardo S&#225;nchez</author>
+<title>Miner&#237;a de opiniones centrada en t&#243;picos usando textos cortos en espa&#241;ol.</title>
+<pages>151-162</pages>
+<year>2017</year>
+<volume>134</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2017_134/Mineria%20de%20opiniones%20centrada%20en%20topicos%20usando%20textos%20cortos%20en%20espanol.pdf</ee>
+<url>db/journals/rcs/rcs134.html#Reyes-OrtizPS17</url>
+</article>
+</r>
+<r><article key="journals/rcs/QuintoSPR17" mdate="2023-09-08">
+<author pid="221/3792">Ariatna Quinto</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Extracci&#243;n autom&#225;tica de eventos indicadores a partir de noticias en espa&#241;ol.</title>
+<pages>9-17</pages>
+<year>2017</year>
+<volume>144</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2017_144/Extraccion%20automatica%20de%20eventos%20indicadores%20a%20partir%20de%20noticias%20en%20espanol.pdf</ee>
+<url>db/journals/rcs/rcs144.html#QuintoSPR17</url>
+</article>
+</r>
+<r><article key="journals/rcs/Paniagua-ReyesR17" mdate="2023-09-08">
+<author pid="216/5483">Fabi&#225;n Paniagua-Reyes</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<title>Evaluando un lexic&#243;n para la clasificaci&#243;n de polaridad a nivel de Tweet en espa&#241;ol.</title>
+<pages>179-189</pages>
+<year>2017</year>
+<volume>144</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2017_144/Evaluando%20un%20lexicon%20para%20la%20clasificacion%20de%20polaridad%20a%20nivel%20de%20Tweet%20en%20espanol.pdf</ee>
+<url>db/journals/rcs/rcs144.html#Paniagua-ReyesR17</url>
+</article>
+</r>
+<r><inproceedings key="conf/data/TovarFR17" mdate="2021-02-17">
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="216/8743">Juan Carlos Flores</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>An Ontology for Representing Information over Social Service in an Educational Institution.</title>
+<pages>391-399</pages>
+<year>2017</year>
+<booktitle>DATA</booktitle>
+<ee>https://doi.org/10.5220/0006484703910399</ee>
+<crossref>conf/data/2017</crossref>
+<url>db/conf/data/data2017.html#TovarFR17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/data/Paniagua-ReyesR17" mdate="2021-02-17">
+<author pid="216/5483">Fabi&#225;n Paniagua-Reyes</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="74/2315">Maricela Bravo</author>
+<title>Entity-based Opinion Mining from Spanish Tweets.</title>
+<pages>400-407</pages>
+<year>2017</year>
+<booktitle>DATA</booktitle>
+<ee>https://doi.org/10.5220/0006484904000407</ee>
+<crossref>conf/data/2017</crossref>
+<url>db/conf/data/data2017.html#Paniagua-ReyesR17</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/Reyes-Ortiz16" mdate="2023-09-08">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Representaci&#243;n sem&#225;ntica de eventos sobre seguridad: un enfoque basado en ling&#252;&#237;stica.</title>
+<pages>9-21</pages>
+<year>2016</year>
+<volume>124</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_124/Representacion%20semantica%20de%20eventos%20sobre%20seguridad_%20un%20enfoque%20basado%20en%20linguistica.pdf</ee>
+<url>db/journals/rcs/rcs124.html#Reyes-Ortiz16</url>
+</article>
+</r>
+<r><article key="journals/rcs/VazquezTRV16" mdate="2023-09-08">
+<author pid="216/4487">Karen L. Vazquez</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<title>An&#225;lisis comparativo entre diferentes entornos de aprendizaje autm&#225;tico para el an&#225;lisis de sentimientos.</title>
+<pages>119-131</pages>
+<year>2016</year>
+<volume>124</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_124/Analisis%20comparativo%20entre%20diferentes%20entornos%20de%20aprendizaje%20autmatico.pdf</ee>
+<url>db/journals/rcs/rcs124.html#VazquezTRV16</url>
+</article>
+</r>
+<r><article key="journals/rcs/VazquezTPR16" mdate="2023-09-08">
+<author pid="216/4487">Karen L. Vazquez</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>A Lexical Supervised Approach for Opinion Mining in the Domain of Laptops and Restaurants.</title>
+<pages>45-52</pages>
+<year>2016</year>
+<volume>130</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_130/A%20Lexical%20Supervised%20Approach%20for%20Opinion%20Mining%20in%20the%20Domain%20of%20Laptops%20and%20Restaurants.pdf</ee>
+<url>db/journals/rcs/rcs130.html#VazquezTPR16</url>
+</article>
+</r>
+<r><inproceedings key="conf/fedcsis/Reyes-OrtizBP16" mdate="2023-08-07">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author orcid="0000-0003-3493-9131" pid="74/2315">Maricela Bravo</author>
+<author pid="187/5850">Hugo Pablo</author>
+<title>Web Services Ontology Population through Text Classification.</title>
+<pages>491-495</pages>
+<year>2016</year>
+<booktitle>FedCSIS</booktitle>
+<ee type="archive">https://doi.org/10.15439/2016F332</ee>
+<ee>https://ieeexplore.ieee.org/xpl/freeabs_all.jsp?arnumber=7733283</ee>
+<crossref>conf/fedcsis/2016</crossref>
+<url>db/conf/fedcsis/fedcsis2016.html#Reyes-OrtizBP16</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/iberamia/BravoRAS16" mdate="2021-02-17">
+<author orcid="0000-0003-3493-9131" pid="74/2315">Maricela Bravo</author>
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="187/5321">Roberto Alc&#225;ntara-Ram&#237;rez</author>
+<author pid="187/5433">Leonardo S&#225;nchez</author>
+<title>Semantic Enrichment of Web Service Operations.</title>
+<pages>37-48</pages>
+<year>2016</year>
+<booktitle>IBERAMIA</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-47955-2_4</ee>
+<crossref>conf/iberamia/2016</crossref>
+<url>db/conf/iberamia/iberamia2016.html#BravoRAS16</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/Reyes-OrtizBHG15" mdate="2023-09-08">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="74/2315">Maricela Bravo</author>
+<author pid="38/2390">Oscar Herrera-Alc&#225;ntara</author>
+<author pid="163/7119">Alejandro Gudi&#241;o</author>
+<title>Poblado autom&#225;tico de ontolog&#237;as de perfiles acad&#233;micos a partir de textos en espa&#241;ol.</title>
+<pages>159-170</pages>
+<year>2015</year>
+<volume>95</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2015_95/Poblado%20automatico%20de%20ontologias%20de%20perfiles%20academicos%20a%20partir%20de%20textos%20en%20espanol.pdf</ee>
+<url>db/journals/rcs/rcs95.html#Reyes-OrtizBHG15</url>
+</article>
+</r>
+<r><article key="journals/rcs/Reyes-OrtizB15" mdate="2023-09-08">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="74/2315">Maricela Bravo</author>
+<title>Clasificaci&#243;n de servicios Web mediante una red neuronal artificial usando n-gramas de palabras.</title>
+<pages>47-57</pages>
+<year>2015</year>
+<volume>97</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2015_97/Clasificacion%20de%20servicios%20Web%20mediante%20una%20red%20neuronal%20artificial%20usando%20n-gramas%20de%20palabras.pdf</ee>
+<url>db/journals/rcs/rcs97.html#Reyes-OrtizB15</url>
+</article>
+</r>
+<r><inproceedings key="conf/dexaw/Reyes-OrtizGG15" mdate="2023-03-24">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author orcid="0000-0002-1718-9060" pid="57/5949">Beatriz A. Gonz&#225;lez-Beltr&#225;n</author>
+<author pid="39/4725">Lizbeth Gallardo-L&#243;pez</author>
+<title>Clinical Decision Support Systems: A Survey of NLP-Based Approaches from Unstructured Data.</title>
+<pages>163-167</pages>
+<year>2015</year>
+<booktitle>DEXA Workshops</booktitle>
+<ee>https://doi.org/10.1109/DEXA.2015.47</ee>
+<ee>https://doi.ieeecomputersociety.org/10.1109/DEXA.2015.47</ee>
+<crossref>conf/dexaw/2015</crossref>
+<url>db/conf/dexaw/dexaw2015.html#Reyes-OrtizGG15</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/dexaw/Reyes-OrtizBP15" mdate="2023-03-24">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author orcid="0000-0003-3493-9131" pid="74/2315">Maricela Bravo</author>
+<author pid="176/0611">Omar E. Padilla</author>
+<title>Phrase-Based Semantic Textual Similarity for Linking Researchers.</title>
+<pages>202-206</pages>
+<year>2015</year>
+<booktitle>DEXA Workshops</booktitle>
+<ee>https://doi.org/10.1109/DEXA.2015.54</ee>
+<ee>https://doi.ieeecomputersociety.org/10.1109/DEXA.2015.54</ee>
+<crossref>conf/dexaw/2015</crossref>
+<url>db/conf/dexaw/dexaw2015.html#Reyes-OrtizBP15</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/otm/BravoRR14" mdate="2021-02-17">
+<author pid="74/2315">Maricela Bravo</author>
+<author pid="66/5006-2">Jos&#233; Rodr&#237;guez 0002</author>
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Enriching Semantically Web Service Descriptions.</title>
+<pages>776-783</pages>
+<year>2014</year>
+<booktitle>OTM Conferences</booktitle>
+<ee>https://doi.org/10.1007/978-3-662-45563-0_49</ee>
+<crossref>conf/otm/2014</crossref>
+<url>db/conf/otm/otm2014.html#BravoRR14</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/ReyesMGP13" mdate="2025-03-14">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="17/415">Azucena Montes</author>
+<author pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</author>
+<author pid="p/DavidPinto">David Eduardo Pinto</author>
+<title>Clasificaci&#243;n de roles sem&#225;nticos usando caracter&#237;sticas sint&#225;cticas, sem&#225;nticas y contextuales.</title>
+<year>2013</year>
+<volume>17</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/1531</ee>
+<url>db/journals/cys/cys17.html#ReyesMGP13</url>
+</article>
+</r>
+<r><article key="journals/rcs/JimenezMOFCRCGM13" mdate="2026-04-28">
+<author pid="164/1237">Ana L. Jim&#233;nez</author>
+<author pid="164/1161">Cesar A. Mel&#233;ndez</author>
+<author pid="433/7524">Fernando Olvera</author>
+<author pid="433/7790">Gustavo Farfan</author>
+<author pid="164/1286">Jaime Cater</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="47/800">Juan Contreras</author>
+<author pid="164/1336">Marlon Garc&#237;a</author>
+<author pid="164/1250">Patricia B. M&#225;rquez</author>
+<title>Aprendizaje de patrones relacionales para la extracci&#243;n de informaci&#243;n en apoyo a la toma de decisiones en medicina.</title>
+<pages>33-42</pages>
+<year>2013</year>
+<volume>64</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2013_64/Aprendizaje%20de%20patrones%20relaiconales%20para%20al%20extraccion%20de%20informacion%20en%20apoyo%20a%20la%20toma%20de%20decisiones%20en%20medicina.pdf</ee>
+<url>db/journals/rcs/rcs64.html#JimenezMOFCRCGM13</url>
+</article>
+</r>
+<r><article key="journals/rcs/Reyes-OrtizJCMM13" mdate="2026-04-15">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="164/1237">Ana L. Jim&#233;nez</author>
+<author pid="164/1286">Jaime Cater</author>
+<author pid="164/1161">Cesar A. Mel&#233;ndez</author>
+<author pid="164/1250">Patricia B. M&#225;rquez</author>
+<author pid="164/1336">Marlon Garc&#237;a</author>
+<title>Ontology-based Knowledge Representation for Supporting Medical Decisions.</title>
+<pages>127-136</pages>
+<year>2013</year>
+<volume>68</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2013_68/Ontology-based%20Knowledge%20Representation%20for%20Supporting%20Medical%20Decisions.pdf</ee>
+<url>db/journals/rcs/rcs68.html#Reyes-OrtizJCMM13</url>
+</article>
+</r>
+<r><inproceedings key="conf/semeval/TovarRMVPL12" mdate="2022-04-22">
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="17/415">Azucena Montes</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<title>BUAP: A First Approximation to Relational Similarity Measuring.</title>
+<pages>502-505</pages>
+<year>2012</year>
+<booktitle>SemEval@NAACL-HLT</booktitle>
+<ee type="oa">https://aclanthology.org/S12-1071/</ee>
+<crossref>conf/semeval/2012</crossref>
+<url>db/conf/semeval/semeval2012.html#TovarRMVPL12</url>
+</inproceedings>
+</r>
+<coauthors n="63" nc="2">
+<co c="0"><na f="a/Acosta=Ruiz:Samantha" pid="432/1749">Samantha Acosta-Ruiz</na></co>
+<co c="0"><na f="a/Alc=aacute=ntara=Ram=iacute=rez:Roberto" pid="187/5321">Roberto Alc&#225;ntara-Ram&#237;rez</na></co>
+<co c="0" n="2"><na f="a/Ayala:Darnes_Vilari=ntilde=o" pid="83/8670">Darnes Vilari&#241;o Ayala</na><na>Darnes Vilari&#241;o</na></co>
+<co c="0"><na f="b/Bravo:Maricela" pid="74/2315">Maricela Bravo</na></co>
+<co c="1"><na f="c/Cater:Jaime" pid="164/1286">Jaime Cater</na></co>
+<co c="1"><na f="c/Contreras:Juan" pid="47/800">Juan Contreras</na></co>
+<co c="0"><na f="c/Cruz=Miguel:Mario_A=" pid="419/2670">Mario A. Cruz-Miguel</na></co>
+<co c="0"><na f="c/Cruz=Ruiz:Isabel" pid="233/1182">Isabel Cruz-Ruiz</na></co>
+<co c="0"><na f="c/Cuevas=Rasgado:Alma=Delia" pid="90/5715">Alma-Delia Cuevas-Rasgado</na></co>
+<co c="1"><na f="f/Farfan:Gustavo" pid="433/7790">Gustavo Farfan</na></co>
+<co c="0"><na f="f/Ferruzca:Marco" pid="51/10199">Marco Ferruzca</na></co>
+<co c="0"><na f="f/Flores:Fernando_Zacar=iacute=as" pid="19/6937">Fernando Zacar&#237;as Flores</na></co>
+<co c="0"><na f="f/Flores_0003:Gerardo" pid="213/8100-3">Gerardo Flores 0003</na></co>
+<co c="0"><na f="f/Flores:Juan_Carlos" pid="216/8743">Juan Carlos Flores</na></co>
+<co c="0"><na f="g/Gallardo=L=oacute=pez:Lizbeth" pid="39/4725">Lizbeth Gallardo-L&#243;pez</na></co>
+<co c="1"><na f="g/Garc=iacute=a:Marlon" pid="164/1336">Marlon Garc&#237;a</na></co>
+<co c="0"><na f="g/Garc=iacute=a:Stephany_Anaya" pid="285/0111">Stephany Anaya Garc&#237;a</na></co>
+<co c="0"><na f="g/Garc=iacute=a=Madrid:Roberto" pid="163/7083">Roberto Garc&#237;a-Madrid</na></co>
+<co c="0"><na f="g/Garc=iacute=a=Robledo:Gabriela_A=" pid="287/7592">Gabriela A. Garc&#237;a-Robledo</na></co>
+<co c="0"><na f="g/Garc=iacute=a=Ruiz:Ra=uacute=l" pid="163/7402">Ra&#250;l Garc&#237;a-Ruiz</na></co>
+<co c="0"><na f="g/Gonz=aacute=les=Franco:Nimrod" pid="368/2879">Nimrod Gonz&#225;les-Franco</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:Erick_Barrios" pid="321/6262">Erick Barrios Gonz&#225;lez</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:Erick_E=_Montelongo" pid="269/9311">Erick E. Montelongo Gonz&#225;lez</na></co>
+<co c="0" n="2"><na f="g/Gonz=aacute=lez:Meliza_Contreras" pid="59/6631">Meliza Contreras Gonz&#225;lez</na><na>Meliza Contreras</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez=Beltr=aacute=n:Beatriz_A=" pid="57/5949">Beatriz A. Gonz&#225;lez-Beltr&#225;n</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez=Franco:Nimrod" pid="295/0330">Nimrod Gonz&#225;lez-Franco</na></co>
+<co c="0"><na f="g/Gudi=ntilde=o:Alejandro" pid="163/7119">Alejandro Gudi&#241;o</na></co>
+<co c="0"><na f="g/Guti=eacute=rrez=Rosales:Ariadna" pid="233/1168">Ariadna Guti&#233;rrez-Rosales</na></co>
+<co c="0" n="2"><na f="h/Hern=aacute=ndez:Yasm=iacute=n" pid="91/4808">Yasm&#237;n Hern&#225;ndez</na><na>Mar&#237;a-Yasm&#237;n Hern&#225;ndez-P&#233;rez</na></co>
+<co c="0"><na f="h/Herrera=Alc=aacute=ntara:Oscar" pid="38/2390">Oscar Herrera-Alc&#225;ntara</na></co>
+<co c="1"><na f="j/Jim=eacute=nez:Ana_L=" pid="164/1237">Ana L. Jim&#233;nez</na></co>
+<co c="0"><na f="l/Lagunes=Ram=iacute=rez:Derick_A=" pid="392/8718">Derick A. Lagunes-Ram&#237;rez</na></co>
+<co c="0"><na f="l/Le=oacute=n:Sa=uacute=l" pid="31/10031">Sa&#250;l Le&#243;n</na></co>
+<co c="0"><na f="l/L=oacute=pez:Pedro_Bello" pid="93/3215">Pedro Bello L&#243;pez</na></co>
+<co c="0"><na f="l/Luna:Guillermo_De_Ita" pid="86/5311">Guillermo De Ita Luna</na></co>
+<co c="1"><na f="m/M=aacute=rquez:Patricia_B=" pid="164/1250">Patricia B. M&#225;rquez</na></co>
+<co c="1"><na f="m/Mel=eacute=ndez:Cesar_A=" pid="164/1161">Cesar A. Mel&#233;ndez</na></co>
+<co c="0"><na f="m/M=uacute=jica=Vargas:Dante" pid="96/9839">Dante M&#250;jica-Vargas</na></co>
+<co c="1"><na f="o/Olvera:Fernando" pid="433/7524">Fernando Olvera</na></co>
+<co c="0"><na f="p/Pablo:Hugo" pid="187/5850">Hugo Pablo</na></co>
+<co c="0"><na f="p/Padilla:Omar_E=" pid="176/0611">Omar E. Padilla</na></co>
+<co c="0"><na f="p/Padilla=Cuevas:Josu=eacute=" pid="233/1170">Josu&#233; Padilla-Cuevas</na></co>
+<co c="0"><na f="p/Padilla=Cuevas:Jous=eacute=" pid="419/2662">Jous&#233; Padilla-Cuevas</na></co>
+<co c="0"><na f="p/Paniagua=Reyes:Fabi=aacute=n" pid="216/5483">Fabi&#225;n Paniagua-Reyes</na></co>
+<co c="0"><na f="p/P=eacute=rez:C=eacute=sar_Eduardo_Monroy" pid="432/4439">C&#233;sar Eduardo Monroy P&#233;rez</na></co>
+<co c="0" n="2"><na f="p/Pinto_0001:David" pid="p/DavidPinto">David Pinto 0001</na><na>David Eduardo Pinto</na></co>
+<co c="0"><na f="q/Quinto:Ariatna" pid="221/3792">Ariatna Quinto</na></co>
+<co c="0" n="2"><na f="r/Rend=oacute=n:Azucena_Montes" pid="17/415">Azucena Montes Rend&#243;n</na><na>Azucena Montes</na></co>
+<co c="0"><na f="r/Rivera=Rivera:Leonor" pid="368/2900">Leonor Rivera-Rivera</na></co>
+<co c="0"><na f="r/Robles:Blanca_Dina_Valenzuela" pid="375/2599">Blanca Dina Valenzuela Robles</na></co>
+<co c="0"><na f="r/Rodr=iacute=guez:Emmanuel_Santos" pid="277/2406">Emmanuel Santos Rodr&#237;guez</na></co>
+<co c="0"><na f="r/Rodr=iacute=guez_0002:Jos=eacute=" pid="66/5006-2">Jos&#233; Rodr&#237;guez 0002</na></co>
+<co c="0"><na f="s/S=aacute=nchez:Ana_Laura_Lezama" pid="178/7834">Ana Laura Lezama S&#225;nchez</na></co>
+<co c="0"><na f="s/S=aacute=nchez:Bel=eacute=m_Priego" pid="121/4183">Bel&#233;m Priego S&#225;nchez</na></co>
+<co c="0"><na f="s/S=aacute=nchez:Leonardo" pid="187/5433">Leonardo S&#225;nchez</na></co>
+<co c="0"><na f="s/S=aacute=nchez:M=aacute=ximo_L=oacute=pez" pid="36/1451">M&#225;ximo L&#243;pez S&#225;nchez</na></co>
+<co c="0"><na f="s/S=aacute=nchez=Mart=iacute=nez:Leonardo_D=" pid="419/2603">Leonardo D. S&#225;nchez-Mart&#237;nez</na></co>
+<co c="0"><na f="s/Serafin=Rojas:Nidia_K=" pid="419/2937">Nidia K. Serafin-Rojas</na></co>
+<co c="0" n="2"><na f="s/Serna:Juan_Gabriel_Gonz=aacute=lez" pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</na><na>Gabriel Gonz&#225;lez Serna</na></co>
+<co c="0" n="2"><na f="t/Tovar:Mireya" pid="66/8283">Mireya Tovar</na><na>Mireya Tovar Vidal</na></co>
+<co c="0"><na f="v/Vazquez:Karen_L=" pid="216/4487">Karen L. Vazquez</na></co>
+<co c="0"><na f="v/V=aacute=zquez=Garc=iacute=a:Miguel_A=" pid="393/9094">Miguel A. V&#225;zquez-Garc&#237;a</na></co>
+<co c="0"><na f="v/Vel=aacute=zquez=Cano:Jorge_Enrique" pid="368/3416">Jorge Enrique Vel&#225;zquez-Cano</na></co>
+</coauthors>
+</dblpperson>
+

@@ -1,0 +1,294 @@
+{
+  "entities": [
+    {
+      "id": 1,
+      "type": "ArticuloJournal",
+      "title": "Comparative Analysis of Machine Learning and Deep Learning Models for Harassment and Discrimination Detection in Text",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal",
+      "venue": "Computación y Sistemas (CyS)",
+      "year": 2026,
+      "volume": "30(1)",
+      "pages": "",
+      "key": "journals_cys_SanchezV26"
+    },
+    {
+      "id": 2,
+      "type": "ArticuloJournal",
+      "title": "Evaluation of GRU with Attention and DistilBERT in Text Classification Tasks",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal",
+      "venue": "Int. J. Comb. Optim. Probl. Informatics",
+      "year": 2026,
+      "volume": "17(2)",
+      "pages": "55-61",
+      "key": "journals_ijcopi_SanchezV26"
+    },
+    {
+      "id": 3,
+      "type": "ArticuloJournal",
+      "title": "Detection of Depression Using Depression Indicators",
+      "author": "Erick Barrios González, Mireya Tovar Vidal, Meliza Contreras González",
+      "venue": "Computación y Sistemas (CyS)",
+      "year": 2025,
+      "volume": "29(1)",
+      "pages": "135-143",
+      "key": "journals_cys_GonzalezVG25"
+    },
+    {
+      "id": 4,
+      "type": "ArticuloJournal",
+      "title": "Applied Unsupervised Learning for Pattern Recognition of Depression cases within a Young Adult Population",
+      "author": "Octavio Mendoza Gómez, Mireya Tovar Vidal, Meliza Contreras",
+      "venue": "Computación y Sistemas (CyS)",
+      "year": 2025,
+      "volume": "29(1)",
+      "pages": "241-251",
+      "key": "journals_cys_GomezVC25"
+    },
+    {
+      "id": 5,
+      "type": "ArticuloJournal",
+      "title": "Detection of Cyberbullying Using Bernoulli Restricted Boltzmann Machine and Multilayer Perceptron Neural Networks",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal",
+      "venue": "Int. J. Comb. Optim. Probl. Informatics",
+      "year": 2025,
+      "volume": "16(4)",
+      "pages": "497-504",
+      "key": "journals_ijcopi_SanchezV25"
+    },
+    {
+      "id": 6,
+      "type": "ArticuloJournal",
+      "title": "Four Supervised Models for Identifying Suicide Indicators in Text Data",
+      "author": "Ricardo Ulises Caballero Hidalgo, Mireya Tovar Vidal, Meliza Contreras González",
+      "venue": "Int. J. Comb. Optim. Probl. Informatics",
+      "year": 2025,
+      "volume": "16(4)",
+      "pages": "505-514",
+      "key": "journals_ijcopi_HidalgoVG25"
+    },
+    {
+      "id": 7,
+      "type": "ArticuloJournal",
+      "title": "Impact of Combined Attacks on Spam Detection: Targeted Poisoning and Backdoors",
+      "author": "Samantha Acosta-Ruiz, Mireya Tovar Vidal, José Alejandro Reyes-Ortíz",
+      "venue": "Res. Comput. Sci.",
+      "year": 2025,
+      "volume": "154(10)",
+      "pages": "17-30",
+      "key": "journals_rcs_Acosta-RuizVR25"
+    },
+    {
+      "id": 8,
+      "type": "ArticuloConferencia",
+      "title": "Synthetic Corpus of Emotions for Detection of Depression in Social Networks",
+      "author": "Erick Barrios González, Mireya Tovar Vidal, María Teresa Torrijos Muñoz",
+      "venue": "MCPR",
+      "year": 2025,
+      "volume": "",
+      "pages": "133-143",
+      "key": "conf_mcpr2_GonzalezVM25"
+    },
+    {
+      "id": 9,
+      "type": "ArticuloConferencia",
+      "title": "Multi-label Classification of Texts on Harassment and Discrimination with Neural Networks",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal",
+      "venue": "MCPR",
+      "year": 2025,
+      "volume": "",
+      "pages": "165-174",
+      "key": "conf_mcpr2_SanchezV25"
+    },
+    {
+      "id": 10,
+      "type": "ArticuloConferencia",
+      "title": "Place Classification and Sentiment Analysis in Reviews of Mexican Magical Towns Using LSTM Networks",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal, José Alejandro Reyes-Ortíz",
+      "venue": "IberLEF@SEPLN",
+      "year": 2025,
+      "volume": "",
+      "pages": "",
+      "key": "conf_sepln_SanchezVR25"
+    },
+    {
+      "id": 11,
+      "type": "ArticuloConferencia",
+      "title": "Detection of Depression Symptoms Through Unsupervised Learning",
+      "author": "Octavio Mendoza Gómez, Mireya Tovar Vidal, Meliza Contreras González",
+      "venue": "MCPR",
+      "year": 2024,
+      "volume": "",
+      "pages": "223-232",
+      "key": "conf_mcpr2_GomezVG24"
+    },
+    {
+      "id": 12,
+      "type": "ArticuloConferencia",
+      "title": "BUAP_01 at MentalRiskES 2024: Detection of Depression and Anxiety Using Features Based on Tagging",
+      "author": "Erick Barrios González, Mireya Tovar Vidal",
+      "venue": "IberLEF@SEPLN",
+      "year": 2024,
+      "volume": "",
+      "pages": "",
+      "key": "conf_sepln_GonzalezV24"
+    },
+    {
+      "id": 13,
+      "type": "ArticuloConferencia",
+      "title": "Named Entity Recognition in Scientific Texts Using Long Short-Term Memory Networks",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal",
+      "venue": "IberLEF@SEPLN",
+      "year": 2024,
+      "volume": "",
+      "pages": "",
+      "key": "conf_sepln_SanchezV24"
+    },
+    {
+      "id": 14,
+      "type": "ArticuloJournal",
+      "title": "A Novel Method for Counting Independent Sets in a Grid Graph",
+      "author": "Guillermo De Ita Luna, Mireya Tovar Vidal, María Beatríz Bernábe-Loranca",
+      "venue": "Int. J. Comb. Optim. Probl. Informatics",
+      "year": 2023,
+      "volume": "14(1)",
+      "pages": "11-18",
+      "key": "journals_ijcopi_LunaVL23"
+    },
+    {
+      "id": 15,
+      "type": "ArticuloJournal",
+      "title": "Exploring BERT-Based Pretrained Models for Polarity Analysis of Tweets in Spanish",
+      "author": "Erick Barrios González, Mireya Tovar Vidal, José Alejandro Reyes-Ortíz, Fernando Zacarías Flores, Pedro Bello López",
+      "venue": "Int. J. Comb. Optim. Probl. Informatics",
+      "year": 2023,
+      "volume": "14(1)",
+      "pages": "27-38",
+      "key": "journals_ijcopi_GonzalezVRFL23"
+    },
+    {
+      "id": 16,
+      "type": "ArticuloJournal",
+      "title": "Detection of Risk Factors for Diabetes Mellitus with Machine Learning",
+      "author": "Mireya Tovar Vidal, Juan Manuel Cancino-Gordillo",
+      "venue": "Int. J. Comb. Optim. Probl. Informatics",
+      "year": 2023,
+      "volume": "14(1)",
+      "pages": "66-75",
+      "key": "journals_ijcopi_VidalC23"
+    },
+    {
+      "id": 17,
+      "type": "ArticuloJournal",
+      "title": "Improving Prediction of Polarity in Tourism Domain using Convolutional Neural Network",
+      "author": "Marcos A. Leiva Vasconcellos, Mireya Tovar Vidal",
+      "venue": "Int. J. Comb. Optim. Probl. Informatics",
+      "year": 2023,
+      "volume": "14(3)",
+      "pages": "53-60",
+      "key": "journals_ijcopi_VasconcellosV23"
+    },
+    {
+      "id": 18,
+      "type": "ArticuloJournal",
+      "title": "A Behavior Analysis of the Impact of Semantic Relationships on Topic Discovery",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal, José Alejandro Reyes-Ortíz",
+      "venue": "Computación y Sistemas",
+      "year": 2022,
+      "volume": "26(1)",
+      "pages": "",
+      "key": "journals_cys_SanchezVR22"
+    },
+    {
+      "id": 19,
+      "type": "ArticuloJournal",
+      "title": "Prediction of the Polarity of Opinions in the Domain of Tourism through Machine Learning",
+      "author": "Marcos A. Leiva Vasconcellos, Mireya Tovar Vidal",
+      "venue": "Res. Comput. Sci.",
+      "year": 2022,
+      "volume": "151(12)",
+      "pages": "101-110",
+      "key": "journals_rcs_VasconcellosV22"
+    },
+    {
+      "id": 20,
+      "type": "ArticuloConferencia",
+      "title": "Topic Discovery About Economy During COVID-19 Pandemic from Spanish Tweets",
+      "author": "Ana Laura Lezama Sánchez, Mireya Tovar Vidal, José Alejandro Reyes-Ortíz",
+      "venue": "FTC (3)",
+      "year": 2022,
+      "volume": "",
+      "pages": "521-533",
+      "key": "conf_ftc_SanchezVR22"
+    },
+    {
+      "id": 21,
+      "type": "ArticuloConferencia",
+      "title": "Extraction of Entities in Health Domain Documents Using Recurrent Neural Networks",
+      "author": "Erick Barrios González, Mireya Tovar Vidal, Guillermo De Ita Luna, José Alejandro Reyes-Ortíz",
+      "venue": "ICPRAI (2)",
+      "year": 2022,
+      "volume": "",
+      "pages": "395-406",
+      "key": "conf_icprai_GonzalezVLR22"
+    },
+    {
+      "id": 22,
+      "type": "ArticuloJournal",
+      "title": "An ontology network for Diabetes Mellitus in Mexico",
+      "author": "Cecilia Reyes Peña, Mireya Tovar, Maricela Bravo, Regina Motz",
+      "venue": "J. Biomed. Semant.",
+      "year": 2021,
+      "volume": "12(1)",
+      "pages": "19",
+      "key": "journals_biomedsem_PenaTBM21"
+    },
+    {
+      "id": 23,
+      "type": "ArticuloJournal",
+      "title": "Caracterización de complejidad semántica en pasajes tipo TOEFL",
+      "author": "Meliza Contreras González, Mireya Tovar Vidal, Guillermo De Ita Luna",
+      "venue": "Rev. Colomb. de Computación",
+      "year": 2021,
+      "volume": "22(2)",
+      "pages": "72-79",
+      "key": "journals_rcc_GonzalezVL21"
+    },
+    {
+      "id": 24,
+      "type": "ArticuloJournal",
+      "title": "Gestión y presentación de información de una biblioteca por medio de XML",
+      "author": "Mireya Tovar Vidal, Oscar Eduardo González Ramos",
+      "venue": "Res. Comput. Sci.",
+      "year": 2021,
+      "volume": "150(7)",
+      "pages": "33-44",
+      "key": "journals_rcs_VidalR21"
+    },
+    {
+      "id": 25,
+      "type": "ArticuloJournal",
+      "title": "Clasificación de diabetes mellitus tipo ii detectando factores de riesgo en un conjunto de datos",
+      "author": "Juan Manuel Cancino-Gordillo, Mireya Tovar Vidal",
+      "venue": "Res. Comput. Sci.",
+      "year": 2021,
+      "volume": "150(11)",
+      "pages": "277-286",
+      "key": "journals_rcs_Cancino-Gordillo21"
+    }
+  ],
+  "classes": [
+    "ArticuloJournal",
+    "ArticuloConferencia",
+    "Autor",
+    "RevistaConferencia"
+  ],
+  "properties": [
+    "titulo",
+    "autor",
+    "venue",
+    "año",
+    "volumen",
+    "paginas",
+    "key"
+  ]
+}

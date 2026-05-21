@@ -1,0 +1,2026 @@
+Modelo ontológico para representar información sobre la práctica profesional en una institución
+educativa
+Juan Carlos Flores, Mireya Tovar, Ana-Patricia Cervantes
+Benémerita Universidad Autónoma de Puebla, Facultad de Ciencias de la Computación, Puebla, Mexico
+{fmjuancarlos}@gmail.com, {mtovar,patty}@cs.buap.mx
+Resumen. En este art́ıculo se presenta el diseño de un modelo on-tológico para la búsqueda de información dentro de una institución ed-ucativa de nivel superior. Este modelo pretende brindar respuestas sobre los procesos de inscripción y liberación de las prácticas profesionales, es decir, de los requisitos que se deben llevar a cabo por el alumno para realizar este tipo de procedimientos en la institución educativa. En este trabajo se siguen las fases de diseño de la metodoloǵıa propuesta por Grüninger y Fox’s para la creación manual de la ontoloǵıa; también se in-cluye la propuesta de un escenario, preguntas de competencia, definición de clases, propiedades, formalización y evaluación a través de las respues-tas obtenidas por medio del lenguaje de consulta SPARQL.
+Palabras clave: Metodoloǵıas, institución educativa, ontoloǵıa.
+Ontological Model to Represent Information about the Professional Practice in an
+Educational Institution
+Abstract. This article presents the design of an ontological model for the search of information within a higher education institution. This model aims to provide answers about the processes of enrollment and release of professional practices, that is, the requirements that must be carried out by the student to perform this type of procedures in the educational institution. In this work the design phases of the method-ology proposed by Grninger and Fox’s for the manual creation of the ontology are followed; also includes the proposal of a scenario, questions of competence, the definition of classes, properties, formalization and evaluation through the answers obtained through the SPARQL query language.
+Keywords. Methodologies, educational institution, ontology.
+127
+ISSN 1870-4069
+Research in Computing Science 145 (2017)pp. 127–140; rec. 2017-10-10; acc. 2017-10-20
+1. Introducción
+Hoy en d́ıa las universidades son un sector que genera una gran cantidad de datos o información proveniente de distintas áreas de trabajo, dicha información en la mayoŕıa de los casos no es gestionada de una forma adecuada y mucho menos es accesible para todo público que requiere de ella [6]. Hoy en d́ıa existen fuentes de información en la Web que poseen motores de búsqueda que dan respuesta a lo que solicita el usuario, sin embargo, estos motores funcionan sintácticamente, es decir, devuelven resultados que contienen elementos léxicos relacionados exactamente con los términos de la consulta, es por ello que se recurre a la Web Semántica la cual propone superar las limitaciones de la Web actual. Dados estos cambios es imprescindible unificar el contenido a través de un lenguaje común y para ello se utiliza la noción de ontoloǵıa del campo de la inteligencia artificial. Gruber define una ontoloǵıa como “a formal explicit spec-ification of a shared conceptualization” [5]. Una ontoloǵıa define una jerarqúıa de conceptos, relaciones, restricciones, axiomas e instancias para describir un dominio, el cual servirá para el intercambio de la información. Por otra parte el uso de las ontoloǵıas hoy en d́ıa es muy común en áreas de negocios, finanzas, internet, medicina e industria como integradoras de fuentes de datos, aśı como de organización y representación de conocimiento. Para este trabajo se presenta el diseño de un modelo ontológico implementado en la herramienta Protégé [7]. La finalidad es que usuarios que necesiten realizar el proceso de práctica profesional puedan consultar toda la información relacionada con dicho proceso, que consta de una serie de pasos los cuales pueden ser representados en una ontoloǵıa. El documento se encuentra estructurado de la siguiente manera: En la Sección 2. se presentan algunos trabajos relacionados con la creación manual de ontológias. En la Sección 3. se presenta el planteamiento del escenario y las preguntas de competencia. En la Sección 4. se presenta el diseño de la ontoloǵıa y en la Sección 5. se muestran los resultados de la evaluación. Finalmente las conclusiones se presentan en la Sección 6..
+2. Trabajos relacionados
+En esta sección se mencionan algunos trabajos que estan relacionados con el tema de búsqueda de información dentro de una institución educativa y creación manual de ontoloǵıas.
+En Báez Bagatella, Tamborrell Hernández, Lasserre Chávez, Ramos Flores, Tovar Vidal, y Vilariño Ayala [1] se propone una ontoloǵıa que contiene infor-mación relacionada con profesores, alumnos, personal administrativo, planes de estudio, infraestructura, proyectos y ĺıneas de investigación de una institución educativa superior del estado de Puebla; se pretende que dicha información se encuentre de forma estructurada y que pueda ser consultada por humanos y otros sistemas computacionales.
+El modelo ontológico propuesto se divide en planteamiento, descripción de las entidades y clases de equivalencia. En Rose Gómez, Serna Encinas y Rodŕıguez
+128
+Juan Carlos Flores Molina, Mireya Tovar Vidal, Ana Patricia Cervantes Márquez
+Research in Computing Science 145 (2017) ISSN 1870-4069
+Eĺıas [9] se presenta el uso del lenguaje natural para la búsqueda de información de una organización académica, para la creación del modelo de conocimiento. Se utiliza la metodoloǵıa KoFI que se compone de cuatro etapas: Identificación de fuentes de conocimiento, Identificación de tipos/temas de conocimiento, identifi-cación de flujos de conocimiento e identificación de problemas que afecten el flujo de conocimiento. Con el análisis de las cuatro etapas se obtiene un meta modelo que es la base del modelo de conocimiento, el cual considera un repositorio de datos y un repositorio de conocimiento.
+El repositorio de datos incluye una base de datos para los documentos y para el repositorio de conocimiento se usa una ontoloǵıa diseñada, a través de la metodoloǵıa Methontology e implementada con la herramienta Protégé. En Rosell León, Senso Ruiz y Leiva Maderos [10] se describe el desarrollo de una ontoloǵıa nombrada UH-Ontology para el manejo de datos de una universidad. La metodoloǵıa que se utiliza para la elaboración de UH-Ontology consta de siete pasos; 1) Determinar el dominio y el alcance de la ontoloǵıa, 2) Reutilizar ontoloǵıas ya existentes, 3) Enumerar términos importantes, 4) Definir clases y jerarqúıa de clases, 5) Definir propiedades de clases (SLOTS), 6) Definir facetas de los slots y 7) Crear instancias.
+La herramienta utilizada para la modelación e implementación de la ontoloǵıa fue Protégé 4.3. En Tabares Garćıa, y Jiménez Builes [11] se presenta la con-strucción de una ontoloǵıa para el proceso evaluativo en la educación superior, para este trabajo se utilizá la metodoloǵıa de Methontology y la herramienta de Protégé 3.4.8. En Mora Arciniega y Segarra Faggioni [6] se describe la realización de un modelo ontológico para la representación de datos académicos y su pub-licación con tecnoloǵıa semántica utilizando los conceptos de ontoloǵıas y datos enlazados, la propuesta contempla el desarrollo de una ontoloǵıa para representar los datos de los planes de un curso y la publicación de estos datos mediante las mejores prácticas de Datos Enlazados. En Bravo, Mart́ınez Reyes y Rodŕıguez [2] se describe un modelo ontológico para la representación de contexto académico e institucional. El sistema ofrece un contenido base que provee respuestas a las cuestiones académicas como tutoŕıas, supervisión de tesis, además de lo relativo a ubicación de personas, bibliotecas, edificios, carreteras, horarios de clase y horarios de eventos.
+El principal objetivo del modelo ontológico es mostrar las ventajas soluciones basadas en ontoloǵıas, dicho modelo esta implementado en el idioma español, el modelo ontológico integra tres ontoloǵıas las cuales son AreaGeografica, Persona y Academica. De igual manera presentan la evaluación de la ontoloǵıa por medio de convertir preguntas de competencia en consultas SQRWL, dichas consultas pueden ser ingresadas en el sistema para dar respuesta a las preguntas. El modelo ontológico es implementado a través de una interfaz móvil e interfaces de escrito-rio donde el usuario puede interactuar con el modelo, se muestra un ejemplo donde un estudiante puede obtener la oficina y los salones de clases de un pro-fesor. En Tovar, Flores y Reyes-Ortiz [12] se presenta un método para construir una ontoloǵıa manual para la búsqueda de información sobre los trámites que debe realizar los estudiantes de una institución educativa para registrar y liberar
+129
+Modelo ontológico para representar información sobre la práctica profesional ...
+Research in Computing Science 145 (2017)ISSN 1870-4069
+su servicio social. Se presentan los pasos a seguir de la metodoloǵıa Grüninger y Fox’s [4] y Bravo et. al., [2] para la creación manual de la ontoloǵıa. En Reyes, Tovar y Vázquez [8] se presenta un método para construir una ontoloǵıa manual para un programa de maestŕıa en Ciencias de la Computación utilizando las metodoloǵıas de METHONTOLOGY, Grüninger y Fox’s [4] y Bravo et. al., [2].
+En este trabajo de investigación se presenta el diseño ontológico de las acti-vides que debe realizar un estudiante de nivel superior para registrar y liberar su práctica profesional en una institución educativa. El modelo ontológico sigue los pasos de diseño de las metodoloǵıas de Grüninger y Fox’s [4] y Bravo et. al., [2].
+3. Propuesta de modelo ontológico
+La construcción de sistemas basados en ontoloǵıas requiere una metodoloǵıa clara, puesto que no solamente se trata de la construcción de un sistema, sino también de la generación de un modelo de experimentación e investigación. Se propone la metodoloǵıa de Grüninger y Fox’s y Bravo et. al.[2], para la realización de este trabajo, como ya se mencionó anteriormente. La metodoloǵıa de Grüninger y Fox’s se desarrolla en la universidad de Toronto y está inspirada para el desarrollo de conocimiento basado en sistemas usando lógica de primer orden.
+La metodoloǵıa propone identificar los principales escenarios como primer paso, es decir, posibles aplicaciones en las cuales se utilizará la ontoloǵıa. Como segundo paso de la metodoloǵıa se propone realizar una serie de preguntas denominadas como de “competencia”, las cuales serán utilizadas para determinar el alcance de la ontoloǵıa, estas preguntas y sus repuestas son usadas para extraer los principales conceptos y sus propiedades, relaciones y axiomas formales de la ontoloǵıa [4].
+3.1. Planteamiento del escenario
+El modelo ontológico brindará respuesta acerca de los trámites y requisitos que se necesitan para que un alumno de una institución educativa de nivel superior pueda realizar sus prácticas profesionales. En el caso de los requisitos el alumno podrá visualizar la lista de los documentos necesarios para cada uno de los procesos que conllevan las prácticas profesionales, los cuales son el proceso de inscripción y el proceso de liberación. De igual manera se pondrá a su alcance un listado de programas los cuales son ofertas ofrecidas por los sectores empresarial y educativo para que el alumno realice sus prácticas profesionales con ellos. En dichas ofertas se coloca todo la información relacionada como por ejemplo: nombre del programa, número de solicitantes, ubicación del lugar donde se realizarán las prácticas, nombre de la persona encargada, etc.
+130
+Juan Carlos Flores Molina, Mireya Tovar Vidal, Ana Patricia Cervantes Márquez
+Research in Computing Science 145 (2017) ISSN 1870-4069
+3.2. Preguntas de competencia
+Para la realización de este modelo ontológico y siguiendo con la metodoloǵıa se elaboraron una serie de preguntas denomindas “preguntas de competencia”, dichas preguntas se elaboran con la finalidad de tener una idea de lo que un usuario podŕıa realizar como búsqueda dentro del modelo ontológico, además de que nos ayudarán a identificar clases, relaciones, propiedades y axiomas para la realización de la ontoloǵıa. Entre las preguntas que se elaboraron se tienen las siguientes:
+1. ¿Cuál es la oficina del coordinador de práctica profesional?
+2. ¿Cuántas horas son en total de práctica profesional?
+3. ¿Qué documentación necesito para inscribir la práctica profesional?
+4. ¿Qué documentación necesito para liberar la práctica profesional?
+5. ¿Cuántos créditos tiene la práctica profesional?
+6. ¿En qué periodo puedo inscribir la práctica profesional?
+7. ¿Cuál es el horario de atención del coordinador de práctica profesional?
+8. ¿Cuáles son los tipos de programas que existen en la práctica profesional?
+3.3. Descripción de clases
+En esta fase se realizó un análisis, partiendo del escenario y de las preguntas de competencia, se identificaron las clases que contendŕıa el modelo ontológico, de igual manera se obtuvieron las relaciones y las propiedades de cada clase. En la Tabla ?? se describen las clases identificadas incluidas en el modelo ontológico y su descripción.
+En las Tablas 1 y 2 se describen las propiedades de cada una de las clases, las cuales ayudaron a almacenar información para dar respuesta a las preguntas de competencia. En la Tabla 1 se muestran las propiedades de la clase “Persona”, aśı como de sus subclases. En la tabla 2 se muestran las propiedades de las clases restantes que son “PracticaProfesional, Programa, Facultad, Tramite y Requisito”, aśı como de sus subclases.
+4. Diseño
+En este apartado se presenta el diseño de la ontoloǵıa propuesta, el diseño se realizó con la herramienta Protégé, la cual es un software de código abierto que permite construir una ontoloǵıa mediante su interfaz que ayuda al desarrollador en el proceso [7]. En la Fig. 1 se presentan las clases con las que cuenta el modelo ontológico. Las clases tienen relaciones entre ellas, es por ello que en la Fig. 2 se muestra el diagrama de las relaciones o propiedades de objeto y se describen en la Tabla 3.
+131
+Modelo ontológico para representar información sobre la práctica profesional ...
+Research in Computing Science 145 (2017)ISSN 1870-4069
+Tabla 1. Propiedades de tipo de dato de la clase Persona.
+Propiedad de tipo de Dato
+Dominio Rango
+tieneNombre Persona String tieneDireccion Persona String tieneTelefono Persona String tieneSexo Persona String tieneEmail Persona String tieneMatricula Alumno String tieneHorarioAtencion CoordinadorPracticaProfesional String tieneNoTrabajador ResponsablePrograma, CoordinadorPracticaProfesional,
+ProfesorResponsable String
+tieneOficina ResponsablePrograma, CoordinadorPracticaProfesional, ProfesorResponsable
+String
+Tabla 2. Propiedades de tipo de dato de las clases PracticaProfesional, Programa, Facultad, Tramite y Requisito.
+Propiedad de Dato Domino Rango
+tieneNombreFacultad Facultad String tieneNombreCarrera ProgramaDeEstudio String tieneNombrePrograma Programa String tieneNoPrograma Programa String tieneFechaRegistro Programa String tieneEstatus Programa String tieneFechaInicio PracticaProfesional String tieneFechaTermino PracticaProfesional String tieneCredito PracticaProfesional positiveInteger tienePeriodo PracticaProfesional String tieneDuracion Programa String tieneDuracionPP PracticaProfesional String tienePeriodoActual Programa String tieneRequisitoInscripcion Inscripcion String tieneRequisitoLiberacion Liberacion String tieneTipo Programa String
+132
+Juan Carlos Flores Molina, Mireya Tovar Vidal, Ana Patricia Cervantes Márquez
+Research in Computing Science 145 (2017) ISSN 1870-4069
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEiWeK290nDfNM_b3HQBLWORunjYauKivL-fgC8xZBSBXcYwgIBDY7fqFC8393JYa8U7wDvXqvfS9WK0Grk8eOY1eheiy2T39yD9v25YPJ2k21MdvCivwot0uO90JsFeef6JhFELA=w1100-h611-v0
+Fig. 1. Clases del modelo ontológico.
+Tabla 3. Propiedades de objeto o relaciones entre clases.
+Object Properties Domino Rango
+acargoDe ProfesorResponsable Alumno autoriza CoordinadotPracticaProfesional Liberacion,
+Inscripcion dirigidoA Programa ProgramaDeEstudio inscritoEn Alumno ProgramaDeEstudio realiza Alumno Inscripcin registraUn ResponsablePrograma Programa tiene Liberacion, Inscripcion RequisitoLiberacion,
+RequisitoInscripcion esRegistradoPor Programa ResponsablePrograma
+133
+Modelo ontológico para representar información sobre la práctica profesional ...
+Research in Computing Science 145 (2017)ISSN 1870-4069
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEls7FO0uVCjwedEvWoL2cICcURVNU6_peaUgXjLlTeDh1p0d_Pdy6oOmzqIU53_VTSV97wySxDZe8fkhKS2iOsWMrwbVJQTPaz62lOVQGDLck2FjOI9z3QlyOBcybCo79iA4hkOA=w1117-h706-v0
+Fig. 2. Relaciones entre las clases del modelo ontológico.
+5. Resultados
+En esta sección se presenta la formalización de las preguntas de competencia (ver Tabla 4) las cuales se presentaron en la sección 3.2. La evaluación de la ontoloǵıa se realizó a nivel de aplicación, es decir, a través de las respuestas que el sistema ontológico provee ante la formalización de las preguntas de competencia.
+En este caso se utiliza el lenguaje de consulta SPARQL [3] y las respuestas de las preguntas de competencia son presentadas en las Fig. 3-10 (ver columna 3 de la Tabla 4).
+6. Conclusión
+La realización de esta ontoloǵıa pretende que la información este organizada de forma más adecuada y que sea más fácil acceder a ella. Las ontoloǵıas son poderosas herramientas para estructurar la información, y muy utilizadas en ingenieŕıa del conocimiento, procesamiento de lenguaje natural, inteligencia ar-tificial, recuperación de información, análisis de sentimientos, etc. La principal contribución de este trabajo es la aplicación de una metodoloǵıa para la creación manual de una ontoloǵıa aplicada al dominio educativo para la búsqueda de
+134
+Juan Carlos Flores Molina, Mireya Tovar Vidal, Ana Patricia Cervantes Márquez
+Research in Computing Science 145 (2017) ISSN 1870-4069
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFKfdGwyJ2PVOfP3ZOp6Xq3F7ymLNwBR6vRCqlt8Eq1iFfz7F682HfCH9KhvNgdxjLdoO6NjGfndHQc6PJnLqMZzGzHkQEcZhDTp6QgbfHbgg459fpv9uTyS1jMdMIpbeg7Zb04_Q=w972-h625-v0
+Tabla 4. Formalización de las preguntas de competencia y respuestas en SPARQL.
+No Pregunta y formalización Consulta SPARQL
+1 ¿Cuál es la oficina del coordinador de práctica profesional? $∃$x$y$n (CoordinadorPracticaProfesional($x) ∧ tieneNombre($x, $n)) ∧ tieneOficina($x, $y))? $
+Fig. 3
+2 ¿Cuántas horas son en total de páctica profesional? $∃$x$y (PracticaProfesional($x) ∧ tieneDurationPP ($x, $y))? $Fig 4
+3 ¿Qué documentación necesito para inscribir la práctica profesional? $∃$x$y (Inscripcion($x) ∧ tieneRequisitoInscripcion($x, $y))? $Fig. 5
+4 ¿Qué documentación necesito para liberar la práctica profesional? $∃$x$y (Liberacion($x) ∧ tieneRequisitoLiberacion($x, $y))? $Fig. 6
+5 ¿Cuántos creditos tienen la práctica profesional? $∃$x$y (PracticaProfesional($x) ∧ tieneCredito($x, $y))? $Fig. 7
+6 ¿En qué periodos puedo inscribir la práctica profesional? $∃$x$y (PracticaProfesional($x) ∧ tienePeriodo($x, $y))? $Fig. 8
+7 ¿Cuál es horario de atención del coordinador de la práctica profesional? $∃$x$y$n (CoordinadorPracticaProfesional($x) ∧ tieneNombre($x, $n)) ∧ tieneHorarioAtencion($x, $y))? $
+Fig. 9
+8 ¿Cuáles son los tipos de programas que existen en la práctica profe-sional? $∃$x (Programa($x))? $Fig. 10
+Fig. 3. Respuesta a la pregunta 1.
+135
+Modelo ontológico para representar información sobre la práctica profesional ...
+Research in Computing Science 145 (2017)ISSN 1870-4069
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEQAoqu0f7vV9bXpmwpL6C1aR609OGGiGEo2r6uOzF48-Kd4uKdo_9XbwyXYzWWfv4YNxmOdr_rASi5XAYM5vyKoAqQgAOMrTp9gluBZ8d2nLoZDKAPzIJheRwz1Y6agwgaUVjw2g=w639-h659-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFobm2-2S4W7XQH_gFtNsFWcrfhJKElie2NekcTfk4eXSn9U3EwR8kdGL-h5NvDfXHnnMH3Ax6dgQ1TuRP7u2OphTMysNnyT7C-ESfkJlQ4ZISHShYCnPK6V18aUoY_bio0uJ980w=w641-h662-v0
+Fig. 4. Respuesta a la pregunta 2.
+Fig. 5. Respuesta a la pregunta 3.
+136
+Juan Carlos Flores Molina, Mireya Tovar Vidal, Ana Patricia Cervantes Márquez
+Research in Computing Science 145 (2017) ISSN 1870-4069
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGbQM_z6yKSHo7ihFuNt7XdPLT1kfyiRQBAzJyofa8-Mnjy-Qkijg-mKzCNpe4vNTF2FpbT9LGr1VYYL65uBwlDMqpGt_ecKVc0_59KFnkW5vZca1k5MfczK8UKrWLSd1bgZW3X0A=w642-h660-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHpztMFHDtBNyz_sFuFAIu3GIxZqsD5a8O0ed7Wv3YV5MGm8mirHqEkK3ybXPEB4KSDySWfH2ocbBWitNaEqDybWTtU6BGVfX72zrDGBoal-oD70u6Pa5fHXnCdAOP6q-cIWtmC=w639-h657-v0
+Fig. 6. Respuesta a la pregunta 4.
+Fig. 7. Respuesta a la pregunta 5.
+137
+Modelo ontológico para representar información sobre la práctica profesional ...
+Research in Computing Science 145 (2017)ISSN 1870-4069
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGelpXe81F-JDaYzEbq90aALsYVEEEcJ7LsxdPcmQ4y9pwStlJl3GONarryXVyT3TSS9FxLXevI5inwvNVI_6adB-gSL9rSZk23LrUeyXoHaTmlqe2OaPTIGxe1f83TOhn_zJ5Y=w579-h623-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEID6P1OmPWoxgoA3NE9pc5wALFRqG-CeQ-vV6u72RV5AO9YDOwmlrB_vP0pPukJ5G06Iqu7E1mwvrcBzpG6_k9iFPztLYLba1MCO3CFkyQc4uQTnU48kvoakEoRoSbnjKzNiHM=w638-h659-v0
+Fig. 8. Respuesta a la pregunta 6.
+Fig. 9. Respuesta a la pregunta 7.
+138
+Juan Carlos Flores Molina, Mireya Tovar Vidal, Ana Patricia Cervantes Márquez
+Research in Computing Science 145 (2017) ISSN 1870-4069
+https://lh3.googleusercontent.com/notebooklm/AKXwDQF7ownWeKFmStOmiWF8re2YWJMqH53CBSeQkE-f7vI4LQOTI6a_mRXGlPtFzPUX-cKvP39Fc579WsVz529wSCTCI21peLsTF0YxydwdkXYl71cc83Tfv48yPcyn-ykMt9QhLRODVg=w635-h655-v0
+Fig. 10. Respuesta a la pregunta 8.
+información acerca de trámites o servicios como es la práctica profesional a nivel superior. Como trabajo a futuro se pretende la creación de una aplicación que utilice la ontoloǵıa para hacer el poblado autómatico a nivel de instancias de cada clase definida en la ontoloǵıa y la presentación de las respuestas de las preguntas de competencia al usuario final.
+Agradecimientos. Esta investigación es apoyada por el Fondo Sectorial de Investigación para la Educación, proyecto Conacyt CB/257357. Por el proyecto ID 00478 VIEP-BUAP y por el proyecto PRODEP-SEP ID 00570 (EXB-792) DSA/103.5/15/10854.
+Referencias
+1. Baez Bagatella, J.A., Tamborell Hérnandez, A., Lasserre Chávez, H., Ramos Flores, O., Tovar Vidal, M., Vilariño Ayala, D.: Un modelo ontológico para representar la organización de una unidad educativa. In: Avances recientes en ciencias computa-cionales - CICOMP 2016 (2016)
+2. Bravo, M., Mart́ınez Reyes, F., Rodŕıguez, J.: Representation of an academic and institutional context using ontologies. Reseach in Computing Science 87, 9–17 (2014)
+3. DuCharme, B.: Learning SPARQL querying and updating with SPARQL 1.1. O’Reilly Media, Sebastopol, CA (2013)
+139
+Modelo ontológico para representar información sobre la práctica profesional ...
+Research in Computing Science 145 (2017)ISSN 1870-4069
+4. Gómez Pérez, A., Fernández López, M., Corcho, O.: Ontological Engineering with examples from the areas of knowledge Management e-Commerce and the Semantic Web. Springer (2004)
+5. Gruber, T.R.: A translation approach to portable ontology specifications. Knowl-edge Acquisition 5(2), 199–220 (Jun 1993), http://dx.doi.org/10.1006/knac.
+1993.1008
+6. Mora Arciniega, M.B., Segarra Faggioni, V.: Modelo ontológico para la repre-sentación de datos académicos y su publicación con tecnoloǵıa semántica. Opción 10, 267–282 (2016)
+7. Musen, M.A.: The protégé project: A look back and a look forward. AI Matters 1(4), 4–12 (Jun 2015), http://doi.acm.org/10.1145/2757001.2757003
+8. Reyes, C., Tovar, M., Vázquez, S.: Ontology for the description of a masters degree program in computer sciences. In: Proceedings of the XVIII International Conference on Human Computer Interaction. pp. 12:1–12:4. Interacción ’17, ACM, New York, NY, USA (2017), http://doi.acm.org/10.1145/3123818.3123836
+9. Rose Gómez, C.E., Serna Encias, M.T., Rodŕıguez Eĺıas, O.M.: Uso del lenguaje natural para la búsqueda de respuestas en un sistema de gestión de conocimiento académico. Tecnoloǵıas emergentes y avances de la computación en México Primera Edición, 155–160 (2016)
+10. Rosell León, Y., Senso Ruiz, J.A., Leiva Mederos, A.A.: Diseño de una ontoloǵıa para la gestión de datos heterogéneos en universidades. Información en Ciencias de la Salud 27, 545–567 (2016)
+11. Tabares Garćıa, J.J., Jiménez Builes, J.A.: Ontoloǵıa para el proceso evaluativo en la educación superior. Revista Virtual Universidad Cat’olica del Norte 42, 68–79 (2014)
+12. Tovar, M., Flores, J.C., Reyes, J.: An ontology for representing information over social service in an educational institution. In: Conference Special Session on Knowledge Discovery and Cloud Computing Applications. pp. 391–399 (01 2017)
+140
+Juan Carlos Flores Molina, Mireya Tovar Vidal, Ana Patricia Cervantes Márquez
+Research in Computing Science 145 (2017) ISSN 1870-4069
+
+
+
+Revista Colombiana de Computación, 2018, Vol 19, No. 1, pp. 29-38 https://doi.org/10.29375/25392115.3227
+Cite this work as Reyes-Peña,C.,Tovar-Vidal, M.& Vázquez González,C.S.(2018). Creation of a consulting tool and implementation of an ontology for a Master’s Degree Program in Computer Sciences Revista Colombiana de Computación, 19(1), 29-38. https://doi.org/10.29375/25392115.3227
+Implementación de una Ontología y herramienta de consulta para un programa de Maestría en Ciencias de la Computación
+Creation of a consulting tool and implementation of an ontology for a Master’s Degree Program in Computer Sciences
+Cecilia Reyes Peña1, Mireya Tovar Vidal1 , Concepción Stephanie Vázquez González1
+1 Faculty of Computer Sciences, Benemérita Universidad Autónoma de Puebla. Puebla, México reyesp.cecilia@gmail.com, mireyatovar@gmail.com, stephanie.vazquez@gmail.com
+(Received: 29 November 2017; accepted: 17 January 2018)
+Resumen. En este artículo, es representada una ontología manual para un programa de Maestría en Ciencias de la Computación construida con algunos elementos de las metodologías METHONTOLOGY, Grüninger y Fox, y Bravo. Se ha seguido un conjunto de pasos para identificar y representar la base del conocimiento del programa de Maestría, posteriormente son utilizados axiomas lógicos de primer orden y preguntas de competencia para evaluar la ontología. El desarrollo de un módulo en lenguaje Python es utilizado para la evaluación de la ontología a través de las preguntas de competencia definidas en la fase de diseño. Este módulo es lo suficientemente flexible para presentar preguntas predefinidas o definidas por el usuario en tiempo de ejecución y obtener resultados a las consultas que representan las preguntas de competencia. Elementos como el diagrama de jerarquía de clases y descripción de las relaciones y atributos son utilizados en la construcción de la ontología.
+Palabras Clave: Ontología, Herramienta Python, Lenguaje SPARQL.
+Abstract. In this paper, a manual ontology for a Computer Sciences Master program constructed, that uses some elements from the METHONTOLOGY, Grüninger and Fox, and Bravo’s methodologies, is presented. A series of steps to identify and represent the Master’s Degree program’s knowledge base has been followed. Afterwards, first order logic axioms and competency questions to evaluate the ontology are used. The development of a module written in Python language is used for evaluating the ontology through competency questions defined during design phase. This module is flexible enough to present predefined or defined questions by the user in running time and to obtain results to the queries representing the competency questions. Elements as a hierarchy class diagram and a description of the relations and attributes are used in this ontology’s construction.
+Keywords: Ontology, Python tool, SPARQL language.
+1. Introduction
+These days the amount of information existing in the web grows exponentially, which in turn increases the problem of its organization. A way to reduce such problem is through the usage of the
+30
+Semantic Web, in which semantics for both, information and services, is defined, so that it allows the Web to understand and satisfy content requests made not only by users but also by machines [1]. Tim Berners Lee defines it as follows: “Semantic Web is not a separate Web but instead an extension of the current one, in which information is given well-defined meaning, better enabling computers and people to work in cooperation” [2]. Ontologies are an important cornerstone of Semantic Web, for they provide a well-defined structure in order to present clear and precise information regarding a particular domain. Adolfo Lozano Tello lists the main elements for ontologies in its works [3]:
+Concepts: basic ideas intended to be formalized, i.e., the knowledge about a subject.
+Relations: they represent the interaction and link between the concepts of a certain domain.
+Functions: a relation where an element is obtained through a calculation which involves several
+elements of the ontology.
+Instances: used to represent particular objects within a concept.
+Axioms: rules or norms declared upon relations in which the elements of the ontology should
+meet with. In 2009, a model for ontology evaluation is proposed by E. Ramos, H. Nuñez y R. Casañas; it mentions that the most important aspects of an ontology are: (1) correct and legible (understandable) use of the ontology targeted for every audience language and for each one of the ontology’s elements; (2) good taxonomy design (structure); (3) use of a proper coding language; (4) its applicability; etc. [4] Representation of information, regarding educational and academic institutions’ information that uses ontologies, has been previously proved to be useful when describing information in an organized and structured way. These institutions’ information also possess a well-defined and organized structure [5], [6]. The Semantic Web technologies have also proven to be really useful in the everyday life. When applied in daily life settings, these tools give us direct power when searching better and more accurate results [7].
+In this work, the creation and implementation processes of an ontology, in the representation of a Master’s Degree program knowledge-base, will be presented. This document uses as its main information source the study areas, professors, administrative personnel, students, and available courses of the master’s program, as well as the relation each entity has between each other. For consulting and referencing this ontology, a graphic tool that contains some predefined questions, a console for SPARQL language and a graph about the structure of ontology have been created.
+This work is mainly focused on users that do not know what to ask. The flexibility of the ontology allows them to search and navigate through information, without having a precise informational target, thanks to the language in which the ontology is implemented.
+This document is organized as follows: Section 2 specifies the ontology design. First, the scenario for the competence area is presented through a taxonomy, so to get to a definition regarding ontology classes and the relations between them. After that, a series of questions expected to be answered through the ontology querying, are also defined. A formal definition is made for the classes and its attributes, as well as, for the description of the ontology’s relations and axioms. Section 3 covers the formalization of the competency questions defined in Section 2, plus the results of such queries obtained through the consulting tool and its features. Section 4 presents the conclusions of this research.
+2. Ontological implementation
+Several methodologies for ontology construction have been defined, as mentioned by Corcho, M. Fernández-López and A. Gomez-Pérez [8]. In this work elements of the approach suggested by Grüninger and Fox [9], as well as, some suggested by the METHONTOLOGY methodology [10] and M. Bravo [6], are used. Grüninger and Fox’s method is based on the design of systems with a knowledge base using first order logic. First, the scenario in which the ontology is applicable is defined, followed by the generation in natural language of the so-called “competency questions”, whose objective is to determine the ontology reach. These questions and its corresponding answers are used to extract the main
+https://lh3.googleusercontent.com/notebooklm/AKXwDQExhxePvZVyYlhloScaDj4V-kabh72nlfCDo4aScC_cugITRQYKYOJ4qFV5Dmj2HPx3y7dvazWAS-eRxB2KvvOLqz9kQtQnt7FNF2_bQnFcNzf3mP11UXoipV3PsHqecjpPMmNS=w1280-h523-v0
+concepts, as well as their relations, properties and axioms within the ontology. The formality of this method based on classical logic allows us to transform informal scenarios into computational models. The elements of METHONTOLOGY borrowed for the design are the following: taxonomy construction for the knowledge-base to be represented; class description tables; attributes and relations within classes; and rules and instance’s attributes.
+2.1 Scenario presentation
+The use of ontologies to represent a knowledge-based within a certain domain has the purpose to facilitate the understanding of such domain, and to obtain better information on the subject. The relevant information about the Master’s degree in Computer Science could be represented in a hierarchic diagram generated in the Protégé software [11]. Such diagram presents two existing knowledge generations and their application lines: Software Technologies and Computing Applied to Sciences and Engineering (see Figure 1). These two lines, in turn, comprise two specialization areas each one.
+Figure 1. Hierarchy class diagram.
+The professors within the Master’s program belong to one of the aforementioned areas, and some of them also perform administrative duties such as Graduate School Coordinator, or Secretary of Investigation. Furthermore, there is administrative personnel, which does not make part of the academic personnel. Each student, like professors, belongs to an area; and the courses to be taken correspond to a given area, apart from three first semester courses that are given to all students regardless of their research area. The remaining subjects are part of the formative level within each area. All personnel have a unique ID that identifies them; for both students and academic personnel there is information regarding their highest academic degree obtained (Bachelor, Master, PhD), in addition to their personal data such as name, age and gender.
+2.2 Competency questions
+Competency questions are an important part in the ontology design steps because they allow defining the domain and scope of the ontology. The proposed ontology looks for answers to similar questions to the following:
+1. Which students belong to the Data Bases and Information Retrieval area? 2. Which courses were taught in 2016? 3. To which area does the Graduate School Coordinator belong? 4. How many professors belong to the Software Technologies investigation line? 5. Which professors taught a basic subject?
+31
+32
+6. Which professor gives the Data Mining subject? 7. How many administrative workers are there in the program? 8. How many students took the Programming subject? 9. What is the average age of the students in the Master’s Degree program? 10. In which period (academic term) the course Information Retrieval was offered?
+The ontology knowledge base must be capable to answer such questions. At this phase, the questions are presented in natural language.
+2.3 Class definition
+The following entities were found after an analysis of the scenario from the competency area (see Table 1). A mixed strategy was used (top-down and bottom-up) to identify the main concepts [10].
+Table 1. Classes’ definition.
+Class Definition
+Investigation Line This class groups the two main investigation lines into the Master’s program.
+Software Technologies Subclass of Investigation Line, represents a line of generation and application of knowledge.
+Computing Applied to Sciences and Engineering
+Subclass of Investigation Line, represents a line of generation and application of knowledge.
+Data Bases and Information Retrieval
+Subclass of Software Technologies, represents a specialization area.
+Distributed Systems Subclass of Software Technologies, represents a specialization area.
+Engineering of Intelligent Systems
+Subclass of Computing Applied to Sciences and Engineering, represents a specialization area.
+Mathematical Computing Subclass of Computing Applied to Sciences and Engineering, represents a specialization area.
+Person This class includes all the different individuals that belong to the Master’s program.
+Professor Subclass of Person, groups the academic personnel working in the Master’s program.
+Basic Staff Professor Subclass of Professor, the personnel that belongs to some investigation area.
+Assistant Professor Subclass of Professor, it is the personnel that do not belong to some investigation area.
+Academic Comitee Subclass of Basic Staff Professor and Assistant Professor, in charge or the student admission program.
+Area Representative Subclass of Basic Staff Professor and Assistant Professor, in charge of solving area related problems.
+Administrative Personnel Subclass of Person, groups all the people with an administrative position, they can be also a Professor at the same time.
+2.4 Relations and attributes description
+Within the ontology, there are certain regarding the instances of the ontology itself. To begin to describe these constraints it is necessary to consider the necessary objects’ attributes to complement the information (See Table 2).
+Table 2. Objects’ attribute description.
+Just like objects have attributes, the classes have relations with each other. The following table describes on detail the relations showed before (See Table 3). These relations can be visually observed in the following diagram, the relations can be represented as a graph where each class is presented as a node, and the edges between nodes are the so-called relations between classes (see Figure 2).
+33
+Class Definition
+Student Subclass of Person, contains the students into the Master’s program.
+Subject This class groups all the subjects taught at the Master’s program.
+Basic Subject Subclass of Subject, groups all the subjects that are taught to all the students regardless of their area.
+Formative Level Subject Subclass of Subject, groups all the subjects that are taught to all the students according to their area.
+Formative Level Optative Subject
+Subclass of Formative Level Subject, groups all the subjects that are taught to all the students according their area, but the content of the course is chosen by the corresponding academy.
+Attribute Class Type Range Cardinality
+hasName Person, Subject String Unbounded 1:1
+hasDegree Person String Unbounded 1:1
+hasAge Student Integer Positive Integer
+1:1
+hasEmail Person String Unbounded 1:N
+hasPeriod Subject String Spring, Fall 1:1
+taughtInYear Subject Integer Positive Integer
+1:1
+hasGeneration Student Integer Positive Integer
+1:1
+hasPosition Administrative Personnel String Unbounded 1:N
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGFgRSXjskDOVKVa-_b5LPJTYOLXC7i7MKbJWn7gzLjrxWUCPxClHEeCYGYrmboOFZpFV5ejSLwqLaV5OmiC7kSNYM8WHou3isgwkztPcV0E2lH17xR6eys32GuIYgU4U2LCU6n9Q=w1280-h520-v0
+34
+Table 3. Classes’ relation description.
+Figure 2. Relations between classes diagram.
+The axioms defining the rules for the ontology are listed in the following table (See Table 4).
+Relation Domain Range Cardinality
+hasMember
+Data Bases and Information Retrieval, Distributed Systems, Engineering of Intelligent Systems, Mathematical Computing
+Student, Professor 1:N
+hasArea Student, Professor
+Data Bases and Information Retrieval, Distributed Systems, Engineering of Intelligent Systems, Mathematical Computing
+1:1
+hasSubject Student Subject 1:N
+hasStudent Subject Student 1:N
+isTaughtBy Subject Professor 1:1
+teachesSubject Professor Subject 1:1
+hasAdvisor Student Professor 1:1
+hasAdvised Professor Student 1:1
+35
+Table 4. First Order Logic Axioms of the Ontology.
+3. Results
+This section first presents the formalization of the competence questions formulated in section 2.2. These have been formalized in natural language, since they are going to be presented in such way to the user of the ontology (See Table 5).
+Table 5. Competency questions formalization.
+Name Description Expression Class or Relation
+Sole Role A student cannot be a professor at the same time
+NOT[EXIST(Student(?x) AND Professor(?x))] Student, Professor
+Sole Contract A basic staff professor cannot be an assistant professor at the same time
+NOT[EXIST (BasicStaffProfessor(?x) AND AssistantProfessor(?x))]
+Basic Staff Professor, Assistant Professor
+Sole Subject A subject can be taught just once time in a unique period and year
+IF(Subject(?x), Subject(?y) AND ?x.hasName=? y.hasName) THEN (? x.hasPeriod!=? y.hasPeriod Or ?x.taughtInYear!=? y.taughtInYear)
+Subject
+Related Tutorial A professor can be advisor just to a student from the same area
+IF(Professor(?X), Student(?Y) AND has Advisor (?Y,?X) THEN (?x.hasArea=? y.hasArea)
+Professor, Student
+Formalization in Natural Language
+Which students belong to X area?
+Which courses were taught in X year?
+To which area does the administrative personnel and professors belong?
+How many professors belong to X investigation line?
+Which professors taught a basic subject?
+Which professor gives X subject?
+How many administrative personnel there are in the program?
+How many students took X subject?
+What is the average age of some kind of person in the Master’s program?
+At which period the course X was offered?
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHxsZhHI4qoy8oISqb3zIDaJrAs1dCUXTvw_xvS-ZUg_gdIepXA719earWrku6Vpsk5_GfaYFSWgExuo7J4b1afveHNUZrA3GWegtl76tF5noZXqhnewyNqOXu8A_PNnms_V3HnYw=w1019-h238-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEZgp17HyW3EP0dw5D5YhL3qqhCu1zLJMR0yVVQBW6pgHFi1Dr-SSoUJ4pAy9hRmPXJc6Qaawi_V4gNKML2idwEyZUbk2NZBN-DKEbyEr9ZoQ_NYVgjOWZ7GI-XFMajqxRI6jom=w972-h649-v0
+36
+In order to validate the correct construction of the manual ontology, it is necessary to answer the previous questions and to verify the veracity of those results. A consulting tool (Ontholopy) was made using the Python programming language in order to provide to the user a useful and easy-to-use tool for such queries. The ontology is fed to the consulting tool using a RDF file [12]. The consulting tool has a well-defined list of the main competency questions. They are presented to the user using natural language for a better and easier understanding, moreover, the consulting tool also provides a way to introduce new questions made by the user. These questions are formalized in SPARQL language and introduced to the tool to obtain the related answer. SPARQL is a standardized language for RDF queries, normalized by the World Wide Web Consortium (W3C) [13]. Once the consulting tool is initialized a screen like the following is presented to the user (see Figure 3).
+Figure 3. Consulting Tool GUI.
+This window contains the list of the well-defined competency questions, the different options can be browsedusingthearrowkeys↑or↓.Oncethedesiredquestionisselected,itisnecessarytoclickoverthe “Consult” (Do Query) button and the correspondent answer will be displayed (see Figure 4).
+Figure 4. Answer to the competency question is displayed.
+It must be highlighted that the tool also includes a button named “See Graph". This element shows a graph that corresponds to the knowledge-base of the ontology, where the subjects and objects are represented by nodes and its hierarchy is represented by the edges of the graph (see Figure 5).
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHbvTJ6Qu7ZuTMDeNTDCMKhQX21FDIu9X5qBmeixA629o_xPjFbFvgTx43lDt8PKVSILFRFRddh2vo6PfMAHcbqjjJX89bKrkj2gS1ROB1BMwXbmWOBn_dUlXwwTRU-iSBE7LYV=w1280-h769-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHW4ge6QiCZrKDcsBVUm3sAMKd9LV6wBQB7KKKMr-ozGTeJxD2zM16q3uQnnKYSJ3NwsTYfeQFgr09GLSNoNmy4HTFdiceDQOZFtdvCgaUS-xc8TyxTuBAPUXGgBuY1iEVH1Jb9Vg=w964-h942-v0
+37
+Figure 5. Ontology’s corresponding graph.
+When the user defines their own questions the way to introduce them to the consulting tool is through the “Online Query" option. When this option is selected, a new blank text box is showed. In this text box the user can type in SPARQL language the new query (see Figure 6).
+Figure 6. Customized query for the ontology.
+38
+4. Conclusions
+Ontologies are powerful tools for information description. Using them to model the information of any structured environment, allows us to answer questions related to the competence area, and to infer knowledge that will also be important for the users of said ontology. Furthermore, the integration of such data with content for Semantic Web, can bring new benefits from intelligent agents, and this information can be accessible for a larger number of users globally.
+References
+[1] K. Loudon, Developing Large Web Applications: Producing Code That Can Grow and Thrive, First Edit. O’Reilly Media, Inc., 2010.
+[2] T. Berners-Lee, J. Hendler, and O. Lassila, “The semantic web,” Sci. Am., vol. 284, no. 5, pp. 34–43, 2001. [3] A. Lozano Tello, “Ontologías en la Web semántica,” in I Jornadas de Ingeniería Web’01, 2001, p. 4. [4] E. Ramos, H. Núñez, and R. Casañas, “Esquema para evaluar ontologías únicas para un dominio de
+conocimiento,” Enlace, vol. 6, no. 1, pp. 57–71, 2009. [5] J. A. Baez and M. Tovar, “Un modelo ontológico para representar la organización de una unidad educativa,” in
+Avances recientes en Ciencias Computacionales -CiComp 2016, 2016, pp. 54–61. [6] M. Bravo, F. Martínez-Reyes, and J. Rodríguez, “Representation of an Academic and Institutional Context Using
+Ontologies,” Res. Comput. Sci., vol. 87, pp. 9–17, 2014. [7] L. Feigenbaum, I. Herman, T. Hongsermeier, E. Neumann, and S. Stephens, “The Semantic Web in Action,” Sci.
+Am., vol. 297, no. 6, pp. 90–97, 2007. [8] O. Corcho, M. Fernández-López, and A. Gómez-Pérez, “Methodologies, tools and languages for building
+ontologies. Where is their meeting point?,” Data Knowl. Eng., vol. 46, no. 1, pp. 41–64, 2003. [9] M. Grüninger and M. S. Fox, Methodology for the design and evaluation of ontologies. 1995. [10] A. Gómez-Pérez, M. Fernández-López, and O. Corcho, Ontological Engineering: with examples from the areas
+of Knowledge Management, e-Commerce and the Semantic Web. Springer, 2006. [11] M. A. Musen, “The protégé project: a look back and a look forward,” AI Matters, vol. 1, no. 4, pp. 4–12, Jun.
+2015. [12] Python, “Python Software Foundation. Python Language Reference, version 3.6.1,” 2017. [Online]. Available:
+http://www.python.org. [13] W. W. W. Consortium, “SPARQL 1.1 Query Language, 2013.,” 2013. [Online]. Available: https://www.w3.org/
+TR/sparql11-query.
+About the authors
+Cecilia Reyes Peña Current student of the Master in Computer Sciences at the Benemérita Universidad Autónoma de Puebla and specializing in Data Bases and Information Retrieval Area. Puebla, México.
+Mireya Tovar Vidal SNI I researcher in the Faculty of Computer Sciences at the Benemérita Universidad Autónoma de Puebla. Puebla, México.
+Stephanie Vázquez González Current student of the Master in Computer Sciences at the Benemérita Universidad Autónoma de Puebla and specializing in Data Bases and Information Retrieval Area. Puebla, México.
+METODOLOGÍAS DE DISEÑO
+METHONTOLOGY
+▪ Esta metodologa fue desarrollada por el grupo de Ingeniería Ontológica de la Universidad Politécnica de Madrid y es propuesta para el desarrollo de ontologías por la fundacion de Agentes Fsicos Inteligentes (FIPA).
+▪ Methontology proporciona guías sobre como llevar a cabo el desarrollo de la ontología a través de las actividades de especificación, conceptualización, formalización, implementación y mantenimiento.
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGagNYTTEB_opbSq1zzxz4kRR44DZxJYHYDDtbNiMgtnH1rt3xUkJlKiFMFyE0KhzHnfpohDXWfvjGMqR0t9aOi2otPcLYKCvDm-xvpUfi_0J9lXk7FOjdcFXZ0lt8OKEE55YlVZg=w1280-h751-v0
+METHONTOLOGY
+ACTIVIDADES
+▪ Especicación: permite determinar por qué se construye la ontología, cúal será su uso y quienes serán sus usuarios finales.
+▪ Conceptualización: se encarga de organizar y convertir una percepción informal del dominio en una especificación semi - formal, el resultado de esta actividad es el modelo conceptual de la ontología.
+▪ Formalización: se encarga de la transformación de dicho modelo conceptual en un modelo formal o semicomputable.
+▪ Implementación: construye modelos computables en un lenguaje de ontologías (Ontolingua, RDF Schema, OWL, etc.). La mayor parte de las herramientas permiten llevar a cabo esta actividad de manera automática.
+▪ Mantenimiento: se encarga de actualización y/o corrección de la ontología en caso de ser necesario.
+COMPONENTES
+▪ De igual manera Methontology propone la utilización de los siguientes componentes para la conceptualización de las ontologías.
+▪ Los conceptos: son objetos o entidades considerados desde un punto de vista amplio, normalmente estan organizados en taxonomías en las cuales se pueden aplicar mecanismos de herencia.
+▪ Las relaciones: representan un tipo de asociacion entre conceptos del dominio. Si la relacion une dos conceptos se denomina relacion binaria.
+▪ Las instancias: se utilizan para la representacion de individuos dentro de la ontología.
+▪ Las constantes: son valores numéricos que no cambian en un largo periodo de tiempo.
+▪ Los atributos: describen propiedades.
+▪ Axiomas formales: son expresiones lógicas siempre verdaderas que suelen utilizarse para denir restricciones en la ontología.
+▪ Las reglas: se utilizan normalmente para inferir conocimientos en la ontología, tales como valores de atributos, instancias de relaciones.
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFDCDkUVOY_kqTzPsUIZGIs7QXT06dk9Rlk6JRj8B2xwX6uPHnsyj7A5HMIuC8AQ8PEBbjefl5KUFkCT1f1nWIhl25bLEcbUcBCHQb3TlV7w9egkPIOPuOlt4-YGNNTUX7zfGW4=w1276-h1104-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHbDm-5JQCxxqBhSCOEhtpGpLTTioPlNLDO-Qhfm6T2yNQhghAmge9fl-KeRivPxawwqg4gOHQtAUBqVDmLizsA4hAR6xLaB1vXw41n3MWurVYw84dfXNpCdFkocRYHjMBD3Ne0pQ=w609-h278-v0
+GRÜNINGER AND FOX’S
+▪ Esta metodología esta inspirada en el desarrollo de sistemas basados en el conocimiento que utiliza lógica de primer orden.
+▪ Es una forma formal para la construcción y evaluación de ontologías.
+▪ Etapas
+ETAPAS DE LA METODOLOGÍA GRÜNINGER AND FOX'S.
+▪ Identicar escenarios motivadores: El desarrollo de las ontologías está motivado
+por escenarios relacionados con las aplicaciones que utilizara la ontología. Un escenario tambien proporciona un conjunto de soluciones intuitivamente posibles para resolver los problemas del escenario.
+▪ Elaborar preguntas de competencia informales: Son una serie de preguntas que la ontología puede responder, en otras palabras, determinan que tipo de problemas puede soportar la ontología. Se recomienda que las preguntas de competencia sean definidas de manera estrategica, es decir, que las preguntas de competencia de más alto nivel, tengan que ser resueltas con las preguntas de competencia de más bajo nivel.
+▪ Especificación de la terminología en lógica de primer orden: Una vez que se han planteado preguntas informales de competencia para la ontología nueva o la extendida propuesta, la terminología de la ontología debe especificarse utilizando la lógica de primer orden.
+▪ Especificación de la terminología en lógica de primer orden. Para construir la ontología en lógica de primer orden, el diseñador debe llevar a cabo tareas de formalización en lógica de primer orden:
+▪ Identificar objetos en el universo de discurso. Ejemplos de objetos, que son instancias del dominio de viajes son: Paris, Madrid, London, New York, Flight IB210, Bus 125, Train C4, Hotel Palace in Madrid, Hotel Travel Lodge in Newcastle, etc.
+▪ Identifica predicados. Los predicados uniarios son usados para representar conceptos, predicados binarios para atributos, y relaciones binarias y predicados n-arios para relaciones n-arias. Ejemplos de predicados que representan conceptos son:
+▪ transport-means ($transport)
+▪ bus ($bus)
+▪ train ($train)
+▪ traveler ($traveler)
+▪ young-traveler ($traveler)
+▪ adult-traveler ($traveler)
+▪ old-traveler ($traveler)
+▪ destination ($destination)
+▪ lodging ($lodging)
+▪ camping ($camping)
+▪ hotel ($hotel)
+▪ travel-information ($travelinfo)
+▪ location ($location), etc.
+▪ Ejemplos de predicados que representan atributos son:
+▪ traveler-name ($traveler,$string)
+▪ hotel-name ($hotel,$string)
+▪ bus-number ($bus,$integer), etc.
+▪ Ejemplos de predicados que representan relaciones binarias son:
+▪ traveler-name ($traveler,$string)
+▪ hotel-name ($hotel,$string)
+▪ bus-number ($bus,$integer), etc.
+▪ Escribe las preguntas de competencia en forma formal usando una terminología formal.
+▪ “Given a set of traveler’s preferences (cultural travel, mountain travel, beach travel, etc.) and some economical constraints, which destinations are the most appropriate? ”
+▪ $∃$x $y (destination ($x) ∧ travel-information ($y) ∧ wants-to-travel (c,$y) ∧ age(c,a) ∧ preferences(c,e) ∧ max-expense(c,b) ∧ $has-destination ($y, $x)) ?
+▪ c is a traveler, b is the maximum quantity that the traveler can spend, a is the age of the traveler, and e are its preferences.
+▪ Especifica axiomas usando lógica de primer orden. Esta metodología propone usar axiomas para especificar las definiciones de terminos en la ontología y restricciones en su interpretación; los axiomas son definidos como una sentencia en primer orden usando predicados de la ontología. Ejemplo:
+▪ a traveler is a young traveler if and only if his age is equal or lower than 29.
+▪ $∀$x (traveler ($x) ∧ (∃ $y integer($y) ∧ age($x,$y) ∧ $($y<30)) young-traveler($x))
+▪ Para representar la relación Subclass-Of la implicación lógica puede usarse:
+▪ ∀$x (local-bus($x) →bus($x))
+▪ Si los axiomas propuestos no son suficientes para representar las preguntas de competencia formales y para caracterizar las soluciones a las preguntas, se agregan otros axiomas u objetos.
+▪ Teoremas de integridad: Una vez que se formulen formalmente las preguntas de competencia, debemos definir las condiciones bajo las cuales se completan las soluciones a las preguntas. Esto constituye la base de los teoremas de integridad para la ontología.
+▪ Los teoremas de integridad también pueden proporcionar un medio para determinar la capacidad de extensión de una ontología, al hacer explícito el papel que desempeña cada axioma para probar el teorema.
+▪ Cualquier extensión de la ontología debe preservar los teoremas de integridad.
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGtO_qIfb6FjLPP_QrM-uu6Bs74yk_Tkfa-e3YwJdSJ5nEoBSrh2km8c1uH2dSEwT9bxwkCEZTSn38SToBuJPUjIr_66bqgYKetlUZdFNidEcnaqtY91aNzc8xg5XtEXHr3kx_8=w1280-h509-v0
+PROTÉGÉ
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGWeOK21L3VWJhOP961ZTJGNTPGvSgDfMvjWyK-yqZLcQkYe5Z3Ip5WBrup-zfnXKJcN86rqTQngr8pkpuOGWWtNy7HJjIIxIJ0ckqz9MaTuwBJje7P2vxGaI3t3-4Oa1Vj99RkJw=w1280-h905-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFYcVqJDMvkBgDlNMFqBObbJIBVrqBrpzZU5qbAFsCLBPw8kDOqEiK3KfoZR9g9qymixVWshrsdsXvYEegTaY7qFsSGjj75orFDae4Gxk_ywFbjcOCLHb-3bDV_HGwVV9FJDoj8=w1180-h678-v0
+▪ Conjunto de axiomas
+▪ Mother Woman  Parent
+▪ Woman  Person   hasGender.Female
+▪ Parent  Person   hasChild.Person
+▪ Grandmother Woman   hasChild.( hasChild.Person)
+https://lh3.googleusercontent.com/notebooklm/AKXwDQE367nX0oHawOapSc5N7ED-n7ryWrr8FPCNyIMLreCK2bxIca2CcIChFKOYeS6Nfc7MXrq8lgc7ga7H9oZSLCsV0Lqyv_fopktySndsnMDYSadIVuEgrn_ysEoe_T-Q3Rzno9nBfA=w1241-h1280-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGQ5pxnPtRWirN3OV5IB7sqdX-wRYe6AfPWPFZJI0zMJFeQ1EgPps4nqApGDelYwm9SyZUs-0MxFBW7vWbnXHCgB_FnkEgZ5Qb39vXbcePHEw1VqKrwI9OaL6LFmVT1ixKfGWKV=w1172-h698-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEjKVYInSKPgBri23sjh7byQOXXytXiexW8jR1KQ-N9_nCf-7SeqzNbTJiovt13D_d_TbAZ2UDWTgoJY0k33b7Mv4awnt2IRunm1MK04vzmeaRA32QdBgabeon1alAwaHRU40kp=w922-h660-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFkImM1VPZNro5oCH0r5aQIFPwwaIGw87n2xNyvKI8US-K8aRomq_yzyIap-8QMaUaa7NB8D1XpIiL2Zvff270JSXFmJ-pKxKCuYfYrL_ZeCdCwJK3sBNnVvu4lmnF8YjjApeWb=w1039-h735-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQF5kKB1_h0xfxQ4V9TbowNC1UPlusQ0D9xUJH4S4VGX7zwpHO1p88s9Am8lxe43aE87WUiv71ymTa2CPED-lhNu80DwiTEeKDnY67Z-atvPkHIyMjGR9xbKLLJwnnthfLcpZTKc=w1022-h720-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQF0sD5NBdN1cTjuj6RJfzIwx5tzHhouQ2N2Q590CUE-5GwSHLzs9bbCTQf9GiDeZkgAFKLPKVpZbLaCvqRaSYbahweZzmMvUpY3Ol4qQRfRtO1cHT5Do7mbebFlb9-YlLbzvY8f7g=w1280-h905-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFAPkQSTIaNWMdR8vZp_uN3SJJS9WRNBF3NAK-i2bmTD7_PEwz8njelSm7KReUKUsak1hZmd3GTV1LCv96-S84SWg97imSPXLcbEkA8KAuz_ovhIJmFZEJhpAS_nAOQ_Nnh5WUXJw=w544-h560-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQG3y2znM21l5J2d7s7BOdkZbvul-_C0mjhdxUQpWqGzu6VYJ3MFvZRKirYrv5B__r9uVOczYSGr85-K368Uahrp6MDZrK6RE4MoPXyZOPGp3wHGMUu8hk50su6HtW0ugHCGbeXKmw=w772-h584-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGhN_bS5_xgVPkL97_rMz7b44x1iVUYOdH6KrUPtRSlY6oSFwXnDhjiJgk9fzPLFCxHHjTg2GBa6zVWM4QMHJepnq-NdgdXks1vkV-851Wehmo8h5ToK0rdw9VvIeoCwsBLUuWx6g=w774-h562-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQF6zfvSGGg1EAlZeYDVAJhsF9TPoWLDY-vxeeK4SXGPan7JWQm_-syqTzK0xFB3YBlqY13lXmA-36oLMzmkJ0c9C8zySvGJjGUolQ_hAZg4CUHwCc-5Cg-31jyYqR0lEOV1y-ZEpg=w772-h566-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQE5oPkwbm8tYnVpHmezigN1VjgJ8o4hdgCDH-Kl7aCq7Ah8xtduCzkzEFiq_KdJkNCGxHHMHDehefhucv-Kv4nAPXsk0IwwLq0h-z8y0szGz0gpDpRkNcPZIEOPraSq0UpoBraEbg=w840-h580-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFFBtBuOdLoPCPK6D2511f5dOzAnvqBBiyhGrljb3WIpmoTfKMbboO_zE5xDt_7mhDvuFLR8e29NttDKOT4g51xdm7zg1rzO5EZO7JyyW48rIHmIFr94w8kG5iBT6k9YXs1PY6Y=w840-h574-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQF7Q6u1hdYMFODszRv3cr9-b9W9-rVMJuS-dp4XTP06l8pKjV5AvfVQOF80PInyW3zsKec5V5OqlMfsB88dD2Hmd5-CMj4CFGO1FZ72RDJxDoZa38RzM52o4jzcV2uVVuw9IVSZtw=w882-h572-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFBVrOM0X04q1UeKoGANqUkuxKUhPTDyHh3RXhvoIK_N7MI1qX_TOtILg3bmGCZPFgddri5neYTaCV5PiTmmba7NfREUALsPPdfONoKDUryIusHJjjHGlqULNML2BufuuPp7kSDGQ=w886-h568-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEhFDdkn2g0jkD_39AFufoG---so5PffoFFu6kHxBLpOAUAncm9rByVqkYAaVl7lWLTIQogpm_Nkcz1WDPrcEU6vJj1R0M3JoW7Jrgw_DzRWJrLRfJyyQ8xpXhbkkF-qjqUuY2SJA=w880-h564-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHyJ60CC6cvHPe6SwxBdia3lBTZYS0QlDt2Vto6zDFrzr5SBrjQIEpvCQLeDDXmDfZj1nd2uzfAN-iPPNoaZrM9W4RYCz1GEB1f3CcrsDFJ_AT5QgvwU464t7ZRlVRRAd-vMM-5=w884-h580-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHX1L0-HYH-ucBztwFifb3xKr6F8F7yzwNhdaWB1ifcJY0yIX-NOYCOFkt-FrtirdrOjBkbd75-vX71k-PJHFEOWU5-ikJV3OGq0cxHY7H1TmzLlApDqb8uH_Gd4eTX4Ll2L090rQ=w882-h578-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQER2erwE4hPdrPwGyK8-Pnizk7hNdPfDw-c5Ic9ZlUoR-gtGaj4Zqh4sDD0CTz_O41_OA6oPrrvf_RB-TAisi1RH2BAbh6EC64grr0Oq0u0og9AJiBgdHGgqpV7h9p5UnEPoL_yEQ=w882-h564-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQE5WqS-1Nk4aUcTZH6CUbopHaOUBwnBEcc7henCAO1j-TxyDPOIb3GVyEC0ailro7nUXBPHFWp2W3D8SV77JLXmgROo-U4pq2nkYYVKmgWTwaLQfEpf1NTVZfnXf6cgOzAEY946=w886-h574-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQF6nI76fakg3bnxXbslN8PbkzTWxR53SIfICgRq3DbsOyQ8C9b4D2N-oL0t6KPMCM93Io3eOgUH3VancpSMnoXuuY1ALiTmB4al9G6i6jHJbHkzfHfMYB5Xgc5cBJNsgo-_fwWFOQ=w880-h576-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEnXXDCFLrLB7PkoyDpCJJHpKyNdfwltZ5WaFw9oMgKSYZ3ln4Z074Jfu27NTPBaDolM1raYbg90pexkwfvpTsbfBV4xv911rdInz9g0xwPWDkcjCzyvt3WIiSPMUQ2qMIRHb1Exg=w874-h566-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGDzrga78KE182nM24ZQBvLXBwLotYbdYIdEvmJxIlYMoBOfGcYd_IhbLbCubW_PuNwaRr3PD2sgj9JPkCLU6zNjD-szMUfsMmGKk9fsgGwCARVaAXZVhxDnRM5RPvkYZUXAGNx=w880-h574-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGXQNndcA6qsdGPbVm4L9OQcJv15FcXs8iS2c3yDBVyO3xKJ6fr6xrc72pkUDip4rJUIT9hAvBYGwCuWFp60mC3hA2bwMlRzj7Qyr1I8WgEZKglawGckdkgNy1uc7LN1_9ZCcUF=w1084-h400-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHMUzxDYvHEuJnMLezUJ2AKacbT-xPVyv0WKjsuh_PXLSkOz8o51mndwoK8pb3sl2uyWHEztVfVkyZa5RBgU-86ZNSFMLVLdly4guwjipyXWDxxrg8c8YZuTyB3WCp-bL6Ve2zQag=w1084-h514-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEm2SaYKTtynZqqgp2jmgrxHPmmGN2ZiOkcOWrYqhcEMHYMhZWtauq1Gq7Wx-MMuHlTBHK7QBs5z91rc8rLADrr9UvI2uDzFawjfla4fLXTgASUbbLJMcxyM3FNmf9Wu3h0g2toRg=w1084-h480-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQH5jR08qOgEGqz__XUrSUoRZqrLWQpBOhF_ej1j_nsettEZQEoHVQLc_B3WUDvogCxgWU5JZkQFI9E3whOpCUj5kqVMj7nOMRsbMm-yx_32Q0cSqCsoj0Yw83HjA-GGJI2UWnp3nA=w356-h372-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGjl1g5gp-nStR0dEO0l_wbwvu5naYimQwbnA_CLm9kWyN3ALuWyVn2gPVYZDZYhzcSmlCoI0PcNcz3vouRrFHgf6mbkgYxxdvZvtbz6vHNUM6JnV09ODwRCwj5gPV5xuUefXhS3g=w1084-h500-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGf4iVOH3zpnV8oIPPDMsGJkHsHvOy96XJzYkzziS9GFqej5fE0cznGs9hCRmjhQDI4D5in_T-1b3yWm1es5qZB4OzHk67iYlTRIGu_CopsAsaPI9A5_MYYDLJIlZMv_AytWVkW=w1076-h374-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEJ3Hmx7tKJmqQrDXqEteFLzs3mkZSrD4RovQpfz-eCoP7kbSR8Cl7nwC3HV3SkM3piSoLax_lvKEraI-DL1xuca6xAmR7Po63aIjz-PBGZLImtdf6mT6EZYtPpqpLXJ8hQSzh9PQ=w737-h1280-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEh2UmLEg8TZIiulw-qLodWjRkZTJcpv5_zuHSKMOIGbxRNAgSNVIjFBNcwbvwcExApGoKhlL2_ap-bgYT-jKIa6-DebDxBFi6J8wb0A2Lcvh5K1GcETqdcUHtwqr3Sgriffph_=w735-h1280-v0
+RAZONADOR
+
+Ingeniería ontológica
+¿Qué es la ingeniería ontológica?
+o Definición de términos en el dominio y relaciones entre ellos
+o Definición de conceptos en el dominio (clases)
+o Organización de los conceptos en una jerarquía (jerarquía subclase-superclase)
+o Definir qué atributos y propiedades (slots) pueden tener las clases y restricciones sobre sus valores.
+o Definir individuos y completar los valores de los slots
+o “the set of activities that concern the ontology development process, the
+ontology life cycle, and the methodologies, tools and languages for
+building ontologies” Gomez-Perez et al, 2004
+https://lh3.googleusercontent.com/notebooklm/AKXwDQH6JktLgCs-4ZX5DiysUw08pMdK-ub3iP-L_8riRwrQYVTZgVn9F8DM5zmtyrgyWP80J8UYNe0qk4Wg942SoQtg483vQP3UgnjQWUaWH1srhZo4tRqQUeHDgi1N0LyrfeXRrO7RHQ=w453-h392-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEx9ktMnrj69w7f9VZnoBPDK33w9n6eXuTbtEncdvVALC_2RyEm6d2WHEDrQg7qjMZsDzwN3qSwhKgt5qlmSQijgDQn1qHSY7jikdbeAsOiQfrJAq1EwrkTksznWWNae9t-jA-bsg=w437-h392-v0
+https://lh3.googleusercontent.com/notebooklm/AKXwDQH47lVsqQTJA87N6Cj4kKjrNbn0jtlolbZsShRcdJIGH_ycnqcszmwUu38yXIou3IQZ4Zcy_kOW3TAtyC3Jnwlo9wJc6X5qSRr5o49bLy_PoAdgOEuE2ysxYcwHl4gdtstereWc5g=w461-h437-v0
+Contexto historico
+O n to lo gía
+Filosofía
+Representación del conocimiento y lógica
+Inteligencia Artificial
+¿Qué es una ontología?
+ An ontology defines the basic terms and relations comprising the vocabulary of a topic area, as well as the rules for combining terms and relations to define extensions to the vocabulary
+Neches, R.; Fikes, R.; Finin, T.; Gruber, T.; Patil, R.; Senator, T.; Swartout, W.R. Enabling Technology for Knowledge Sharing. AI Magazine. Winter 1991. 36-56
+ An ontology is an explicit specification of a conceptualization
+Gruber, T. A translation Approach to portable ontology specifications. Knowledge Acquisition. Vol. 5.
+1993. 199-220
+¿Qué es una ontología?
+ An ontology is a hierarchically structured set of terms for describing a domain that can be used as a skeletal foundation for a knowledge base
+B. Swartout; R. Patil; k. Knight; T. Russ. Toward Distributed Use of Large-Scale Ontologies Ontological Engineering. AAAI-97 Spring Symposium Series. 1997. 138-148
+ An ontology provides the means for describing explicitly the conceptualization behind the knowledge represented in a knowledge base
+A. Bernaras;I. Laresgoiti; J. Correra. Building and Reusing Ontologies for Electrical Network Applications ECAI96. 12th European conference on Artificial Intelligence. Ed. John Wiley & Sons, Ltd. 298-30
+¿Qué es una ontología?
+“An ontology is a formal, explicit specification of a shared conceptualization”
+Studer, Benjamins, Fensel. Knowledge Engineering: Principles and Methods. Data and Knowledge Engineering. 25 (1998) 161-197
+Abstract model and
+simplified view of some
+phenomenon in the world
+that we want to represent
+Machine-readable
+Concepts, properties
+relations, functions,
+constraints, axioms,
+are explicitly defined
+Consensual
+Knowledge
+¿Qué es una ontología?
+ Una ontología es una descripción explicita y formal de conceptos en un
+dominio de discurso:
+ Conceptos o clases
+ Propiedades de cada concepto describiendo características y atributos de los conceptos (slots = roles o propiedades)
+ Restricciones en propiedades y atributos (facetas = restricciones de rol)
+ Individuos – instancias de clases
+ Una ontología define
+ Un vocabulario común
+ Un conocimiento compartido
+¿Qué es una ontología?
+ Clases
+ Son el centro de muchas ontologías
+ Describen conceptos en el dominio.
+ Ejemplo: la clase de vinos representan todos los vinos. Vinos específicos son instancias de esa clase.
+ Una clase puede tener subclases que representan conceptos que son más
+específicos que la superclase.
+ Por ejemplo: dividimos la clase de todos los vinos en rojo, blanco y rosa.
+Alternativamente, podemos dividir una clase de todos los vinos en espumoso y no espumoso.
+ Slots describen propiedades de clases e instancias.
+https://lh3.googleusercontent.com/notebooklm/AKXwDQE0FcrnDsk0OcfXvIaT1KzaboPHXFC5g5JyqoT-4J_KBnCuaW4k3LAYvWAm1DyznQtf6uNd5VY8N8bqUY0USpvqeN-lQyW88O-hdcXHvWJKHYwoZVEhq4pBqG4PkpM56bDt1GiG=w1182-h590-v0
+Ejemplo: ontología dominio vinos
+¿Por qué desarrollar una ontología?
+ Para compartir conocimiento común de la información estructurada.
+ Entre personas
+ Entre agentes de software
+ Para habilitar el reúso del dominio de conocimiento
+ Para evitar el “re-invento de la rueda”
+ Para extenderlas y describir el dominio de interés
+ Hacer suposiciones explícitas del dominio de conocimiento
+ Son útiles para nuevos usuarios quienes aprenden el significado de los términos en el dominio
+ Separar el dominio de conocimiento desde el conocimiento operacional
+ Es otro uso común de las ontologías. Podemos describir la tarea de configuración de un producto a partir de sus componentes de acuerdo a especificaciones requeridas e implementar un programa que hace independiente esa configuración de los productos y de los componentes en sí.
+ Desarrollamos una ontología de componentes de PC y características y aplicamos el algoritmo para configurar PCs a la medida. Usamos el mismo algoritmo para configurar elevadores si “alimentamos” nuestra ontología con elevador como componente.
+¿Por qué desarrollar una ontología?
+ Analizar el conocimiento de un dominio
+ es posible una vez que una especificación declarativa de los términos esta
+disponible. El análisis formal de los términos es extremadamente valioso al intentar reusar ontologías existentes y al extenderlas.
+ Desarrollar una ontología de un dominio no es la meta en sí.
+ Desarrollar una ontología es comparable a definir un conjunto de datos y
+sus estructuras para que otros programas los usen.
+ Métodos que resuelven problemas, aplicaciones independientes del
+dominio, y agentes de software usan ontologías y bases de conocimiento
+construidos a partir de las ontologías como datos.
+Desarrollo ontológico contra
+modelado orientado a objetos
+Una ontología
+ Refleja la estructura del mundo
+ Es frecuente la estructura de los conceptos
+ La representación física actual no es un problema
+Una estructura OO
+ Refleja la estructura de los datos y
+código
+ Es usual el comportamiento
+(métodos)
+ Describe la representación física
+de los datos (long, int, char, etc.)
+Desarrollo de ontologías
+ Definir términos en el dominio y relaciones entre ellos
+ Definir conceptos en el dominio (clases)
+ Organizar los conceptos en una jerarquía (jerarquía de subclase –
+superclase)
+ Definir que atributos y propiedades pueden tener las clases y las restricciones sobre sus valores (slots)
+ Definir individuos y llenar los valores de los slots (instancias)
+Una simple metodología de ingeniería
+de conocimiento
+ No existe ni una sola forma o ni una sola metodología “correcta” para desarrollar ontologías.
+ Abordaremos los puntos generales que deben ser tomados en consideración y
+ofreceremos uno de los procedimientos posibles para desarrollar una ontología.
+ Se describe un enfoque iterativo en el desarrollo de la ontología: empezamos
+con una primera pasada aproximada en la ontología.
+ A continuación, revisar y perfeccionar la ontología en evolución y completar los
+detalles.
+ En el camino, se discuten las decisiones de modelado que un diseñador tiene
+que hacer, así como los pros, los contras, y las implicaciones de las diferentes soluciones.
+Reglas de diseño
+1. No hay una forma correcta de modelar un dominio - siempre hay alternativas viables. La
+mejor solución casi siempre depende de la aplicación que tienes en mente y las extensiones que anticipas.
+2. El desarrollo de ontologías es un proceso necesariamente iterativo.
+3. Los conceptos en la ontología deben ser cercanos a los objetos (físicos o lógicos) y relaciones en tu dominio de interés. Esos son muy comúnmente sustantivos (objetos) o verbos (relaciones) en oraciones que describen tu dominio.
+ Es decir, decidir para que vamos a usar la ontología y cuán detallada o general será la ontología guiará a muchas de las decisiones de modelamiento a lo largo del camino.
+ Recordar que una ontología es un modelo de la realidad del mundo y los conceptos en la ontología deben reflejar esa realidad.
+ Después de que hayamos definido una versión inicial de la ontología, podemos evaluarla y depurarla usándola en aplicaciones o métodos que resuelvan problemas o discutiéndola con expertos en el área.
+ En consecuencia, casi seguramente necesitaremos revisar la ontología inicial. Este proceso de diseño iterativo probablemente continuará a través del ciclo de vida entero de la ontología.
+Proceso de desarrollo de la ontología
+ Proceso iterativo:
+Determina
+el ámbito
+Considera el reúso
+Enumera
+términos
+Define clases
+Define propiedades
+Define
+restricciones
+Crea instancias
+Determina
+el ámbito Considera
+el reúso Enumera
+términos
+Considera el reúso
+Define clases
+Enumera
+términos
+Define clases
+Define
+propiedades
+Define clases
+Define
+propiedades
+Define
+restricciones
+Crea instancias
+Define clases
+Crea
+instancias
+Considera el reúso
+Define
+propiedades
+Define
+restricciones
+Crea
+instancias
+Determina el dominio y ámbito
+ ¿cuál es el dominio que la ontología cubrirá?
+ ¿Para qué usaremos la ontología?
+ ¿Para que tipos de preguntas la información en la ontología debería
+proporcionar respuestas?
+ ¿quién usará y matendrá la ontología?
+Determina
+el ámbito
+Considera el reuso
+Enumera términos
+Define clases
+Define
+propiedades
+Define
+restricciones Crea
+instancias
+Las respuestas a estas preguntas puede cambiar durante el ciclo de vida de la ontología
+Paso 1. Determina el dominio y ámbito
+de la ontología
+ Iniciamos definiendo el alcance de la ontología. Respondiendo a las
+siguientes preguntas básicas:
+ ¿Cuál es el dominio que la ontología cubrirá?
+ ¿Para qué usaremos la ontología?
+ ¿Para qué tipos de preguntas la información en la ontología deberá proveer respuestas?
+ ¿Quién usará y mantendrá la ontología?
+ Las respuestas a esas preguntas pueden cambiar durante el proceso del
+diseño de la ontología, pero en cualquier momento ellas ayudaran a limitar el alcance del modelo.
+Ejemplo
+ Consideremos la ontología de vinos y alimentos que se introdujo antes. El
+dominio de la ontología es la representación de alimentos y vinos. Planeamos usar esta ontología en las aplicaciones que sugieran buenas combinaciones de vinos y alimentos.
+ Naturalmente, los conceptos que describen diferentes tipos de vinos, tipos principales de alimentos, la noción de una buena combinación de vino y alimento y la mala combinación figuraran en nuestra ontología.
+ Al mismo tiempo, es improbable que la ontología incluya conceptos para gestionar inventarios en un establecimiento vinícola o empleados en un restaurante aunque esos conceptos están de alguna manera relacionados a las nociones de vino y alimento.
+ Si la ontología que estamos diseñando será usada para ayudar en el procesamiento de lenguaje natural de artículos en las tiendas de vino, seria importante incluir sinónimos e información de las varias clases de palabras a las cuales una palabra puede ser asignada para los conceptos de la ontología. Si la ontología será usada para ayudar a los clientes de un restaurante a decidir quévino ordenar, necesitamos incluir información del precio de venta al por menor. Si es usada por compradores de vino que almacenan el vino en bodegas, el precio de venta al por mayor y la disponibilidad serán necesarios. Si la gente que mantendrá la ontología describe el dominio en un lenguaje que es diferente del lenguaje que usan los usuarios de la ontología, tendremos que proveer el mapeo entre los lenguajes.
+Preguntas de competencia
+ Una de las formas de determinar el alcance de la ontología es
+bosquejando una lista de de preguntas que la base de conocimientos
+basada en la ontología debería ser capaz de responder.
+ Esas preguntas servirán después como prueba de control de calidad:
+ ¿La ontología contiene suficiente información para responder esos tipos de
+preguntas?
+ ¿Las respuestas requieren un nivel particular de detalle o representación
+de un área particular?
+ Las preguntas de competencia son solamente un bosquejo y no necesitan
+ser exhaustivas.
+Ejemplo:
+ En el dominio de vino y comida, las siguientes son posibles preguntas de
+competencia
+ Which wine characteristics should I consider when choosing a wine?
+ Is Bordeaux a red or white wine?
+ Does Cabernet Sauvignon go well with seafood?
+ What is the best choice of wine for grilled meat?
+ Which characteristics of a wine affect its appropriateness for a dish?
+ Does a bouquet or body of a specific wine change with vintage year?
+ What were good vintages for Napa Zinfandel?
+ A partir de esta lista de preguntas, la ontología incluirá la información de
+varias carácteristicas de vinos y tipos de vinos, años de cosechas (buenos y malos), clasificación de alimentos que importan para elegir un vino
+apropiado, combinaciones recomendadas de vinos y comidas.
+Paso 2. Considera reusar existentes
+ontologías
+ Casi siempre vale la pena considerar lo que otra persona ha hecho y verificar si podemos refinar y extender recursos existentes para nuestro dominio y tarea particular.
+ Reusar ontologías existentes puede ser un requerimiento si nuestro sistema necesita interactuar con otras aplicaciones que ya se han dedicado a ontologías particulares o vocabularios controlados.
+ Muchas ontologías ya están disponibles en forma electrónica y pueden ser importadas dentro un entorno de desarrollo de ontologías que estás usando.
+ El formalismo en el cual una ontología está expresado a menudo no interesa, puesto que muchos sistemas de representación de conocimiento pueden importar y exportar ontologías.
+Determina el ámbito
+Considera
+el reuso Enumera
+términos
+Define clases
+Define
+propiedades
+Define
+restricciones Crea
+instancias
+Paso 3: Enumerar términos importantes
+para la ontología
+ Es útil escribir una lista con todos los términos con los que quisíeramos hacer enunciados o dar explicación a un usuario.
+ ¿Cuáles con los términos de los cuales quisíeramos hablar?
+ ¿Qué propiedades tienen esos términos?
+ Es importante obtener una lista integral de términos sin preocuparse del recubrimiento entre los conceptos que representan, relaciones entre los términos, o cualquier propiedad que los conceptos puedan tener, o si los conceptos son clases o slots.
+Determina el ámbito
+Considera el reúso
+Enumera
+términos
+Define clases
+Define
+propiedades
+Define
+restricciones Crea
+instancias
+Paso 3: Enumerar términos importantes
+para la ontología
+ Por ejemplo, términos importantes relativos a los vinos incluirán vino, cepaje, establecimiento vinícola, localidad, color del vino, cuerpo, sabor, contenido de azúcar; diferentes tipos de alimentos, tales como pescado y carne roja; subtipos de vino tales como vino blanco, etc.
+ Los siguientes dos pasos (desarrollando la jerarquía de clases y definiendo
+las propiedades de los conceptos (slots)) están estrechamente
+relacionadas.
+ Es difícil hacer primero uno de ellos y luego hacer el otro.
+ Típicamente, creamos unas cuantas definiciones de los conceptos en la
+jerarquía y luego continuamos describiendo las propiedades de esos
+conceptos y así sucesivamente.
+ Esos dos pasos son también los más importantes en el proceso de diseño
+de la ontología.
+Paso 4. Definir las clases y la jerarquía
+de clases
+ Enfoques para desarrollar una jerarquía de clases:
+ top-down
+ comienza con la definición de los conceptos más generales en el dominio y posteriormente la especialización de los conceptos.
+ bottom-up
+ comienza con la definición de las clases más específicas, las hojas de la jerarquía, con el subsecuente agrupamiento de esas clases en conceptos más generales.
+ combinado
+ es el resultado de una combinación de los enfoques top-down y bottom-up: primero definimos los conceptos más sobresalientes y luego los generalizamos y especializamos apropiadamente.
+Determina el ámbito
+Considera el reúso
+Enumera
+términos
+Define clases
+Define
+propiedades
+Define
+restricciones Crea
+instancias
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHaQ2u9Yt3tDGuJ7L1gwPurWeP8ETcCbwosHy7A0pkLsRQspqgHCTclBGgCDNKiFXMtJ5sjrPsw51t0g6WIaVn4V2TnmESIIXEdME6ZI-qCwuQAs-ClaS9ONwf_QME-CJqJqKTcDw=w580-h389-v0
+Paso 4. Definir las clases y la jerarquía
+de clases
+Paso 4. Definir las clases y la jerarquía
+de clases
+ El enfoque combinado es a menudo el más fácil para muchos desarrolladores
+de ontologías, puesto que los “conceptos del medio” tienden a ser conceptos más descriptivos en el Dominio.
+ Si tiendes a pensar en vinos distinguiendo primero la clasificación más general, entonces el enfoque top-down podría funcionar mejor. Si prefieres comenzar listando ejemplos específicos, el enfoque bottom-up podría ser el más apropiado.
+ Sea cual sea el enfoque que elijamos, usualmente comenzaremos definiendo las clases.
+ De la lista creada en el Paso 3, seleccionamos los términos que describen objetos que tienen existencia independiente en lugar de términos que describen esos objetos. Esos términos serán las clases de la ontología y llegarán a ser pilares en la jerarquía de clases.
+ Podemos también ver a las clases como predicados unarios: preguntas que tienen un argumento. Por ejemplo, “¿Este objeto es un vino?” Los predicados unarios (o clases) se diferencian de los predicados binarios (o slots): preguntas que tienen dos argumentos. Por ejemplo, “¿El sabor de este objeto es fuerte?” “¿Cuál es el sabor de este objeto?.
+Paso 4. Definir las clases y la jerarquía
+de clases
+ Organizamos las clases en una taxonomía jerárquica preguntando si
+siendo una instancia de una clase, el objeto necesariamente será (i.e., por
+definición) una instancia de alguna otra clase.
+ Si una clase A es una superclase de la clase B, entonces cada instancia de
+B lo es también de A.
+ En otras palabras, la clase B representa un concepto que es un “tipo de”
+A.
+ Ejemplo:
+ Cada vino Pinot Noir es necesariamente un vino rojo. Por lo tanto, la clase Pinot Noir es una subclase de la clase Vino Rojo.
+Paso 5. Definir las propiedades de las
+clases: slots
+ Las clases solas no proporcionan suficiente información para responder las preguntas de competencia, del paso 1. Una vez que ya definimos algunas de las clases, debemos describir la estructura interna de los conceptos.
+ Ya tenemos la lista de clases desde la lista de términos, creadas en el paso 3. Muchos de los restantes términos son comúnmente propiedade de esas clases. Esos términos incluyen, por ejemplo: wine’s color, body, flavor y sugar content and location de un winery.
+ Para cada propiedad en la lista, debemos determinar que clase describe. Estas propiedades llegan a ser slots añadidos a las clases. Entonces, la clase Wine tendrá los siguientes slots: color, body, flavor, y sugar. Y la clase Winery tendrá el slot location.
+Determina el ámbito
+Considera el reúso
+Enumera
+términos
+Define
+clases
+Define
+propiedades
+Define
+restricciones Crea
+instancias
+Paso 5. Definir las propiedades de las
+clases: slots
+ Hay varios tipos de propiedades de objeto que pueden llegar a ser slots en una ontología:
+ propiedades “intrínsecas” tales como el sabor de un vino;
+ propiedades “extrínsicas” tales como el nombre de un vino, y el área de donde proviene;
+ partes, si el objeto es estructurado; pueden ser “partes” físicas y abstractas (e.g., los platos de una comida)
+ relaciones con otros individuos; éstas son las relaciones entre miembros individuales de una clase y otros ítems (e.g., el productor de vino, representando una relación entre un vino y un establecimiento vinícola, y la uva con la cual el vino es producido.)
+Determina el ámbito
+Considera
+el reúso Enumera
+términos
+Define
+clases
+Define
+propiedades
+Define
+restricciones Crea
+instancias
+Paso 5. Definir las propiedades de las
+clases: slots
+ Todas las subclases de una clase heredan los slots de esa clase. Por
+ejemplo, todos los slots de la clase Vino serán heredados por todas las
+subclases de Vino, que incluyen Vino Rojo y Vino Blanco. Agregaremos
+un slot adicional, nivel de tanino (bajo, moderado, o alto), a la clase
+Vino Rojo. El slot nivel de tanino será heredado por todas las clases que representan vinos rojos (tales como Bordeaux y Beaujolais).
+ Un slot deberá estar aplicado a la clase más general que pueda tener
+esa propiedad. Por ejemplo, el cuerpo y color de un vino deberán estar aplicados a la clase Vino, puesto que ésta es la clase más general
+cuyas instancias tendrán un cuerpo y un color.
+Paso 6. Definir las facetas de los slots
+ Los slots puedes tener diferentes facetas que describen:
+ el tipo de valor,
+ valores admitidos,
+ el número de los valores (cardinalidad), y
+ otras carácteristicas de los valores que los slots pueden tomar.
+ Ejemplos:
+ el valor del slot nombre (como en “el nombre de un vino”) es una cadena. nombre es un slot con String como tipo valor
+ El slot produce (como en “un establecimiento vinícola produce tales vinos”)
+puede tener valores mútiples y los valores son instancias de la clase Vino.
+Paso 6. Definir las facetas de los slots
+ Cardinalidad del slot
+ La cardinalidad de un slot define cuantos valores un slot puede tener.
+ Algunos sistemas solamente distinguen entre cardinalidad simple (admitiendo a lo sumo un valor) y cardinalidad múltiple (admitiendo cualquier cantidad de valores).
+ Ejemplo:
+ Los vinos producidos por un establecimiento vinícola particular completan el slop produce que es de cardinalidad múltiple para la clase Establecimiento vinícola.
+ Cardinalidad mínima y máxima para describir la cantidad de valores de un slot con más precisión.
+ Tipo de valor de los slots
+ String, Number (float, integer), boolean, enumerated, …
+Recomendaciones
+ Dominio y rango de un slot
+ Si una lista de clases que definen un rango o un dominio de un slot incluye una
+clase y sus subclases, remover la subclase.
+ Ejemplo: Vino y Vino Rojo -- > solo Vino
+ Si una lista de clases que definen un rango o dominio de un slot contiene todas
+las subclases de la clase A, pero no la clase A, el rango debería contener solamente la clase A y no las subclases.
+ Ejemplo: Vino blanco, vino rojo, vino rosa -- > Vino
+ Si una lista de clases que definen un rango o dominio de un slot contiene unas
+cuantas subclases de la clase A, considerar si la clase A daría una definición de rango más apropiada.
+Paso 7. Crear instancias
+ El último paso consiste en crear instancias individuales de clases en la jerarquía.
+ La definición de una instancia individual de una clase requiere (1) elegir una clase, (2) crear una instancia individual de la clase y (3) rellenar los valores del slot.
+ Chateau-Morgon-Beaujolais es una instancia de la clase Beaujolais con los siguientes valores de slots:
+ Cuerpo: Ligero Color: Rojo Aroma: Delicado Nivel de tanino: Bajo Cepaje: Gamay (instancia de la clase Uva) Productor: Chateau-Morgon (instancia de la clase Establecimiento vinícola) Región: Beaujolais (instancia de la clase Región-Vino) Azúcar: Seco
+Definición de las clases y de la
+jerarquía de clases
+ La jerarquía depende de los posibles usos de la ontología, el nivel de detalle que es
+necesario para la aplicación, preferencias personales, y algunas veces requerimientos de compatibilidad con otros modelos.
+ Recomendaciones
+ Asegurarse que la jerarquía de clases es correcta
+ Una relación “is-a”
+ “ tipo-de”
+ Una subclase de una clase representa un concepto que es un “tipo de” concepto que la superclase representa.
+ Utiliza siempre la forma singular o plural al nombrar las clases
+ Transitividad de las relaciones jerárquicas
+ Si B es una subclase de A y C es una subclase de B, entonces C es una subclase de A
+ Las clases y sus nombres
+ Las clases representan conceptos en el dominio y no las palabras que denotan esos conceptos.
+ Los sinónimos para el mismo concepto no representan clases diferentes.
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFMrpV1A1IEbUA3iUZ50kW0uSxvZtq7phFECiGJQlhNNvgIxVS-ocMtXsLlhmjJMfbuu9b_BvIt52lJhnwrqlDMkquh6g8rSW9JDiupf2CqOwtc-vlPayCt2g_sdMQp_J7PgqaXKA=w1280-h385-v0
+ Clases hermanas en una jerarquía de clases
+ Todas las clases hermanas en una jerarquía (excepto para las que están al nivel
+de la raíz) deben estar al mismo nivel de generalidad.
+ Si una clase tiene solamente una subclase directa, puede existir un problema de modelamiento o sino la ontología no está completa. Si hay más de una docena
+de subclases para una clase dada, entonces categorías adicionales intermedias pueden ser necesarias.
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHV0x4e1Hg__coQqLY3vYSHvlJmGC14rjYgcb8xsfdQOJfisGVlZ8nqCGiUs_ljKzT5tShyyO8-4zLp2qVR63qsuSjo704lGLNYYPdNUIk8lzSeCqkHuj9EoFS7Href-JN2C6S7cA=w1170-h1050-v0
+ ¿Cuándo introducir nuevas clases en
+la jerarquía?
+ La subclases de un clase usualmente
+1) tienen propiedades adicionales que la superclase no tiene, o
+2) diferentes restricciones de las de las
+superclase , o
+3) participan en relaciones diferentes
+que la superclases.
+ Algo que podamos decir acerca de
+esta clase que no podamos decir
+acerca de la superclase.
+Recomendaciones
+ Usar singular o plural para los nombres de los conceptos.
+ Algunas metodologías de bases de conocimiento sugieren usar convenios sobre el uso de prefijos y sufijos en los nombres para distinguir entre clases y slots.
+Referencias
+ Ontology Development 101: A Guide to Creating Your First Ontology”
+by Natalya F. Noy and Deborah L. McGuinness
+http://protege.stanford.edu/publications/ontology_development/ontology
+101.html
+
+Owlready2
+1
+Owlready2
+ Biblioteca de Python diseñada para trabajar con ontologías OWL.
+ Permite:
+ Crear, cargar y modificar ontologías
+ Trabajar con clases, propiedades e individuos
+ Ejecutar razonamiento lógico
+ Instalación
+ pip install owlready2
+2
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGDn_UQDaeZfi3l3JR_UnQa7KGA0-1jAJu3vYiiA5MufrK5Lxach-Ax_MUpSTPOEUX1ghzg6h2f96Lcgg9oCtFRR8f6t52pUXgrVhOPKVlGSh765FL0ET7OAesKSu1_255ptwqwbg=w1280-h459-v0
+Instalando owlready23
+Creando/Cargando ontologias
+Función Código clave ¿Qué hace?
+Inicialización onto = None Crea la variable donde se guardará la ontología.
+Crear ontología onto = get_ontology(uri)
+Crea una nueva ontología a partir de un URI
+ingresado por el usuario y
+abre el menú de trabajo.
+Cargar ontología onto = get_ontology(path).load()
+Carga una ontología existente desde un archivo
+.owl
+4
+Agregando clases
+Código ¿Qué hace?
+if onto is None: Verifica si hay una ontología cargada antes de trabajar.
+nombre = input("Favor de insertar la clase a insertar: ")
+Solicita al usuario el nombre de la nueva clase.
+onto.search_one(iri="*" + nombre) Revisa si el elemento nombre (clase, instancia, propiedad) ya existe en la ontología
+padre = input("Introduce la clase de la que esta nueva clase será
+subclase (presiona ENTER para que
+sea subclase de 'Thing'): ")
+Pide la superclase (clase padre); si se presiona enter se usa Thing como clase padre.
+types.new_class(nombre, (Thing,)) Crea la nueva clase como subclase de Thing si no hay padre.
+p = onto.search_one(iri="*" + padre) Busca la clase padre dentro de la ontología.
+types.new_class(nombre, (p,)) Crea la nueva clase como subclase de la clase padre encontrada.
+5
+Agregar propiedades
+Código ¿Qué hace?
+nombre = input("Propiedad a agregar: ") Solicita al usuario el nombre de la nueva propiedad.
+onto.search_one(iri="*" + nombre) Busca si el elemento nombre ya existe en la ontología para evitar duplicados.
+tipo = input(1 ObjectProperties / 2 DataProperties: ")
+Pregunta al usuario si la propiedad será de tipo ObjectProperty (relación entre individuos) o
+DataProperty (relación con datos).
+types.new_class(nombre, (ObjectProperty,)) Crea la propiedad como ObjectProperty (relación entre individuos).
+types.new_class(nombre, (DataProperty,)) Crea la propiedad como DataProperty (relación con valores como texto o números).
+6
+Agregar instancias
+Código ¿Qué hace?
+c = input("Clase a la que pertenecerá: ")
+Pide al usuario el nombre de la clase a la que pertenecerá la instancia.
+n = input("Nombre de la instancia: ")
+Pide el nombre de la nueva instancia.
+claseSeleccionada = onto.search_one(iri="*" + c)
+Busca la clase dentro de la ontología.
+onto.search_one(iri="*" + n) Revisa si ya existe una instancia con ese nombre para evitar duplicados.
+claseSeleccionada(n) Crea la instancia dentro de la clase encontrada.
+7
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGVG2kvgLFketaQgWwozLMeuejzfluBadYylcYmtHBEDz7envKZ7JVbl1CoM9GuP0_dhxv9sLmOj-N1kWuOUlmddmI99FBevdT_XpelVKAljWex4zXCseDLOMiUl36tINecLootxQ=w50-h48-v0
+Agregando propiedades avanzadas
+Código ¿Qué hace?
+p.is_a.append(FunctionalProperty) Define la propiedad como funcional
+p.is_a.append(InverseFunctionalProperty) Define que la propiedad es única en sentido inverso.
+p.is_a.append(TransitiveProperty) Lapropiedadestransitiva(A→ByB→C⇒A→C).
+p.is_a.append(SymmetricProperty) La relación es simétrica (A B).
+p.is_a.append(AsymmetricProperty) No puede haber relación en ambos sentidos.
+p.is_a.append(ReflexiveProperty) Todo elemento se relaciona consigo mismo.
+p.is_a.append(IrreflexiveProperty) Ningún elemento se relaciona consigo mismo.
+8
+Insertando dominio y rango
+Código ¿Qué hace?
+p = onto.search_one(iri="*" +
+input("Propiedad: "))
+Busca cualquier elemento cuyo URI termine
+o contenga el texto que el usuario escribió
+d = onto.search_one(iri="*" + input("Dominio:
+")) Solicita y busca la clase que será el dominio
+r = onto.search_one(iri="*" + input("Rango: ")) Solicita y busca la clase que será el rango
+p.domain = [d] Asigna el dominio de la propiedad
+p.range = [r] Asigna el rango de la propiedad
+9
+10
+Código ¿Qué hace?
+q = input("Consulta SPARQL: ") for r in onto.sparql(q):
+print(r)
+Pide una consulta SPARQL al usuario, la ejecuta en la ontología y muestra los resultados.
+r = Imp() r.set_as_rule(regla)
+Crea una regla lógica y la añade a la ontología para que el reasoner la use.
+c.is_a.append(p.some(destino)) Define una restricción: la clase c debe tener al menos una relación p hacia destino.
+c.is_a.append(p.only(destino)) Define que todos los valores de la propiedad p en c deben ser solo de tipo destino.
+c.is_a.append(p.min(n)) Establece una restricción: c debe tener al menos n valores de la propiedad p.
+c.is_a.append(p.max(n)) Establece una restricción: c puede tener como máximo n valores de la propiedad p.
+nombres = input("Clases separadas por coma: ").split(",")
+clases = [onto.search_one(iri="*" + n.strip()) for n
+in nombres] if all(clases):
+Pide varias clases al usuario, las busca en la ontología y las declara disjuntas entre sí
+Ver información
+Código ¿Qué hace?
+def ver_clases(): for c in onto.classes():
+print(c.name)
+Recorre todas las clases de la ontología y muestra sus nombres.
+def ver_instancias(): for c in onto.classes():
+for i in c.instances():
+print(f"{i.name} ({c.name})")
+Recorre todas las clases y muestra sus instancias (individuos) indicando a qué clase
+pertenecen.
+def ver_inferencias(): for i in onto.individuals():
+clases = "“
+for c in i.is_a: clases = clases + c.name + ", “
+print(i.name, ":", clases)
+Recorre todos los individuos y muestra las clases a las que pertenecen
+11
+Python ¿Qué hace?
+sync_reasoner_pellet() sync_reasoner()
+Ejecución de razonador pellet Ejecucón de razonador Hermit
+c.is_a c.equivalent_to
+c.disjoints()
+Muestra las clases a las que pertenece c Muestra equivalencia lógica
+Devuelve las clases que son disjuntas con c
+p.is_a.append(FunctionalProperty) p.is_a.append(TransitiveProperty)
+p.is_a.append(SymmetricProperty)
+La propiedad p es una FunctionalProperty La propiedad p es una TransitiveProperty
+La propiedad p es una SymmetricProperty
+onto.save(file="archivo.owl") Guardar en un archivo OWL.
+destroy_entity(obj) Elimina completamente un elemento (clase, individuo o propiedad) de la ontología.
+obj.name = nuevo Cambia el nombre de una entidad dentro de la ontología.
+prop = getattr(s, p_name) Obtiene dinámicamente una propiedad p_name del sujeto s.
+prop.remove(v) Elimina un valor v de una propiedad prop (borra una relación específica).
+hija.is_a.append(padre) Define jerarquía: una clase “hija” se convierte en subclase de “padre”.
+p1.equivalent_to.append(p2) Declara que dos clases son equivalentes
+AllDisjoint(props) Indica que un conjunto de clases o propiedades son
+12
+
+RDF Y RDFS
+▪ RDF es un modelo universal que permite describir recursos
+▪ definidos en ciertos vocabularios
+▪ RDF no asume ni define ningún tipo de semántica de un dominio concreto
+▪ En RDF Schema pueden definirse:
+▪ Clases y propiedades
+▪ Jerarquías y herencia entre clases
+▪ Jerarquías de propiedades
+RDFS- CLASES E INDIVIDUOS
+▪ Hay que distinguir entre:
+▪ Cosas concretas (individuos) del dominio.
+▪ Ej. ”Pedro Bueno", "Lógica"
+▪ Clases o conceptos = Conjuntos de individuos que comparten algunas propiedades (rdfs:Class)
+▪ Ej. "Profesor", "Asignatura", "Estudiante", ...
+▪ Los individuos que pertenecen a una clase también se llaman instancias
+▪ La relación entre un individuo y la clase se define mediante rdf:type
+RDF SCHEMA – RANGO Y DOMINIO
+▪ El uso de clases permite declarar restricciones de Rango y Dominio
+▪ Ejemplo: daClaseDe
+▪ Dominio: Persona
+▪ Rango: Asignatura
+Persona Asignagtura daClaseDe
+Dominio Rango
+RDFS – JERARQUÍAS
+▪ Las clases pueden organizarse en jerarquías
+▪ subclassOf define que una clase es una subclase de otra
+▪ A es una subclase de B si todo individuo de A pertenece a B
+▪ Entonces, B es una superclase de A
+▪ Una clase puede tener múltiples superclases
+subclase
+superclase
+Animal
+MamíferoAve
+Elefante PerroCanario
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGJsOBDVF-4iY8zd8jWPSut4ylBHJzl-LHynQK9mSEbqTwt-aNupKRZoJbO0O_mkEYOfXnloUx-UAd1lHKtCuUZh02XEw-h-1AY4sTdbtZ6kGKONlVKZWSFnj70u60iTo-9UCiDZQ=w350-h176-v0
+RDFS – JERARQUÍA DE PROPIEDADES
+▪ Jerarquías entre propiedades subPropertyOf
+▪ Ej. Ser padre es una subpropiedad de ser progenitor
+▪ P es una subpropiedad de Q sii si P(x,y) entonces Q(x,y)
+ONTOLOGÍAS
+▪ Filosofía
+▪ disciplina que estudia la naturaleza y organización de la realidad.
+▪ Metafísica, Aristóteles la define como
+▪ La ciencia del ser.
+▪ Computación, se utiliza como un artefacto y se define como:
+▪ Un vocabulario compartido que describe un determinado dominio
+▪ Un conjunto de supuestos sobre los términos de dicho vocabulario, generalmente se utiliza un lenguaje formal manipulable automáticamente.
+EVOLUCIÓN
+▪ SHOE (Simple HTML Ontology Extensions) Univ. Maryland, 1996
+▪ Permite definir ontologías en documentos HTML
+▪ Objetivo = Facilitar búquedas y anotaciones de documentos
+▪ OIL (Ontology Inference Layer)
+▪ Sintaxis RDF(S) y primitivas de representación del conocimiento en marcos
+▪ Se basa en el uso de description logics.
+▪ DAML (DARPA Agent Markup Language)
+▪ Proyecto americano de creación de lenguaje para ontologías
+▪ DAML-OIL. Proyecto conjunto que será la base de OWL
+▪ OWL (Web Ontology Language) desarrollado en W3C (2004)
+ONTOLOGÍAS
+▪ Ontologías: Conjunto de términos y relaciones entre ellos que describen un dominio de aplicación concreto.
+▪ Esquema conceptual de un dominio dado, que facilita la comunicación y compartición de información entre diferentes sistemas
+▪ Son quienes realmente aportan el significado
+▪ Definen
+▪ Posibilidad de inferencias implícitas (herencia)
+▪ Ofrece las bases para integrar el uso de herramientas de razonamiento y/o reglas para inferir nuevo conocimiento.
+vocabulario para expresar conceptos
+propiedades, relaciones, una jerarquía de clases, para crear instancias
+ONTOLOGÍAS
+▪ Definción
+▪ A formal explicit specification of a shared conceptualization
+▪ Conceptualization: una forma de entender/describir un dominio
+▪ Shared: compartida/consensuada por un grupo
+▪ Explicit: descrita en un lenguaje
+▪ Formal: comprensible para una máquina -> (XML, RDF, RDFS, OWL)
+RDFS
+▪ RDFS (RDF Schema) lenguaje extensible que proporciona los elementos básicos
+para crear ontologías (vocabularios Semánticos RDF)
+▪ RDF Schema define el significado de los términos usados en las tripletas RDF
+▪ Permite definir clases, relaciones entre clases, restricciones sobre propiedades, etc.
+▪ rdfs:Class declarar recursos como clases para otros recursos
+▪ rdfs:subClassOf definir jerarquías (relaciona clase con superclases)
+▪ rdf:property definir subconjunto de recursos RDF que son propiedades
+▪ rdfs:subPropertyOf definir jerarquías de propiedades
+▪ rdfs:domain dominio de una propiedad (clase de recursos que aparecen como sujetos en las tripletas de ese predicado)
+▪ rdfs:range rango de una propiedad (clase de recursos que aparecen como objetos en las tripletas de ese predicado)
+▪ rdfs:type relación entre un individuo (instancia) y la clase a la que pertenece (usado en RDF)
+ONTOLOGÍAS OWL
+▪ OWL (ontology web language) extiende RDFS para permitir la expresión de
+relaciones complejas entre clases RDFS, y mayor precisión en las restricciones de clases y de propiedades.
+▪ Derivado de la fusión de los lenguajes de ontologías DAML y OIL
+▪ Permite
+▪ Tres variantes/sublenguajes (menor a mayor potencia expresiva)
+▪ OWL-lite: versión simplificada (representación de jerarquías simples)
+▪ OWL-DL: incluye constructores tomados de Description Logics (DL)
+▪ Busca compromiso entre máxima expresividad y eficiencia computacional (sólo constructores decidibles de DL)
+▪ OWL-full: soporte completo de constructores DL
+expresar relaciones entre clases
+expresar y restringir clases (rango, dominio)
+expresar y restringir propiedades (cardinalidad)
+ONTOLOGÍAS OWL
+▪ Usos de OWL
+▪ Definición de Clases: intersectionOf, unionOf, complementOf
+▪ Características de Propiedades: inverseOf, FunctionalProperty, InverseFunctionalProperty, TransitiveProperty, SymmetricProperty
+▪ Igualdad/desigualdad: equivalentClass, equivalentProperty, sameIndividualAs, differentFrom, allDifferent
+▪ Restricciones de Cardinalidad: minCardinality, maxCardinality, cardinality
+OWL VS. RDFS
+RDF(S)
+OWL
+class-def
+subclass-of
+property-def
+subproperty-of
+domain
+range
+class-expressions
+AND, OR, NOT
+role-constraints
+has-value, value-type
+cardinality
+role-properties
+trans, symm...
+EJEMPLO
+1: <?xml version="1.0"?> 2: <rdf:RDF 2a: xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 3: xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" 4: xmlns:owl="http://www.w3.org/2002/07/owl#" 5: xmlns:myCamera="http://www.liyangyu.com/camera#" 6: xml:base="http://www.liyangyu.com/camera#"> 7: 8: <owl:Class rdf:about="http://www.liyangyu.com/camera#Camera"> 9: </owl:Class> 10: 11: <owl:Class rdf:about="http://www.liyangyu.com/camera#Lens"> 12: </owl:Class> 13: 14: <owl:Class rdf:about="http://www.liyangyu.com/camera#Body"> 15: </owl:Class> 16: 17: <owl:Class 17a: rdf:about="http://www.liyangyu.com/camera#ValueRange"> 18: </owl:Class> 19:
+20: <owl:Class
+20a: rdf:about="http://www.liyangyu.com/camera#Digital">
+21: <rdfs:subClassOf rdf:resource="#Camera"/>
+22: </owl:Class>
+23:
+24: <owl:Class
+rdf:about="http://www.liyangyu.com/camera#Film">
+25: <rdfs:subClassOf rdf:resource="#Camera"/>
+26: </owl:Class>
+27:
+28: <owl:Class
+rdf:about="http://www.liyangyu.com/camera#DSLR">
+29: <rdfs:subClassOf rdf:resource="#Digital"/>
+30: </owl:Class>
+31:
+32: <owl:Class
+32a:
+rdf:about="http://www.liyangyu.com/camera#PointAndShoot">
+33: <rdfs:subClassOf rdf:resource="#Digital"/>
+34: </owl:Class>
+35:
+36: <owl:Class
+36a:
+rdf:about="http://www.liyangyu.com/camera#Photographer">
+37: <rdfs:subClassOf
+37a: rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+38: </owl:Class>
+39:
+40: </rdf:RDF>
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHsgbWkYFi0ymy3Kp6TYygpHGxCvjMPVRMdhxbZJnnKT521kdSNTP9nSMIAxGoEigBSBlUmNy3oef72I1d_PykxkQUk4AmmkVKNh7HirIzwqJA2XBo5rKUgT29TGhqx7HyP3nY9Cw=w1280-h317-v0
+EJEMPLO
+https://www.w3.org/RDF/Validator/
+https://lh3.googleusercontent.com/notebooklm/AKXwDQH0bJ9J2mWLfM3RcK_jn_uOcpAV-qfmlvBGURmJh3hlbsw_eLsnRP3tZfG0PAqBMavQWj7BLpMldUYP6FasjjdiNFOYXbZpChi9GQqXzFGlDzVtrlyURUHdiLrAJdRcwqtipU7oWg=w1280-h207-v0
+VISUALIZADOR
+▪ http://owlgred.lumii.lv/online_visualization/iniz
+▪ https://www.ldf.fi/service/rdf-grapher
+EJERCICIO
+▪ Ser viviente
+▪ Animales, plantas
+▪ Mamiferos, Pajaros
+https://lh3.googleusercontent.com/notebooklm/AKXwDQEPbg5yIZUd3V5Ot1SlV7ZqaqwgLwE9XVRwcuxq2CZWHqJkLD_9oxDY27Q9GJY-mikDatuF13O_hrB1LL4twbY771kbUrcLQV5mTladByd0uRRWXpuEQkg_MaAuKio5EdrbhPGD=w908-h920-v0
+EJERCICIO
+Animal
+MamíferoAve
+Elefante PerroCanario
+https://lh3.googleusercontent.com/notebooklm/AKXwDQFDxJ1Adz02ECBipRw_Rra2c1854VWpcJKVmZUqnoslUFVwaH_FTYIlVg8kG0cZhtmlnf7DRUm81ouLREg4wjZ-aHVKYy5zVbKxWe06XVlNmQeELOLH_uJttzP7ltjpz6CCjObs=w406-h238-v0
+EJERCICIO
+ONTOLOGÍA: AGREGUE LO QUE FALTA
+<rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+xmlns:owl ="http://www.w3.org/2002/07/owl#">
+<owl:Ontology rdf:about="xml:base"/>
+<owl:Class rdf:ID="animal">
+<rdfs:comment>Animals form a class.</rdfs:comment>
+</owl:Class>
+<owl:Class rdf:ID="plant">
+<rdfs:comment>
+Plants form a class disjoint from animals.
+</rdfs:comment>
+<owl:disjointWith rdf:resource="#animal"/>
+</owl:Class>
+<owl:Class rdf:ID="tree">
+<rdfs:comment>Trees are a type of plant.</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#plant"/>
+</owl:Class>
+<owl:Class rdf:ID="lion">
+<rdfs:comment>
+Lions are animals that eat only herbivores.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#carnivore"/>
+</owl:Class>
+<rdf:Description rdf:ID="manchas">
+<rdf:type rdf:resource="#lion"/>
+</rdf:Description>
+</rdf:RDF>
+OWL
+▪ Encabezado
+▪ Los documentos OWL son llamados ontologías OWL y son documentos RDF.
+▪ El elemento raíz de una ontología OWL es un elemento rdf:RDF, que también especifica un número de espacios de nombres:
+<rdf:RDF
+xmlns:owl ="http://www.w3.org/2002/07/owl#"
+xmlns:rdf ="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+xmlns:xsd ="http://www.w3.org/2001/XMLSchema#">
+▪ Afirmaciones
+▪ Estas afirmaciones son agrupadas bajo un elemento owl:Ontology, que contiene
+comentarios, versión y la inclusión de otras ontologías.
+<owl:Ontology rdf:about="">
+<rdfs:comment>An example OWL ontology</rdfs:comment>
+<owl:priorVersion
+rdf:resource="http://www.mydomain.org/uni-ns-old"/>
+<owl:imports
+rdf:resource="http://www.mydomain.org/persons"/>
+<rdfs:label>University Ontology</rdfs:label>
+</owl:Ontology>
+Importar otras
+ontologías que son
+parte de la actual
+Transitiva: si O
+importa B y B
+importa C, O importa
+ELEMENTOS CLASS
+▪ Las clases son definidas usando el elemento owl:Class
+▪ Ejemplo:
+<owl:Class rdf:ID="associateProfessor">
+<rdfs:subClassOf rdf:resource="#academicStaffMember"/>
+</owl:Class>
+▪ Utilizamos el elemento owl:disjointWith para definir que una clase es disjunta de otra.
+▪ Por ejemplo, assistantProfessor y professor son disjuntos. Estos elementos se pueden añadir a la definición anterior, o añadirse la referencia al ID usando rdf:about. Este mecanismo se hereda desde RDF.
+<owl:Class rdf:about="#associateProfessor">
+<owl:disjointWith rdf:resource="#professor"/>
+<owl:disjointWith rdf:resource="#assistantProfessor"/>
+</owl:Class>
+CLASES EQUIVALENTES
+▪ Las clases equivalentes se definen usando el elemento owl:equivalentClass
+▪ <owl:Class rdf:ID="faculty">
+▪ <owl:equivalentClass rdf:resource="#academicStaffMember"/>
+▪ </owl:Class>
+CLASES EQUIVALENTES
+▪ Clase general, que contiene cualquier cosa (cualquier cosa es una cosa) -owl:Thing
+▪ La clase vacia: owl:Nothing
+▪ Cada clase es una subclase de owl:Thing y una superclase de owl:Nothing.
+PROPIEDADES
+▪ En OWL hay dos tipos de propiedades:
+▪ Propiedades de objeto, que relacionan objetos a otros objetos. Ejemplos son isTaughtBy y supervises.
+▪ Propiedades de tipo de dato, que relaciona objetos a valores de tipo de dato. Ejemplos: phone, title y age etc.
+▪ OWL no tiene tipos de datos predefinidos, ni proporciona especiales definiciones. En su lugar, permite usar tipos de dato de XML Schema.
+EJEMPLO DE PROPIEDAD DE TIPO DE DATO
+<owl:DatatypeProperty rdf:ID="age">
+<rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema
+#nonNegativeInteger"/>
+</owl:DatatypeProperty>
+EJEMPLO PROPIEDAD DE OBJETO
+<owl:ObjectProperty rdf:ID="isTaughtBy">
+<rdfs:domain rdf:resource="#course"/>
+<rdfs:range rdf:resource="#academicStaffMember"/>
+<rdfs:subPropertyOf rdf:resource="#involves"/>
+</owl:ObjectProperty>
+PROPIEDADES INVERSAS
+<owl:ObjectProperty rdf:ID="teaches">
+<rdfs:range rdf:resource="#course"/>
+<rdfs:domain rdf:resource="#academicStaffMember"/>
+<owl:inverseOf rdf:resource="#isTaughtBy"/>
+</owl:ObjectProperty>
+PROPIEDADES EQUIVALENTES
+<owl:ObjectProperty rdf:ID="lecturesIn">
+<owl:equivalentProperty rdf:resource="#teaches"/>
+</owl:ObjectProperty>
+RESTRICCIONES EN LAS PROPIEDADES
+▪ Los cursos de primer año son enseñados por profesores únicamente.
+▪ Owl:allValuesFrom se usa para especificar la clase de posibles valores que se especifican en la propiedad owl:onProperty ▪ Todos los valores, cuantificador universal.
+▪ Solo los profesores están permitidos como valores de la propiedad isTaughtBy.
+<owl:Class rdf:about="#firstYearCourse">
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#isTaughtBy"/>
+<owl:allValuesFrom rdf:resource="#Professor"/>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+RESTRICCIONES DE PROPIEDAD
+▪ Owl:hasValue prueba un valor especifico que la propiedad especificada por owl:onProperty debe tener.
+▪
+▪ Los cursos de matemáticas son enseñados por David Billington:
+<owl:Class rdf:about="#mathCourse">
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#isTaughtBy"/>
+<owl:hasValue rdf:resource="#949352"/>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+RESTRICCIONES DE PROPIEDAD
+▪ someValuesFrom - cuantificador existencial
+▪ Todos los academicStaffMember deben enseñar al menos un undergraduateCourse:
+<owl:Class rdf:about="#academicStaffMember">
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#teaches"/>
+<owl:someValuesFrom
+rdf:resource="#undergraduateCourse"/>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+OWL:RESTRICTION
+▪ Contiene un elemento owl:onProperty
+▪ Una o más restricciones
+▪ Un tipo de restricción define restricciones sobre el tipo de valores que la propiedad puede tomar:
+▪ owl:allValuesFrom
+▪ owl:hasValue
+▪ owl:someValuesFrom
+RESTRICCIONES DE TIPO DE CARDINALIDAD
+▪ Ejemplo: requerimos que cada curso sea enseñado por al menos una persona:
+<owl:Class rdf:about="#course">
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#isTaughtBy"/>
+<owl:minCardinality
+rdf:datatype="&xsd;nonNegativeInteger">
+1
+</owl:minCardinality>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+La literal 1 se interpreta como un nonNegativeInteger, en lugar de una cadena y se usa el espacio de nombres “xsd”.
+EJERCICIO
+▪ a department must have at least ten and at most thirty members
+▪ Utiliza restricciones de maxCadinality y minCardinality como dos subClassOf en la relación hasMember de la clase department.
+SOLUCIÓN
+<owl:Class rdf:about="#department">
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#hasMember"/>
+<owl:minCardinality
+rdf:datatype="&xsd;nonNegativeInteger">
+10
+</owl:minCardinality>
+</owl:Restriction>
+</rdfs:subClassOf>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#hasMember"/>
+<owl:maxCardinality
+rdf:datatype="&xsd;nonNegativeInteger">
+30
+</owl:maxCardinality>
+</owl:Restriction>
+</rdfs:subClassOf>
+OWL:RESTRICTION
+▪ Define una clase anónima que no tiene ID, no esta definido por owl:Class, y tiene solo ámbito local: solo puede usarse en el lugar donde la restricción aparece.
+▪ Clases:
+▪ Clases que son definidas por owl:Class con un ID, y
+▪ Clases ánonimas como colecciones de objetos que satisfacen ciertas restricciones, o como la combinación de otras clases.
+PROPIEDADES ESPECIALES
+▪ owl:TransitiveProperty define una propiedad transitiva, como “has better grade than”, “is
+taller than”, o “is ancestor of”.
+▪ owl:SymmetricProperty define una propiedad simétrica, como “has same grade as” o “is sibling of”.
+▪ owl:FunctionalProperty define una propiedad que tiene a lo más un valor para cada objeto, como “age”, “height”, o “directSupervisor”.
+▪ owl:InverseFunctionalProperty define una propiedad para la cual dos objetos diferentes no pueden tener el mismo valor, por ejemplo, la propiedad “isTheSocialSecurityNumberfor” (un número de seguridad social es asignado a una sola persona).
+▪ Las propiedades transitiva, simétrica, son subclase de objectProperty por lo tanto rdfs:range solo puede ser un recurso y no una literal o tipo de dato.
+▪ Propiedad funcional es una subclase de rdf:Property, por lo tanto, rdfs:range puede ser un recurso, una literal o un tipo de dato.
+EJEMPLO
+<owl:ObjectProperty rdf:ID="hasSameGradeAs">
+<rdf:type rdf:resource="&owl;TransitiveProperty" />
+<rdf:type rdf:resource="&owl;SymmetricProperty" />
+<rdfs:domain rdf:resource="#student" />
+<rdfs:range rdf:resource="#student" />
+</owl:ObjectProperty>
+EJEMPLO
+<owl:ObjectProperty
+rdf:about="http://www.liyangyu.com/camera#friend_with">
+<rdf:type rdf:resource=
+"http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+<rdfs:domain rdf:resource="#Photographer"/>
+<rdfs:range rdf:resource="#Photographer"/>
+</owl:ObjectProperty>
+<owl:SymmetricProperty
+rdf:about="http://www.liyangyu.com/camera#friend_with">
+<rdfs:domain rdf:resource="#Photographer"/>
+<rdfs:range rdf:resource="#Photographer"/>
+</owl:SymmetricProperty>
+EJEMPLO
+<owl:ObjectProperty
+rdf:about="http://www.liyangyu.com/camera#betterQPRatio">
+<rdf:type rdf:resource=
+"http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+<rdfs:domain rdf:resource="#Camera"/>
+<rdfs:range rdf:resource="#Camera"/>
+</owl:ObjectProperty>
+EJEMPLO, SIMILITUD DE FUNCIONAL
+<owl:Class rdf:about="http://www.liyangyu.com/camera#Digital">
+<rdfs:subClassOf rdf:resource="#Camera"/> <rdfs:subClassOf>
+<owl:Restriction> <owl:onProperty rdf:resource="#effectivePixel"/> <owl:cardinality rdf:datatype=
+"http://www.w3.org/2001/XMLSchema#nonNegativeInteger"> 1
+</owl:cardinality> </owl:Restriction>
+</rdfs:subClassOf> </owl:Class>
+<owl:ObjectProperty rdf:about="http://www.liyangyu.com/camera#effectivePixel">
+<rdfs:domain rdf:resource="#Digital"/> <rdfs:range
+rdf:resource="http://www.liyangyu.com/camera#MegaPixel"/> </owl:ObjectProperty>
+<rdfs:Datatype rdf:about="http://www.liyangyu.com/camera#MegaPixel">
+<rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+EJEMPLO, FUNCIONAL
+<owl:Class rdf:about="http://www.liyangyu.com/camera#Digital"> <rdfs:subClassOf rdf:resource="#Camera"/>
+</owl:Class>
+<owl:FunctionalProperty rdf:about="http://www.liyangyu.com/camera#effectivePixel"> <rdfs:domain rdf:resource="#Digital"/> <rdfs:range
+rdf:resource="http://www.liyangyu.com/camera#MegaPixel"/> </owl:FunctionalProperty>
+<rdfs:Datatype rdf:about="http://www.liyangyu.com/camera#MegaPixel">
+<rdfs:subClassOf rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</rdfs:Datatype>
+EJEMPLO PROPIEDAD INVERSA
+<owl:ObjectProperty
+rdf:about="http://www.liyangyu.com/camera#owned_by">
+<rdfs:domain rdf:resource="#DSLR"/>
+<rdfs:range rdf:resource="#Photographer"/>
+</owl:ObjectProperty>
+<owl:ObjectProperty
+rdf:about="http://www.liyangyu.com/camera#own">
+<owl:inverseOf rdf:resource="#owned_by"/>
+<rdfs:domain rdf:resource="#Photographer"/>
+<rdfs:range rdf:resource="#DSLR"/>
+</owl:ObjectProperty>
+Note que owl:inverseOf es una propiedad, no una clase (es subclase de rdf:Property). Por lo tanto, no se usa para conectar cualquier rdfs:domain a cualquier rdfs:range.
+EJEMPLO PROPIEDAD FUNCIONAL INVERSA
+▪ Recuerda para una propiedad funcional, dado un valor rdfs:domain , existe un
+único valor rdfs:range.
+▪ Para una propiedad funcional inversa, es lo opuesto a la propiedad funcional: para un valor dado rdfs:range, el valor de la propiedad rdfs:domain debe ser único.
+▪ if two photographers have the same reviewerID, these two photographers should be the same person.
+<owl:DatatypeProperty
+rdf:about="http://www.liyangyu.com/camera#reviewerID">
+<rdf:type rdf:resource=
+http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+<rdfs:domain rdf:resource="#Photographer"/>
+<rdfs:range
+rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+<rdfs:Datatype
+EJEMPLO PROPIEDAD FUNCIONAL Y FUNCIONAL INVERSA
+<owl:DatatypeProperty
+rdf:about="http://www.liyangyu.com/camera#reviewerID">
+<rdf:type rdf:resource=
+"http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+<rdf:type rdf:resource=
+"http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+<rdfs:domain rdf:resource="#Photographer"/>
+<rdfs:range
+: rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+</owl:DatatypeProperty>
+<rdfs:Datatype
+rdf:about="http://www.w3.org/2001/XMLSchema#string"/>
+DIFERENCIAS ENTRE FUNCIONAL Y FUNCIONAL INVERSA
+▪ La fecha de cumpleaños, es una propiedad funcional para una persona. Pero no es
+funcional inversa puesto que la fecha puede tener muchas personas que cumplen años ese día.
+▪ La propiedad e-mail, es funcional inversa puesto que una dirección e-mail pertenece a solo una personal . Sin embargo, el e-mail no es funcional porque una persona puede tener varias cuentas de e-mail.
+▪ Propiedades que son funcionales y funcional inversa: número de seguridad social, CURP, RFC, matricula de estudiante, licencia de manejo, IFE, número de pasaporte, etc.
+▪ Owl:InverseFunctionalProperty es una subclase de rdf:Property. Por lo tanto, rdfs:range de una propiedad funcional inversa puede ser un recurso, una literal, o un tipo de dato.
+EJERCICIO - TAREA
+▪ Define un árbol genealógico, con propiedades especiales
+▪ Hermanos
+▪ Padre
+▪ Madre
+▪ Primos
+▪ Hermano
+▪ Hermana
+COMBINACIONES BOOLEANAS
+▪ Unión, intersección, complemento de clases (definidas por owl:Class).
+▪ Ejemplo: Clases disjuntas. <owl:Class rdf:about="#course"> <rdfs:subClassOf> <owl:Class>
+<owl:complementOf rdf:resource="#staffMember"/> </owl:Class>
+</rdfs:subClassOf> </owl:Class>
+▪ Cada curso es una instancia del complemento de staffMember, es decir, ningún curso es un staffMember.
+▪ También se podría definir con owl:disjointWith.
+UNION
+▪ Unión de clases usando owl:unionOf
+<owl:Class rdf:ID="peopleAtUni"> <owl:unionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#staffMember"/> <owl:Class rdf:about="#student"/>
+</owl:unionOf> </owl:Class>
+▪ Esto no quiere decir que la nueva clase es una subclase de la unión, más bien que la nueva clase es igual a la unión. En otras palabras, hemos planteado una equivalencia de clases. Además, no especificamos que las dos clases deben ser disjuntas: es posible que un miembro del personal sea también un estudiante.
+INTERSECCIÓN
+▪ Intersección owl:intersectionOf
+<owl:Class rdf:ID="facultyInCS">
+<owl:intersectionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#faculty"/>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#belongsTo"/>
+<owl:hasValue rdf:resource="#CSDepartment"/>
+</owl:Restriction>
+</owl:intersectionOf>
+</owl:Class>
+▪ Intersección de dos clases, una de ellas es anónina: la clase de todos los objetos que pertenecen al departamento CS. Esta clase es intersectada con faculty para darnos el departamento de CS.
+ANIDAMIENTO
+<owl:Class rdf:ID="adminStaff"> <owl:intersectionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#staffMember"/> <owl:Class>
+<owl:complementOf> <owl:Class>
+<owl:unionOf rdf:parseType="Collection"> <owl:Class rdf:about="#faculty"/> <owl:Class rdf:about="#techSupportStaff"/>
+</owl:unionOf> </owl:Class>
+</owl:complementOf> </owl:Class>
+</owl:intersectionOf> </owl:Class>
+ENUMERACIONES
+▪ Una enumeración es un owl:oneOF, usado para definir una clase para listar todos sus elementos.
+<owl:Class rdf:ID="weekdays"> <owl:oneOf rdf:parseType="Collection">
+<owl:Thing rdf:about="#Monday"/> <owl:Thing rdf:about="#Tuesday"/> <owl:Thing rdf:about="#Wednesday"/> <owl:Thing rdf:about="#Thursday"/> <owl:Thing rdf:about="#Friday"/> <owl:Thing rdf:about="#Saturday"/> <owl:Thing rdf:about="#Sunday"/>
+</owl:oneOf> </owl:Class>
+EJEMPLO
+<rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+xmlns:owl ="http://www.w3.org/2002/07/owl#">
+<owl:Ontology rdf:about="xml:base"/>
+<owl:Class rdf:ID="animal">
+<rdfs:comment>Animals form a class.</rdfs:comment>
+</owl:Class>
+<owl:Class rdf:ID="plant">
+<rdfs:comment>
+Plants form a class disjoint from animals.
+</rdfs:comment>
+<owl:disjointWith rdf:resource="#animal"/>
+</owl:Class>
+<owl:Class rdf:ID="tree">
+<rdfs:comment>Trees are a type of plant.</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#plant"/>
+</owl:Class>
+<owl:Class rdf:ID="branch">
+<rdfs:comment>Branches are parts of trees.</rdfs:comment>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#is_part_of"/>
+<owl:allValuesFrom rdf:resource="#tree"/>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+<owl:Class rdf:ID="leaf">
+<rdfs:comment>Leaves are parts of branches.</rdfs:comment>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#is_part_of"/>
+<owl:allValuesFrom rdf:resource="#branch"/>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+EJEMPLO, CONTINUACIÓN
+<owl:Class rdf:ID="herbivore">
+<rdfs:comment>
+Herbivores are exactly those animals that eat only plants
+or parts of plants.
+</rdfs:comment>
+<owl:intersectionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#animal"/>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#eats"/>
+<owl:allValuesFrom>
+<owl:Class>
+<owl:unionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#plant"/>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#is_part_of"/>
+<owl:allValuesFrom rdf:resource="#plant"/>
+</owl:Restriction>
+</owl:unionOf>
+</owl:Class>
+</owl:allValuesFrom>
+</owl:Restriction>
+</owl:intersectionOf>
+<owl:Class rdf:ID="giraffe">
+<rdfs:comment>
+Giraffes are herbivores, and they eat only leaves.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#herbivore"/>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#eats"/>
+<owl:allValuesFrom rdf:resource="#leaf"/>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+EJEMPLO, CONTINUACIÓN
+<owl:Class rdf:ID="carnivore">
+<rdfs:comment>
+Carnivores are exactly those animals that eat animals.
+</rdfs:comment>
+<owl:intersectionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#animal"/>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#eats"/>
+<owl:someValuesFrom rdf:resource="#animal"/>
+</owl:Restriction>
+</owl:intersectionOf>
+</owl:Class>
+<owl:Class rdf:ID="lion">
+<rdfs:comment>
+Lions are animals that eat only herbivores.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#carnivore"/>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#eats"/>
+<owl:allValuesFrom rdf:resource="#herbivore"/>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+EJEMPLO, CONTINUACIÓN
+<owl:Class rdf:ID="tasty_plant">
+<rdfs:comment>
+Tasty plants are plants that are eaten both by herbivores and
+carnivores.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#plant"/>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#eaten_by"/>
+<owl:someValuesFrom>
+<owl:Class rdf:about="#herbivore"/>
+</owl:someValuesFrom>
+</owl:Restriction>
+</rdfs:subClassOf>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#eaten_by"/>
+<owl:someValuesFrom>
+<owl:Class rdf:about="#carnivore"/>
+</owl:someValuesFrom>
+</owl:Restriction>
+</rdfs:subClassOf>
+<owl:TransitiveProperty rdf:ID="is_part_of"/>
+<owl:ObjectProperty rdf:ID="eats">
+<rdfs:domain rdf:resource="#animal"/>
+</owl:ObjectProperty>
+<owl:ObjectProperty rdf:ID="eaten_by">
+<owl:inverseOf rdf:resource="#eats"/>
+</owl:ObjectProperty>
+<rdf:Description rdf:ID="manchas">
+<rdf:type rdf:resource="#lion"/>
+</rdf:Description>
+</rdf:RDF>
+EJEMPLO, ONTOLOGÍA CAMARA
+1: <?xml version="1.0"?>
+2: <!DOCTYPE rdf:RDF [
+3: <!ENTITY owl "http://www.w3.org/2002/07/owl#" >
+4: <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+5: <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+6: <!ENTITY myCamera "http://www.liyangyu.com/camera#" >
+7: ]>
+8:
+9: <rdf:RDF
+9a: xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+10: xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+11: xmlns:owl="http://www.w3.org/2002/07/owl#"
+12: xmlns:myCamera="http://www.liyangyu.com/camera#"
+13: xml:base="http://www.liyangyu.com/camera#">
+14: 15: <owl:Class rdf:about="&myCamera;Camera"> 16: <rdfs:subClassOf> 17: <owl:Restriction> 18: <owl:onProperty rdf:resource="&myCamera;model"/> 19: <owl:minCardinality 20: rdf:datatype="&xsd;nonNegativeInteger"> 21: 1 22: </owl:minCardinality> 23: </owl:Restriction> 24: </rdfs:subClassOf> 25: </owl:Class> 26: 27: <owl:Class rdf:about="&myCamera;Lens"> 28: </owl:Class> 29: 30: <owl:Class rdf:about="&myCamera;Body"> 31: </owl:Class> 32: 33: <owl:Class rdf:about="&myCamera;ValueRange"> 34: </owl:Class>
+35:
+36: <owl:Class
+rdf:about="&myCamera;Digital">
+37: <rdfs:subClassOf
+rdf:resource="&myCamera;Camera"/>
+38: <rdfs:subClassOf>
+39: <owl:Restriction>
+40: <owl:onProperty
+40a:
+rdf:resource="&myCamera;effectivePixel"/>
+41: <owl:cardinality
+42: rdf:datatype="&xsd;nonNegativeInteger">
+43: 1
+44: </owl:cardinality>
+45: </owl:Restriction>
+46: </rdfs:subClassOf>
+47: </owl:Class>
+48:
+49: <owl:Class rdf:about="&myCamera;Film">
+50: <rdfs:subClassOf
+rdf:resource="&myCamera;Camera"/>
+51: </owl:Class>
+53: <owl:Class rdf:about="&myCamera;DSLR"> 54: <rdfs:subClassOf rdf:resource="&myCamera;Digital"/>
+55: </owl:Class>
+56:
+57: <owl:Class rdf:about="&myCamera;PointAndShoot">
+58: <rdfs:subClassOf rdf:resource="&myCamera;Digital"/>
+59: </owl:Class>
+60:
+61: <owl:Class rdf:about="&myCamera;Photographer">
+62: <rdfs:subClassOf
+62a: rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+63: </owl:Class>
+64:
+65: <owl:Class rdf:about="&myCamera;Professional">
+66: <rdfs:subClassOf rdf:resource="&myCamera;Photographer"/>
+67: </owl:Class>
+69: <owl:Class rdf:about="&myCamera;Amateur">
+70: <owl:intersectionOf rdf:parseType="Collection">
+71: <owl:Class
+71a: rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+72: <owl:Class>
+73: <owl:complementOf
+73a: rdf:resource="&myCamera;Professional"/>
+74: </owl:Class>
+75: </owl:intersectionOf>
+76: </owl:Class>
+77:
+78: <owl:Class rdf:about="&myCamera;ExpensiveDSLR">
+79: <rdfs:subClassOf rdf:resource="&myCamera;DSLR"/>
+80: <rdfs:subClassOf>
+81: <owl:Restriction>
+82: <owl:onProperty rdf:resource="&myCamera;owned_by"/>
+83: <owl:someValuesFrom
+83a: rdf:resource="&myCamera;Professional"/>
+84: </owl:Restriction>
+85: </rdfs:subClassOf>
+86: </owl:Class>
+87:
+88: <owl:ObjectProperty rdf:about="&myCamera;owned_by">
+89: <rdfs:domain rdf:resource="&myCamera;DSLR"/>
+90: <rdfs:range rdf:resource="&myCamera;Photographer"/>
+91: </owl:ObjectProperty>
+92:
+93: <owl:ObjectProperty rdf:about="&myCamera;manufactured_by">
+94: <rdf:type rdf:resource="&owl;FunctionalProperty"/>
+95: <rdfs:domain rdf:resource="&myCamera;Camera"/>
+96: </owl:ObjectProperty>
+97:
+98: <owl:ObjectProperty rdf:about="&myCamera;body">
+99: <rdfs:domain rdf:resource="&myCamera;Camera"/>
+100: <rdfs:range rdf:resource="&myCamera;Body"/>
+101: </owl:ObjectProperty>
+102:
+103: <owl:ObjectProperty rdf:about="&myCamera;lens">
+104: <rdfs:domain rdf:resource="&myCamera;Camera"/>
+105: <rdfs:range rdf:resource="&myCamera;Lens"/>
+106: </owl:ObjectProperty>
+107:
+108: <owl:DatatypeProperty rdf:about="&myCamera;model">
+109: <rdfs:domain rdf:resource="&myCamera;Camera"/>
+110: <rdfs:range rdf:resource="&xsd;string"/>
+111: </owl:DatatypeProperty>
+112: <rdfs:Datatype rdf:about="&xsd;string"/>
+113:
+114: <owl:ObjectProperty
+rdf:about="&myCamera;effectivePixel">
+115: <rdfs:domain rdf:resource="&myCamera;Digital"/>
+116: <rdfs:range rdf:resource="&myCamera;MegaPixel"/>
+117: </owl:ObjectProperty>
+118: <rdfs:Datatype rdf:about="&myCamera;MegaPixel">
+119: <rdfs:subClassOf rdf:resource="&xsd;decimal"/>
+120: </rdfs:Datatype>
+121:
+122: <owl:ObjectProperty
+rdf:about="&myCamera;shutterSpeed">
+123: <rdfs:domain rdf:resource="&myCamera;Body"/>
+124: <rdfs:range rdf:resource="&myCamera;ValueRange"/>
+125: </owl:ObjectProperty>
+126:
+127: <owl:DatatypeProperty
+rdf:about="&myCamera;focalLength">
+128: <rdfs:domain rdf:resource="&myCamera;Lens"/>
+129: <rdfs:range rdf:resource="&xsd;string"/>
+130: </owl:DatatypeProperty>
+131: <rdfs:Datatype rdf:about="&xsd;string"/>
+132:
+133: <owl:ObjectProperty rdf:about="&myCamera;aperture">
+134: <rdfs:domain rdf:resource="&myCamera;Lens"/>
+135: <rdfs:range rdf:resource="&myCamera;ValueRange"/>
+136: </owl:ObjectProperty>
+137:
+138: <owl:DatatypeProperty
+rdf:about="&myCamera;minValue">
+139: <rdfs:domain
+rdf:resource="&myCamera;ValueRange"/>
+140: <rdfs:range rdf:resource="&xsd;float"/>
+141: </owl:DatatypeProperty>
+142: <rdfs:Datatype rdf:about="&xsd;float"/>
+143:
+144: <owl:DatatypeProperty
+rdf:about="&myCamera;maxValue">
+145: <rdfs:domain
+rdf:resource="&myCamera;ValueRange"/>
+146: <rdfs:range rdf:resource="&xsd;float"/>
+147: </owl:DatatypeProperty>
+148: <rdfs:Datatype rdf:about="&xsd;float"/>
+149:
+150: <owl:ObjectProperty rdf:about="&myCamera;own">
+151: <owl:inverseOf
+rdf:resource="&myCamera;owned_by"/>
+152: <rdfs:domain
+rdf:resource="&myCamera;Photographer"/>
+153: <rdfs:range rdf:resource="&myCamera;DSLR"/>
+155:
+156: <owl:DatatypeProperty
+rdf:about="&myCamera;reviewerID">
+157: <rdf:type
+rdf:resource="&owl;FunctionalProperty"/>
+158: <rdf:type
+rdf:resource="&owl;InverseFunctionalProperty"/>
+159: <rdfs:domain
+rdf:resource="&myCamera;Photographer"/>
+160: <rdfs:range rdf:resource="&xsd;string"/>
+161: </owl:DatatypeProperty>
+162: <rdfs:Datatype rdf:about="&xsd;string"/>
+163:
+164: </rdf:RDF>
+https://lh3.googleusercontent.com/notebooklm/AKXwDQF4PWfgbVLkDzxyCskpoS7Gpd2FepYsSoTCCxwBFW1W1tElL_b25GarurVOjsiMS5RvFkRBxHNeha7LOiqnYebRcBp2k2a07wyWMN47p-xfpJC9ENyZ4U8rAOqKgttezrvPYDDwQQ=w339-h520-v0
+EJERCICIO
+SOLUCIÓN
+<!DOCTYPE owl [
+<!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+]>
+<rdf:RDF
+xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+xmlns:owl ="http://www.w3.org/2002/07/owl#"
+xmlns="http://www.cs.vu.nl/~frankh/spool/printer.owl#">
+<owl:Ontology rdf:about="">
+<owl:versionInfo>
+My example version 1.2, 17 October 2002
+</owl:versionInfo>
+</owl:Ontology>
+<owl:Class rdf:ID="product">
+<rdfs:comment>Products form a class.</rdfs:comment>
+<rdfs:comment>
+Printing and digital imaging devices
+form a subclass of products.
+</rdfs:comment>
+<rdfs:label>Device</rdfs:label>
+<rdfs:subClassOf rdf:resource="#product"/>
+</owl:Class>
+<owl:Class rdf:ID="hpProduct">
+<rdfs:comment>
+HP products are exactly those products
+that are manufactured by Hewlett Packard.
+</rdfs:comment>
+<owl:intersectionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#product"/>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#manufactured_by"/>
+<owl:hasValue rdf:datatype="&xsd;string">
+Hewlett Packard
+</owl:hasValue>
+</owl:Restriction>
+</owl:intersectionOf>
+</owl:Class>
+<rdfs:comment>
+Printers are printing and digital imaging devices.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#padid"/>
+</owl:Class>
+<owl:Class rdf:ID="personalPrinter">
+<rdfs:comment>
+Printers for personal use form a subclass of printers.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#printer"/>
+</owl:Class>
+<owl:Class rdf:ID="hpPrinter">
+<rdfs:comment>
+HP printers are HP products and printers.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#printer"/>
+<rdfs:subClassOf rdf:resource="#hpProduct"/>
+</owl:Class>
+<owl:Class rdf:ID="laserJetPrinter">
+<rdfs:comment>
+Laser jet printers are exactly those
+printers that use laser jet printing technology.
+</rdfs:comment>
+<owl:intersectionOf rdf:parseType="Collection">
+<owl:Class rdf:about="#printer"/>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#printingTechnology"/>
+<owl:hasValue rdf:datatype="&xsd;string">
+laser jet
+</owl:hasValue>
+</owl:Restriction>
+</owl:intersectionOf>
+</owl:Class>
+<owl:Class rdf:ID="hpLaserJetPrinter">
+<rdfs:comment>
+HP laser jet printers are HP products
+and laser jet printers.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#laserJetPrinter"/>
+<rdfs:subClassOf rdf:resource="#hpPrinter"/>
+</owl:Class>
+<owl:Class rdf:ID="1100series">
+<rdfs:comment>
+1100series printers are HP laser jet printers with
+8ppm printing speed and 600dpi printing resolution.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#hpLaserJetPrinter"/>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#printingSpeed"/>
+<owl:hasValue rdf:datatype="&xsd;string">
+8ppm
+</owl:hasValue>
+</owl:Restriction>
+</rdfs:subClassOf>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#printingResolution"/>
+<owl:hasValue rdf:datatype="&xsd;string">
+600dpi
+</owl:hasValue>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+<rdfs:comment>
+1100se printers belong to the 1100 series and cost $450.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#1100series"/>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#price"/>
+<owl:hasValue rdf:datatype="&xsd;integer">
+450
+</owl:hasValue>
+</owl:Restriction>
+</rdfs:subClassOf>
+</owl:Class>
+<owl:Class rdf:ID="1100xi">
+<rdfs:comment>
+1100xi printers belong to the 1100 series and cost $350.
+</rdfs:comment>
+<rdfs:subClassOf rdf:resource="#1100series"/>
+<rdfs:subClassOf>
+<owl:Restriction>
+<owl:onProperty rdf:resource="#price"/>
+<owl:hasValue rdf:datatype="&xsd;integer">
+350
+</owl:hasValue>
+</owl:Restriction>
+</rdfs:subClassOf>
+<rdfs:domain rdf:resource="#product"/>
+<rdfs:range rdf:resource="&xsd;string"/>
+</owl:DatatypeProperty>
+<owl:DatatypeProperty rdf:ID="price">
+<rdfs:domain rdf:resource="#product"/>
+<rdfs:range rdf:resource="&xsd;nonNegativeInteger"/>
+</owl:DatatypeProperty>
+<owl:DatatypeProperty rdf:ID="printingTechnology">
+<rdfs:domain rdf:resource="#printer"/>
+<rdfs:range rdf:resource="&xsd;string"/>
+</owl:DatatypeProperty>
+<owl:DatatypeProperty rdf:ID="printingResolution">
+<rdfs:domain rdf:resource="#printer"/>
+<rdfs:range rdf:resource="&xsd;string"/>
+</owl:DatatypeProperty>
+<owl:DatatypeProperty rdf:ID="printingSpeed">
+<rdfs:domain rdf:resource="#printer"/>
+<rdfs:range rdf:resource="&xsd;string"/>
+</owl:DatatypeProperty>
+</rdf:RDF>
+https://lh3.googleusercontent.com/notebooklm/AKXwDQHAbez2NFGPO7KAvqD3UoucD0_EisO8X09Pvd0Lmc4JshY5envw9aXbC6RRfqOJPDqUmAuQlJUVvMsCfHIpkeIYbix_YASRFVn059Me-HqH-kw4arQG_COvYMRDVMY5CvvPnqHsxg=w348-h848-v0
+RELACIONES ENTRE CLASES
+https://lh3.googleusercontent.com/notebooklm/AKXwDQGpHI4ga-P6PdtYXxMep4UUlsmiweg7fb63aZdOyS3z51y15tk6_WZTGD0TOG5GNWS4FdsBvZYrqzF1M3uCv9n6koujwIFHxeNwwDbzl8MCH3JeHDfGfEvh9rTBxD6H2uZsYe5p=w723-h407-v0
+EJERCICIO
+DEFINICIÓN DE CLASES
+▪ RDFS
+▪ Equivalente en OWL
+<rdf:Description
+rdf:about="http://www.liyangyu.com/camera#Camera">
+<rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+</rdf:Description>
+<owl:Class rdf:about="http://www.liyangyu.com/camera#Camera">
+</owl:Class>
+Chat
+🕸️
+Guía de Ingeniería y Desarrollo de Ontologías
+6 sources
+·
+May 13, 2026
+Estas fuentes presentan el desarrollo y los fundamentos técnicos de las ontologías aplicadas a la gestión del conocimiento, destacando un modelo diseñado para organizar trámites de prácticas profesionales en una universidad. Los textos detallan cómo el uso de lenguajes como OWL, RDF y RDFS permite estructurar información compleja mediante clases, jerarquías y propiedades que las máquinas pueden procesar. Se explica la implementación práctica utilizando la herramienta Protégé, la cual facilita la creación de esquemas que responden a necesidades específicas de los estudiantes. Asimismo, se resalta la utilidad del lenguaje de consulta SPARQL para extraer datos precisos sobre requisitos administrativos y ofertas laborales dentro del entorno educativo. El contenido técnico se complementa con guías sobre restricciones de cardinalidad, lógica booleana y la evolución de la web semántica. En conjunto, los materiales demuestran cómo los modelos ontológicos transforman datos dispersos en sistemas de búsqueda inteligentes y eficientes.
+
+¿Qué es una ontología y cómo ayuda a las instituciones?
+¿Cómo se crea una ontología usando Python y Owlready2?
+Explícame los requisitos para inscribir y liberar la práctica profesional.
+Today • 11:40 AM
+Dame un resumen de lo que dicen los docuemntos
+
+Los documentos proporcionados ofrecen una guía teórica y práctica integral sobre la Ingeniería Ontológica, abarcando desde conceptos fundamentales y metodologías de diseño, hasta lenguajes estandarizados (RDF y OWL), herramientas de programación y casos de aplicación en el ámbito educativo.
+A continuación, se presenta un resumen de los temas principales que abordan:
+1. Fundamentos de las Ontologías Una ontología se define como una especificación explícita y formal de una conceptualización compartida de un dominio
+. Su propósito es definir un vocabulario común para organizar los datos de manera que sean legibles y comprensibles tanto para humanos como para sistemas computacionales
+. Las ontologías sirven para facilitar el reúso del conocimiento, evitar el "re-invento de la rueda" y separar el conocimiento de un dominio de su conocimiento operacional o estructural
+. Sus componentes base son:
+Clases (Conceptos): Entidades o categorías dentro de un dominio que se organizan en jerarquías
+.
+Instancias (Individuos): Objetos concretos y específicos que pertenecen a una clase
+.
+Propiedades (Slots / Relaciones): Asociaciones o atributos que enlazan clases entre sí o con datos concretos
+.
+Axiomas y Reglas: Expresiones lógicas o normas que imponen restricciones sobre las relaciones y conceptos para garantizar que el modelo refleje el mundo real
+.
+2. Metodologías de Diseño El desarrollo de una ontología es un proceso iterativo que requiere seguir metodologías estructuradas para evitar errores y desorganización
+. Los documentos destacan principalmente dos metodologías:
+METHONTOLOGY: Propone guiar el ciclo de vida a través de actividades de especificación (para qué se hace y quién la usará), conceptualización, formalización, implementación y mantenimiento
+.
+Metodología de Grüninger y Fox: Inspirada en sistemas de conocimiento lógico, recomienda identificar primero "escenarios motivadores" y formular "preguntas de competencia" informales que dictan las problemáticas que la ontología debe ser capaz de responder
+. Estas preguntas y la terminología del modelo se formalizan más adelante utilizando lógica de primer orden
+.
+A nivel práctico, el modelado implica definir el alcance, investigar si se pueden reutilizar ontologías existentes, listar todos los términos relevantes, agrupar las clases (usando enfoques jerárquicos de arriba a abajo o de abajo a arriba) y finalmente definir propiedades e instancias
+.
+3. Lenguajes de la Web Semántica (RDF/RDFS y OWL) Para plasmar las ontologías de forma que las máquinas puedan procesarlas, se hace uso de lenguajes de la Web Semántica:
+RDF y RDFS (RDF Schema): Proveen el vocabulario básico. Permiten describir individuos, clases, jerarquías de clases (mediante la herencia) y las restricciones más simples para las propiedades, como su dominio (a qué clase se aplica una propiedad) y rango (qué valores puede tener esa propiedad)
+.
+OWL (Web Ontology Language): Es un lenguaje más potente que extiende a RDFS. Incorpora constructores más avanzados basados en "Lógica Descriptiva"
+. Con OWL es posible declarar la cardinalidad (mínimo o máximo de valores que puede tener una propiedad), operaciones booleanas (uniones, intersecciones, complementos de clases) y establecer características especiales para las propiedades, definiendo si son transitivas, simétricas, funcionales o funcionales inversas
+.
+4. Herramientas de Implementación Para desarrollar ontologías e interactuar con ellas, los textos ilustran diferentes enfoques de software:
+Protégé: Un software de código abierto e interfaz visual muy utilizado para la creación manual de ontologías, sus diagramas jerárquicos y las relaciones gráficas
+.
+Owlready2: Una biblioteca de programación para Python enfocada al trabajo con ontologías OWL
+. Permite cargar ontologías desde archivos, inyectar nuevas clases, definir restricciones avanzadas y consultar la base de conocimientos integrando motores lógicos de razonamiento (como Pellet y Hermit) y lenguaje SPARQL directamente en el código de Python
+.
+5. Casos Prácticos de Aplicación Los documentos concluyen mostrando cómo la teoría se traduce a la práctica institucional usando escenarios universitarios:
+Prácticas Profesionales: Se construyó un modelo con Protégé y la metodología de Grüninger y Fox enfocado en ayudar a estudiantes universitarios a encontrar qué documentos y requisitos necesitan para inscribir o liberar sus prácticas, además de horarios, ubicación de oficinas y tipos de programas vinculados
+.
+Programa de Maestría en Ciencias de la Computación: Se diseñó una ontología para organizar la información administrativa y académica del posgrado
+. Modela alumnos, profesores, comités académicos, personal administrativo, asignaturas impartidas y áreas de especialidad, todo puesto a disposición a través de una herramienta de consulta hecha en Python donde los usuarios pueden lanzar "preguntas de competencia" y consultar los resultados al momento
+.
+Ask a question or create something
+6 sources
+Studio
+Audio Overview
+Slide Deck
+Video Overview
+Mind Map
+Reports
+Flashcards
+Quiz
+Infographic
+Data Table
+The Machine's Mental Map: Understanding Ontologies
+Cinematic · 6 sources · 4h ago
+NotebookLM can be inaccurate; please double check its responses.

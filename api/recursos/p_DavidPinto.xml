@@ -1,0 +1,3361 @@
+<?xml version="1.0"?>
+<dblpperson name="David Pinto 0001" pid="p/DavidPinto" n="218">
+<person key="homepages/p/DavidPinto" mdate="2022-05-06">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="p/DavidPinto">David Eduardo Pinto</author>
+<note type="affiliation">Polytechnic University of Valencia, Spain</note>
+<note type="affiliation">Benem&#233;rita Universidad Aut&#243;noma de Puebla, Mexico</note>
+<url>https://lke.cs.buap.mx/english/index.php/david-eduardo-pinto-avendano/</url>
+<url type="archive">http://www.dsic.upv.es/~dpinto/</url>
+<url>https://dl.acm.org/profile/81418596862</url>
+<url>https://www.linkedin.com/in/david-pinto-a7a60715</url>
+<url>https://orcid.org/0000-0002-8516-5925</url>
+</person>
+<homonyms n="6">
+<h f="p/Pinto:David"><name>David Pinto</name>
+</h>
+<h f="p/Pinto_0002:David"><person key="homepages/318/8441-2" mdate="2022-04-26">
+<author pid="318/8441-2">David Pinto 0002</author>
+<note type="affiliation">Federal University of Minas Gerais, Department of Electronic Engineering, Belo Horizonte, MG, Brazil</note>
+</person>
+</h>
+<h f="p/Pinto_0003:David"><person key="homepages/318/8441-3" mdate="2022-04-27">
+<author pid="318/8441-3">David Pinto 0003</author>
+<note type="affiliation">Numerical Technologies, Inc., San Jose, CA, USA</note>
+</person>
+</h>
+<h f="p/Pinto_0004:David"><person key="homepages/318/8441-4" mdate="2022-04-27">
+<author pid="318/8441-4">David Pinto 0004</author>
+<note type="affiliation">Sandia National Laboratories, Albuquerque, NM, USA</note>
+<url>https://ieeexplore.ieee.org/author/37087763150</url>
+</person>
+</h>
+<h f="p/Pinto_0005:David"><person key="homepages/334/3127" mdate="2022-11-30">
+<author pid="334/3127">David Pinto 0005</author>
+<note type="affiliation">University of Castilla-La Mancha, Spain</note>
+</person>
+</h>
+<h f="p/Pinto_0006:David"><person key="homepages/407/0596" mdate="2025-06-13">
+<author pid="407/0596">David Pinto 0006</author>
+<note type="affiliation">Champalimaud Foundation, Lisbon, Portugal</note>
+</person>
+</h>
+</homonyms>
+<r><article key="journals/ijcopi/BernabeLorancaPA26" mdate="2026-01-23">
+<author pid="03/890">Mar&#237;a Beatr&#237;z Bern&#225;be-Loranca</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>A Predictive Study of the 2024 Presidential Elections.</title>
+<pages>48-66</pages>
+<year>2026</year>
+<volume>17</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>1</number>
+<ee>https://ijcopi.org/ojs/article/view/1196</ee>
+<url>db/journals/ijcopi/ijcopi17.html#BernabeLorancaPA26</url>
+<stream>streams/journals/ijcopi</stream>
+</article>
+</r>
+<r><article key="journals/aiethics/TovarA25" mdate="2025-10-14">
+<author orcid="0000-0002-3222-6624" pid="416/9815">Ricardo Villegas Tovar</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>Reconceptualizing inventorship: addressing the challenge of artificial intelligence-generated inventions.</title>
+<pages>4475-4479</pages>
+<year>2025</year>
+<month>October</month>
+<volume>5</volume>
+<journal>AI Ethics</journal>
+<number>5</number>
+<ee>https://doi.org/10.1007/s43681-025-00709-5</ee>
+<url>db/journals/aiethics/aiethics5.html#TovarA25</url>
+<stream>streams/journals/aiethics</stream>
+</article>
+</r>
+<r><article key="journals/cys/ReyesPeraltaJLSPP25" mdate="2026-04-16">
+<author pid="397/6121">Alberto Esteban Reyes-Peralta</author>
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="397/6211">Francisco Jos&#233; L&#243;pez-Cort&#233;s</author>
+<author pid="285/2716">Rab&#237; Soto-Camacho</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="397/5885">Mar&#237;a Judith Percino-Zacar&#237;as</author>
+<title>Automated Recognition and Spatial Localization of Laboratory Instrumentation in a Materials Synthesis Setting Using a Collaborative Robot.</title>
+<year>2025</year>
+<pages>2347</pages>
+<volume>29</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee>https://www.cys.cic.ipn.mx/index.php/CyS/article/view/6125</ee>
+<url>db/journals/cys/cys29.html#ReyesPeraltaJLSPP25</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/ReyesPeraltaLJPP25" mdate="2026-04-16">
+<author pid="397/6121">Alberto Esteban Reyes-Peralta</author>
+<author pid="397/6211">Francisco Jos&#233; L&#243;pez-Cort&#233;s</author>
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="397/5345">Enrique P&#233;rez-Guti&#233;rrez</author>
+<title>Toward an Offline Generative AI Dialogue Model to Support the Automation of a Materials Synthesis Laboratory.</title>
+<year>2025</year>
+<pages>2471</pages>
+<volume>29</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee>https://www.cys.cic.ipn.mx/index.php/CyS/article/view/6132</ee>
+<url>db/journals/cys/cys29.html#ReyesPeraltaLJPP25</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/ijcopi/LuceroAlvarezQACMJ25" mdate="2025-11-06">
+<author pid="329/9431">Cupertino Lucero-&#193;lvarez</author>
+<author pid="96/10057">Perfecto Malaqu&#237;as Quintero-Flores</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="419/2962">Brian Manuel Gonz&#225;les Contreras</author>
+<author pid="189/6447">Mar&#237;a del Roc&#237;o Ochoa Montiel</author>
+<author pid="152/1755">Ever Ju&#225;rez-Guerra</author>
+<title>Using the Zipf Distribution to Mitigate the Matthew Effect and Improve Fairness in Bias-SVD Algorithm Recommendations.</title>
+<pages>233-249</pages>
+<year>2025</year>
+<volume>16</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>4</number>
+<ee>https://ijcopi.org/ojs/article/view/937</ee>
+<url>db/journals/ijcopi/ijcopi16.html#LuceroAlvarezQACMJ25</url>
+<stream>streams/journals/ijcopi</stream>
+</article>
+</r>
+<r><article key="journals/rcs/Padilla-LuisPP25" mdate="2026-04-10">
+<author pid="397/5100">Edgar Abid&#225;n Padilla-Luis</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Low-Resource Hardware Performance Analysis for Real-Time Facial Recognition.</title>
+<pages>35-46</pages>
+<year>2025</year>
+<volume>154</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>5</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2025_154_5/Low-Resource%20Hardware%20Performance%20Analysis%20for%20Real-Time%20Facial%20Recognition.pdf</ee>
+<url>db/journals/rcs/rcs154.html#Padilla-LuisPP25</url>
+</article>
+</r>
+<r><article key="journals/rcs/CortezSMAL25" mdate="2026-04-10">
+<author pid="432/2324">Alexander Tapia Cortez</author>
+<author pid="432/2326">Jos&#233; Alejandro Tejeda S&#225;nchez</author>
+<author pid="120/8905">Yolanda Moyao Mart&#237;nez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="25/7530">Jos&#233; de Jes&#250;s Lavalle-Mart&#237;nez</author>
+<title>Optimizaci&#243;n de la arquitectura Pix2Pix: Un estudio de reducci&#243;n de capas y calidad de imagen.</title>
+<pages>113-123</pages>
+<year>2025</year>
+<volume>154</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>7</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2025_154_7/Optimizacion%20de%20la%20arquitectura%20Pix2Pix_%20Un%20estudio%20de%20reduccion%20de%20capas%20y%20calidad%20de%20imagen.pdf</ee>
+<url>db/journals/rcs/rcs154.html#CortezSMAL25</url>
+</article>
+</r>
+<r><article key="journals/rcs/GonzalezPAMM25" mdate="2026-04-10">
+<author pid="432/3086">Carlos Andr&#233;s Mart&#237;nez Gonz&#225;lez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n Mart&#237;nez</author>
+<author pid="120/8905">Yolanda Moyao Mart&#237;nez</author>
+<title>Determinaci&#243;n autom&#225;tica del grado de dominio de una lengua extranjera usando modelos de lenguaje.</title>
+<pages>17-32</pages>
+<year>2025</year>
+<volume>154</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>8</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2025_154_8/Determinacion%20automatica%20del%20grado%20de%20dominio%20de%20una%20lengua%20extranjera.pdf</ee>
+<url>db/journals/rcs/rcs154.html#GonzalezPAMM25</url>
+</article>
+</r>
+<r><article key="journals/rcs/PerezFAMA25" mdate="2026-04-10">
+<author pid="432/2564">Karen Esmeralda Delgado P&#233;rez</author>
+<author pid="432/2508">N&#233;stor David Garc&#237;a Franco</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n Mart&#237;nez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Online Sexism Detection Models.</title>
+<pages>33-43</pages>
+<year>2025</year>
+<volume>154</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>8</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2025_154_8/Online%20Sexism%20Detection%20Models.pdf</ee>
+<url>db/journals/rcs/rcs154.html#PerezFAMA25</url>
+</article>
+</r>
+<r><article key="journals/rcs/HernandezMAMF25" mdate="2026-04-10">
+<author pid="432/4233">Joctan Maceda Hern&#225;ndez</author>
+<author pid="120/8905">Yolanda Moyao Mart&#237;nez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n Mart&#237;nez</author>
+<author pid="120/9076">Jos&#233; Andr&#233;s V&#225;zquez Flores</author>
+<title>Implementaci&#243;n y optimizaci&#243;n del modelo YOLO para el reconocimiento de elementos de seguridad en tiempo real.</title>
+<pages>53-64</pages>
+<year>2025</year>
+<volume>154</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>9</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2025_154_9/Implementacion%20y%20optimizacion%20del%20modelo%20YOLO%20para%20el%20reconocimiento%20de%20elementos.pdf</ee>
+<url>db/journals/rcs/rcs154.html#HernandezMAMF25</url>
+</article>
+</r>
+<r><inproceedings key="conf/sepln/Reyes-PeraltaPM25" mdate="2026-04-30">
+<author pid="397/6121">Alberto Esteban Reyes-Peralta</author>
+<author pid="397/5100">Edgar Abid&#225;n Padilla-Luis</author>
+<author pid="275/1373">Victor Mu&#241;iz-S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Tourist Reviews Analysis: An Integral Approach with Traditional Models and Fine-Tuned LLMs.</title>
+<year>2025</year>
+<booktitle>IberLEF@SEPLN</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-4098/RESTMEX2025_paper10.pdf</ee>
+<crossref>conf/sepln/2025iberlef</crossref>
+<url>db/conf/sepln/iberlef2025.html#Reyes-PeraltaPM25</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/LaskarGBA24" mdate="2025-03-14">
+<author pid="247/6547">Sahinur Rahman Laskar</author>
+<author pid="52/11174">Gauri Gupta</author>
+<author pid="387/5796">Ritika Badhani</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Cyberbullying Detection in a Multi-classification Codemixed Dataset.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>3</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/4989</ee>
+<url>db/journals/cys/cys28.html#LaskarGBA24</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/BotelloOjedaBCA24" mdate="2025-03-14">
+<author pid="397/5658">Anette Gisela Botello-Ojeda</author>
+<author pid="03/890">Mar&#237;a Beatr&#237;z Bern&#225;be-Loranca</author>
+<author pid="397/5024">Lilia Alejandra Conde-Hern&#225;ndez</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>Optimization of Essential Oil Extraction from Agastache Mexicana subsp. Xolocotziana through Surfactant-assisted Hydrodistillation: A Response Surface Approach and Pareto Front Analysis for Enhancing Antioxidant Activity and Yield.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5304</ee>
+<url>db/journals/cys/cys28.html#BotelloOjedaBCA24</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/JassoGardunoMPR24" mdate="2025-03-14">
+<author pid="397/5030">Arturo Enrique Jasso-Gardu&#241;o</author>
+<author pid="397/5689">Ignacio Mu&#241;oz-M&#225;ximo</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="48/2822">Juan Manuel Ram&#237;rez-Cort&#233;s</author>
+<title>Deep Learning Based Emulation of Radiative Transfer Code for Atmospheric Correction of Satellite Images.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5287</ee>
+<url>db/journals/cys/cys28.html#JassoGardunoMPR24</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/LopezCortesJJPP24" mdate="2025-03-14">
+<author pid="397/6211">Francisco Jos&#233; L&#243;pez-Cort&#233;s</author>
+<author pid="397/5480">Carolina Jim&#233;nez-Mart&#237;nez</author>
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Training and Transfer of a PID Balance Controller for Quadruped Robots Using Artificial Neuronal Networks.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5280</ee>
+<url>db/journals/cys/cys28.html#LopezCortesJJPP24</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/PadillaLuisPJLRB24" mdate="2025-03-14">
+<author pid="397/5100">Edgar Abid&#225;n Padilla-Luis</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="397/6211">Francisco Jos&#233; L&#243;pez-Cort&#233;s</author>
+<author pid="397/6121">Alberto Esteban Reyes-Peralta</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Interest Scenes Retrieval in Long Duration Videos Using Image to Text Codification.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5286</ee>
+<url>db/journals/cys/cys28.html#PadillaLuisPJLRB24</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/PadillaLuisPJLRB24a" mdate="2025-03-14">
+<author pid="397/5100">Edgar Abid&#225;n Padilla-Luis</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="397/6211">Francisco Jos&#233; L&#243;pez-Cort&#233;s</author>
+<author pid="397/6121">Alberto Esteban Reyes-Peralta</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>An Information Retrieval System for Fast Identification of Objects in Long Duration Surveillance Videos.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5283</ee>
+<url>db/journals/cys/cys28.html#PadillaLuisPJLRB24a</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/ReyesPeraltaALJPA24" mdate="2025-03-14">
+<author pid="397/6121">Alberto Esteban Reyes-Peralta</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="397/6211">Francisco Jos&#233; L&#243;pez-Cort&#233;s</author>
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="397/5100">Edgar Abid&#225;n Padilla-Luis</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Development of a Customized Image Set for Object Detection in a Materials Synthesis Lab Using Convolutional Neural Networks.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5359</ee>
+<url>db/journals/cys/cys28.html#ReyesPeraltaALJPA24</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/RiosRosasCPPAS24" mdate="2025-03-14">
+<author pid="397/5167">Isai Josue Rios-Rosas</author>
+<author pid="397/4910">Francisco D. Calvo-L&#243;pez</author>
+<author pid="397/5885">Mar&#237;a Judith Percino-Zacar&#237;as</author>
+<author pid="397/5345">Enrique P&#233;rez-Guti&#233;rrez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="68/9342">Humberto Salazar-Ibarg&#252;en</author>
+<title>Implementation of a Collaborative Robot to Polymeric Processes.</title>
+<year>2024</year>
+<volume>28</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5281</ee>
+<url>db/journals/cys/cys28.html#RiosRosasCPPAS24</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/ijcopi/MurilloPPL24" mdate="2024-07-11">
+<author pid="327/9777">Victor Giovanni Morales Murillo</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<title>A Transformer-Based Multi-Domain Recommender System for E-commerce.</title>
+<pages>95-123</pages>
+<year>2024</year>
+<volume>15</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>2</number>
+<ee>https://doi.org/10.61467/2007.1558.2024.v15i2.465</ee>
+<url>db/journals/ijcopi/ijcopi15.html#MurilloPPL24</url>
+</article>
+</r>
+<r><article key="journals/cys/JimenezAVP23" mdate="2025-03-14">
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="161/2785">Sergio Vergara-Lim&#243;n</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<title>Estimulaci&#243;n visual basada en conceptos y su an&#225;lisis mediante electroencefalograf&#237;a.</title>
+<year>2023</year>
+<volume>27</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>1</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/4417</ee>
+<url>db/journals/cys/cys27.html#JimenezAVP23</url>
+</article>
+</r>
+<r><article key="journals/cys/JimenezAV23" mdate="2025-03-14">
+<author pid="347/7706">Rigoberto Cerino Jim&#233;nez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="161/2785">Sergio Vergara-Lim&#243;n</author>
+<title>Pictographic Representation of the Toki Pona Language for Use in Augmentative and Alternative Communication Systems.</title>
+<year>2023</year>
+<volume>27</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>2</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/4418</ee>
+<url>db/journals/cys/cys27.html#JimenezAV23</url>
+</article>
+</r>
+<r><article key="journals/cys/SarkarDPA23" mdate="2025-03-14">
+<author pid="33/5860">Sandip Sarkar</author>
+<author pid="48/3180-1">Dipankar Das 0001</author>
+<author pid="27/7928">Partha Pakray</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Math Word Problem Solving: Operator and Template Techniques with Multi-Head Attention.</title>
+<year>2023</year>
+<volume>27</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>4</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/4769</ee>
+<url>db/journals/cys/cys27.html#SarkarDPA23</url>
+</article>
+</r>
+<r><inproceedings key="conf/sepln/Morales-Marquez23" mdate="2023-11-24">
+<author pid="361/0711">Luis Enrique Morales-M&#225;rquez</author>
+<author pid="321/6262">Erick Barrios Gonz&#225;lez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Artificial Intelligence-Based Text Classification: Separating Human Writing from Computer Generated Writing.</title>
+<year>2023</year>
+<booktitle>IberLEF@SEPLN</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-3496/autextification-paper5.pdf</ee>
+<crossref>conf/sepln/2023iberlef</crossref>
+<url>db/conf/sepln/iberlef2023.html#Morales-Marquez23</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/sepln/MurilloG0CD23" mdate="2023-11-24">
+<author pid="327/9777">Victor Giovanni Morales Murillo</author>
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="361/0742">Ilyan Alexey Cort&#233;s-Miranda</author>
+<author pid="361/0661">Pierre Delice</author>
+<title>LKE-IIMAS team at Rest-Mex 2023: Sentiment Analysis on Mexican Tourism Reviews using Transformer-Based Domain Adaptation.</title>
+<year>2023</year>
+<booktitle>IberLEF@SEPLN</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-3496/restmex-paper14.pdf</ee>
+<crossref>conf/sepln/2023iberlef</crossref>
+<url>db/conf/sepln/iberlef2023.html#MurilloG0CD23</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/MurilloALG22" mdate="2025-09-06">
+<author orcid="0000-0002-6786-9232" pid="327/9777">Victor Giovanni Morales Murillo</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<author orcid="0000-0002-9661-3615" pid="58/1594">Juan Manuel Gonz&#225;lez-Calleros</author>
+<title>A Systematic Literature Review on the Hybrid Approaches for Recommender Systems.</title>
+<year>2022</year>
+<volume>26</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>1</number>
+<ee type="archive">https://doi.org/10.13053/cys-26-1-4180</ee>
+<url>db/journals/cys/cys26.html#MurilloALG22</url>
+</article>
+</r>
+<r><article key="journals/jifs/PintoBS22" mdate="2022-06-23">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="73/5575">Vivek Singh</author>
+<title>Recent advances in language &#38; knowledge engineering.</title>
+<pages>4299-4305</pages>
+<year>2022</year>
+<volume>42</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-219220</ee>
+<url>db/journals/jifs/jifs42.html#PintoBS22</url>
+</article>
+</r>
+<r><article key="journals/rcs/Hernandez-Ibarra22" mdate="2023-09-08">
+<author pid="341/4460">Fernando Hern&#225;ndez-Ibarra</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Atribuci&#243;n de autor&#237;a en textos en espa&#241;ol a partir de sus atributos textuales.</title>
+<pages>19-30</pages>
+<year>2022</year>
+<volume>151</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>6</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2022_151_6/Atribucion%20de%20autoria%20en%20textos%20en%20espanol%20a%20partir%20de%20sus%20atributos%20textuales.pdf</ee>
+<url>db/journals/rcs/rcs151.html#Hernandez-Ibarra22</url>
+</article>
+</r>
+<r><inproceedings key="conf/cicba/Sarkar0P022" mdate="2026-03-24">
+<author pid="33/5860">Sandip Sarkar</author>
+<author orcid="0000-0002-8202-9477" pid="48/3180-1">Dipankar Das 0001</author>
+<author pid="27/7928">Partha Pakray</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Generating Equations from Math Word Problem Using Deep Learning Approach.</title>
+<pages>252-259</pages>
+<year>2022</year>
+<booktitle>CICBA</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-10766-5_19</ee>
+<crossref>conf/cicba/2022</crossref>
+<url>db/conf/cicba/cicba2022.html#Sarkar0P022</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/Sarkar0P022" mdate="2023-03-10">
+<author pid="33/5860">Sandip Sarkar</author>
+<author pid="48/3180-1">Dipankar Das 0001</author>
+<author pid="27/7928">Partha Pakray</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Formula Retrieval Using Structural Similarity.</title>
+<pages>138-146</pages>
+<year>2022</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-3180/paper-08.pdf</ee>
+<crossref>conf/clef/2022w</crossref>
+<url>db/conf/clef/clef2022w.html#Sarkar0P022</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/sepln/MurilloAL22" mdate="2023-03-10">
+<author pid="327/9777">Victor Giovanni Morales Murillo</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<title>A Hybrid Recommender Model based on Information Retrieval for Mexican Tourism Text in Rest-Mex 2022.</title>
+<year>2022</year>
+<booktitle>IberLEF@SEPLN</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-3202/restmex-paper2.pdf</ee>
+<crossref>conf/sepln/2022iberlef</crossref>
+<url>db/conf/sepln/iberlef2022.html#MurilloAL22</url>
+</inproceedings>
+</r>
+<r><article key="journals/apin/MajumderPDP21" mdate="2022-04-22">
+<author orcid="0000-0002-9892-4628" pid="178/0389">Goutam Majumder</author>
+<author pid="27/7928">Partha Pakray</author>
+<author pid="190/2464">Ranjita Das</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Interpretable semantic textual similarity of sentences using alignment of chunks with classification and regression.</title>
+<pages>7322-7349</pages>
+<year>2021</year>
+<volume>51</volume>
+<journal>Appl. Intell.</journal>
+<number>10</number>
+<ee>https://doi.org/10.1007/s10489-020-02144-x</ee>
+<url>db/journals/apin/apin51.html#MajumderPDP21</url>
+</article>
+</r>
+<r><article key="journals/rcc/FloresP21" mdate="2022-05-16">
+<author orcid="0000-0002-8579-4123" pid="269/9049">Orlando Ramos Flores</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Identificaci&#243;n y extracci&#243;n de relaciones entre entidades empleando &#225;rboles de dependencia.</title>
+<pages>22-36</pages>
+<year>2021</year>
+<volume>22</volume>
+<journal>Rev. Colomb. de Computaci&#243;n</journal>
+<number>2</number>
+<ee type="oa">https://doi.org/10.29375/25392115.4294</ee>
+<url>db/journals/rcc/rcc22.html#FloresP21</url>
+</article>
+</r>
+<r><article key="journals/cys/FigueroaPP20" mdate="2025-03-14">
+<author pid="269/8520">Juan Huetle Figueroa</author>
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>On Detecting Keywords for Concept Mapping in Plain Text.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3400</ee>
+<url>db/journals/cys/cys24.html#FigueroaPP20</url>
+</article>
+</r>
+<r><article key="journals/cys/FloresP20" mdate="2025-03-14">
+<author orcid="0000-0002-8579-4123" pid="269/9049">Orlando Ramos Flores</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Proposal for Named Entities Recognition and Classification (NERC) and the Automatic Generation of Rules on Mexican News.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3377</ee>
+<url>db/journals/cys/cys24.html#FloresP20</url>
+</article>
+</r>
+<r><article key="journals/cys/Guevara-FloresP20" mdate="2025-03-14">
+<author pid="222/7364">Diana K. Guevara-Flores</author>
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Analysis of Automatic Annotations of Real Video Surveillance Images.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3393</ee>
+<url>db/journals/cys/cys24.html#Guevara-FloresP20</url>
+</article>
+</r>
+<r><article key="journals/cys/MunozPP20" mdate="2025-03-14">
+<author pid="44/6920">David Mu&#241;oz</author>
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Named Entity Recognition based on a Graph Structure.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3379</ee>
+<url>db/journals/cys/cys24.html#MunozPP20</url>
+</article>
+</r>
+<r><article key="journals/cys/PintoBV20" mdate="2025-03-14">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="163/7880">Andr&#233;s V&#225;zquez</author>
+<title>Introduction to the Thematic Issue on Language &#38; Knowledge Engineering.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3413</ee>
+<url>db/journals/cys/cys24.html#PintoBV20</url>
+</article>
+</r>
+<r><article key="journals/cys/VazquezPLJV20" mdate="2025-05-01">
+<author pid="163/7880">Andr&#233;s V&#225;zquez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="25/7530">Jes&#250;s Lavalle</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o</author>
+<title>Grammatical Inference of Semantic Components in Dialogues.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3404</ee>
+<url>db/journals/cys/cys24.html#VazquezPLJV20</url>
+</article>
+</r>
+<r><article key="journals/jclc/SarkarDPA20" mdate="2021-06-10">
+<author pid="33/5860">Sandip Sarkar</author>
+<author pid="48/3180-1">Dipankar Das 0001</author>
+<author pid="27/7928">Partha Pakray</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Developing MCQA Framework for Basic Science Subjects using Distributed Similarity Model and Classification Based Approaches.</title>
+<pages>2050015:1-2050015:18</pages>
+<year>2020</year>
+<volume>30</volume>
+<journal>Int. J. Asian Lang. Process.</journal>
+<number>3</number>
+<ee>https://doi.org/10.1142/S2717554520500150</ee>
+<url>db/journals/jclc/jclc30.html#SarkarDPA20</url>
+</article>
+</r>
+<r><article key="journals/jifs/FloresPMV20" mdate="2022-04-22">
+<author orcid="0000-0002-8579-4123" pid="269/9049">Orlando Ramos Flores</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="56/2154">Manuel Montes-y-G&#243;mez</author>
+<author pid="163/7880">Andr&#233;s V&#225;zquez</author>
+<title>Probabilistic vs deep learning based approaches for narrow domain NER in Spanish.</title>
+<pages>2015-2025</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179868</ee>
+<url>db/journals/jifs/jifs39.html#FloresPMV20</url>
+</article>
+</r>
+<r><article key="journals/jifs/PintoS20" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<title>Using automatic constructed thesauri instead of dictionaries in the verbal phraseological units validation task.</title>
+<pages>2061-2070</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179872</ee>
+<url>db/journals/jifs/jifs39.html#PintoS20</url>
+</article>
+</r>
+<r><article key="journals/jifs/VazquezPPRT20" mdate="2022-04-22">
+<author pid="163/7880">Andr&#233;s V&#225;zquez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="273/7644">Juan Pallares</author>
+<author pid="192/0638">Rafael de la Rosa</author>
+<author pid="273/7688">Elia Tecotl</author>
+<title>Automatic Generation of Dialogues based on Grammatical Inference and the use of a Knowledge Base.</title>
+<pages>2105-2113</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179876</ee>
+<url>db/journals/jifs/jifs39.html#VazquezPPRT20</url>
+</article>
+</r>
+<r><article key="journals/jifs/BeltranVMCP20" mdate="2025-05-01">
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o</author>
+<author orcid="0000-0001-7973-9075" pid="94/4588">Jos&#233; Fco. Mart&#237;nez-Trinidad</author>
+<author pid="88/6286">Jos&#233; Ariel Carrasco-Ochoa</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>K-means based method for overlapping document clustering.</title>
+<pages>2127-2135</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179878</ee>
+<url>db/journals/jifs/jifs39.html#BeltranVMCP20</url>
+</article>
+</r>
+<r><article key="journals/jifs/PiryaniPSP20" mdate="2024-05-07">
+<author orcid="0000-0003-3374-0657" pid="138/3081">Rajesh Piryani</author>
+<author pid="273/7469">Bhawna Piryani</author>
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Sentiment analysis in Nepali: Exploring machine learning and lexicon-based approaches.</title>
+<pages>2201-2212</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179884</ee>
+<url>db/journals/jifs/jifs39.html#PiryaniPSP20</url>
+</article>
+</r>
+<r><article key="journals/jifs/FigueroaPP20" mdate="2022-10-02">
+<author pid="269/8520">Juan Huetle Figueroa</author>
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Measuring semantic similarity of documents with weighted cosine and fuzzy logic.</title>
+<pages>2263-2278</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179889</ee>
+<url>db/journals/jifs/jifs39.html#FigueroaPP20</url>
+</article>
+</r>
+<r><article key="journals/jifs/SinghPSP20" mdate="2024-05-07">
+<author orcid="0000-0003-0846-0450" pid="270/0331">Prashasti Singh</author>
+<author orcid="0000-0003-3374-0657" pid="138/3081">Rajesh Piryani</author>
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Revisiting subject classification in academic databases: A comparison of the classification accuracy of Web of Science, Scopus &#38; Dimensions.</title>
+<pages>2471-2476</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179906</ee>
+<ee>https://www.wikidata.org/entity/Q113417265</ee>
+<url>db/journals/jifs/jifs39.html#SinghPSP20</url>
+</article>
+</r>
+<r><article key="journals/jifs/KarmakarSP20" mdate="2024-05-07">
+<author orcid="0000-0002-4238-9267" pid="270/0497">Mousumi Karmakar</author>
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Measuring interdisciplinarity of research articles: An analysis of inter-relatedness of different parameters.</title>
+<pages>2477-2485</pages>
+<year>2020</year>
+<volume>39</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.3233/JIFS-179907</ee>
+<url>db/journals/jifs/jifs39.html#KarmakarSP20</url>
+</article>
+</r>
+<r><article key="journals/rcs/Gomez-TeranSP20" mdate="2023-09-08">
+<author pid="287/7876">Alejandro G&#243;mez-Ter&#225;n</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Postura esquel&#233;tica de la mano para representar las configuraciones dactilol&#243;gicas de la lengua de se&#241;as mexicana en un entorno virtual.</title>
+<pages>227-240</pages>
+<year>2020</year>
+<volume>149</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>8</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2020_149_8/Postura%20esqueletica%20de%20la%20mano%20para%20representar%20las%20configuraciones%20dactilologicas.pdf</ee>
+<url>db/journals/rcs/rcs149.html#Gomez-TeranSP20</url>
+</article>
+</r>
+<r><inproceedings key="conf/micai/MunozPP20" mdate="2022-10-02">
+<author pid="44/6920">David Mu&#241;oz</author>
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Poincar&#233; Embeddings in the Task of Named Entity Recognition.</title>
+<pages>193-204</pages>
+<year>2020</year>
+<booktitle>MICAI (2)</booktitle>
+<ee>https://doi.org/10.1007/978-3-030-60887-3_17</ee>
+<crossref>conf/micai/2020-2</crossref>
+<url>db/conf/micai/micai2020-2.html#MunozPP20</url>
+</inproceedings>
+</r>
+<r><article key="journals/jifs/PintoS19" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="73/5575">Vivek Singh</author>
+<title>Intelligent and fuzzy systems applied to language &#38; knowledge engineering.</title>
+<pages>4547-4552</pages>
+<year>2019</year>
+<volume>36</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-179006</ee>
+<url>db/journals/jifs/jifs36.html#PintoS19</url>
+</article>
+</r>
+<r><article key="journals/jifs/SanchezP19" mdate="2022-04-22">
+<author orcid="0000-0003-3439-1081" pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>An unsupervised method for automatic validation of verbal phraseological units.</title>
+<pages>4579-4585</pages>
+<year>2019</year>
+<volume>36</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-179009</ee>
+<url>db/journals/jifs/jifs36.html#SanchezP19</url>
+</article>
+</r>
+<r><article key="journals/jifs/MajumderPP19" mdate="2023-03-21">
+<author orcid="0000-0002-9892-4628" pid="178/0389">Goutam Majumder</author>
+<author pid="27/7928">Partha Pakray</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Measuring interpretable semantic similarity of sentences using a multi chunk aligner.</title>
+<pages>4797-4808</pages>
+<year>2019</year>
+<volume>36</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-179028</ee>
+<url>db/journals/jifs/jifs36.html#MajumderPP19</url>
+</article>
+</r>
+<r><article key="journals/polibits/MunozPP19" mdate="2022-04-25">
+<author pid="44/6920">David Mu&#241;oz</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Named Entity Recognition Based on a Graph Structure.</title>
+<pages>35-41</pages>
+<year>2019</year>
+<volume>60</volume>
+<journal>POLIBITS</journal>
+<ee type="archive">https://www.polibits.cidetec.ipn.mx/ojs/index.php/polibits/article/view/3856/3139</ee>
+<url>db/journals/polibits/polibits60.html#MunozPP19</url>
+</article>
+</r>
+<r><article key="journals/rcs/Guevara-FloresG19" mdate="2023-09-08">
+<author pid="222/7364">Diana-Karina Guevara-Flores</author>
+<author pid="77/3392">Josefina Guerrero Garc&#237;a</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Automatic Recognition of Abnormal Human Actions with Semi-supervised Training: A Literature Review.</title>
+<pages>147-153</pages>
+<year>2019</year>
+<volume>148</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>3</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2019_148_3/Automatic%20Recognition%20of%20Abnormal%20Human%20Actions%20with%20Semi-supervised%20Training.pdf</ee>
+<url>db/journals/rcs/rcs148.html#Guevara-FloresG19</url>
+</article>
+</r>
+<r><article key="journals/rcs/MunozPP19" mdate="2023-09-08">
+<author pid="44/6920">David Mu&#241;oz</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>A Web-based Tagger for Named Entities Detection.</title>
+<pages>227-243</pages>
+<year>2019</year>
+<volume>148</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>3</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2019_148_3/A%20Web-based%20Tagger%20for%20Named%20Entities%20Detection.pdf</ee>
+<url>db/journals/rcs/rcs148.html#MunozPP19</url>
+</article>
+</r>
+<r><article key="journals/rcs/Soto-CamachoAVV19" mdate="2023-09-08">
+<author pid="285/2716">Rab&#237; Soto-Camacho</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="161/2785">Sergio Vergara-Lim&#243;n</author>
+<author pid="78/9531">Mar&#237;a Aurora Vargas-Trevi&#241;o</author>
+<author pid="285/2600">Guy Paic</author>
+<title>Design of an Acquisition System for Monitoring the Current of a GEM Detector.</title>
+<pages>277-284</pages>
+<year>2019</year>
+<volume>148</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>3</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2019_148_3/Design%20of%20an%20Acquisition%20System%20for%20Monitoring%20the%20Current%20of%20a%20GEM%20Detector.pdf</ee>
+<url>db/journals/rcs/rcs148.html#Soto-CamachoAVV19</url>
+</article>
+</r>
+<r><article key="journals/computing/Gomez-AdornoPSP18" mdate="2022-04-22">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="83/10505">Juan Pablo Posadas-Dur&#225;n</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Document embeddings learned on various types of n-grams for cross-topic authorship attribution.</title>
+<pages>741-756</pages>
+<year>2018</year>
+<volume>100</volume>
+<journal>Computing</journal>
+<number>7</number>
+<ee>https://doi.org/10.1007/s00607-018-0587-8</ee>
+<url>db/journals/computing/computing100.html#Gomez-AdornoPSP18</url>
+</article>
+</r>
+<r><article key="journals/cys/PintoAB18" mdate="2025-05-01">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Editorial.</title>
+<year>2018</year>
+<volume>22</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>1</number>
+<ee type="archive">https://doi.org/10.13053/cys-22-1-2924</ee>
+<url>db/journals/cys/cys22.html#PintoAB18</url>
+</article>
+</r>
+<r><article key="journals/cys/SanchezP18" mdate="2025-03-14">
+<author orcid="0000-0003-3439-1081" pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Idiom Polarity Identification using Contextual Information.</title>
+<year>2018</year>
+<volume>22</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>1</number>
+<ee type="archive">https://doi.org/10.13053/cys-22-1-2791</ee>
+<url>db/journals/cys/cys22.html#SanchezP18</url>
+</article>
+</r>
+<r><article key="journals/cys/VidalARS18" mdate="2025-03-14">
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="17/415">Azucena Montes Rend&#243;n</author>
+<author orcid="0000-0002-1874-9402" pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</author>
+<title>A Metric for the Evaluation of Restricted Domain Ontologies.</title>
+<year>2018</year>
+<volume>22</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>1</number>
+<ee type="archive">https://doi.org/10.13053/cys-22-1-2792</ee>
+<ee>https://www.wikidata.org/entity/Q130036144</ee>
+<url>db/journals/cys/cys22.html#VidalARS18</url>
+</article>
+</r>
+<r><article key="journals/jifs/SanchezPS18" mdate="2022-04-22">
+<author orcid="0000-0003-3439-1081" pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<title>Compositionality versus non-compositionality verification based on lexical domain for verbal phraseological units.</title>
+<pages>3059-3067</pages>
+<year>2018</year>
+<volume>34</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-169490</ee>
+<url>db/journals/jifs/jifs34.html#SanchezPS18</url>
+</article>
+</r>
+<r><article key="journals/jifs/PiryaniGSP18" mdate="2026-02-01">
+<author orcid="0000-0003-3374-0657" pid="138/3081">Rajesh Piryani</author>
+<author orcid="0000-0002-8109-498X" pid="199/4761">Vedika Gupta</author>
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Book impact assessment: A quantitative and text-based exploratory analysis.</title>
+<pages>3101-3110</pages>
+<year>2018</year>
+<volume>34</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-169494</ee>
+<url>db/journals/jifs/jifs34.html#PiryaniGSP18</url>
+</article>
+</r>
+<r><article key="journals/rcs/FigueroaPP18" mdate="2023-09-08">
+<author pid="269/8520">Juan Huetle Figueroa</author>
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Towards Topic Detection in Plain Documents Using Key Terminology Extraction Supported by Institute of Technology Tallaght.</title>
+<pages>27-39</pages>
+<year>2018</year>
+<volume>147</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>6</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2018_147_6/Towards%20Topic%20Detection%20in%20Plain%20Documents%20Using%20Key%20Terminology%20Extraction%20Supported%20by.pdf</ee>
+<url>db/journals/rcs/rcs147.html#FigueroaPP18</url>
+</article>
+</r>
+<r><article key="journals/rcs/VazquezPV18" mdate="2023-09-08">
+<author pid="163/7880">Andr&#233;s V&#225;zquez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<title>Identificaci&#243;n de etiquetas sem&#225;nticas para su uso en di&#225;logos.</title>
+<pages>99-107</pages>
+<year>2018</year>
+<volume>147</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>6</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2018_147_6/Identificacion%20de%20etiquetas%20semanticas%20para%20su%20uso%20en%20dialogos.pdf</ee>
+<url>db/journals/rcs/rcs147.html#VazquezPV18</url>
+</article>
+</r>
+<r><article key="journals/rcs/PenaAA18" mdate="2023-09-08">
+<author pid="281/3523">Cecilia Reyes Pe&#241;a</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Evaluaci&#243;n de candidatos para la retroalimentaci&#243;n de corpus por medio de bagging.</title>
+<pages>145-152</pages>
+<year>2018</year>
+<volume>147</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>6</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2018_147_6/Evaluacion%20de%20candidatos%20para%20la%20retroalimentacion%20de%20corpus%20por%20medio%20de%20bagging.pdf</ee>
+<url>db/journals/rcs/rcs147.html#PenaAA18</url>
+</article>
+</r>
+<r><article key="journals/rcs/PenaAA18a" mdate="2023-09-08">
+<author pid="281/3523">Cecilia Reyes Pe&#241;a</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Emotion Classification of Twitter Data Using an Approach Based on Ranking.</title>
+<pages>45-52</pages>
+<year>2018</year>
+<volume>147</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>11</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2018_147_11/Emotion%20Classification%20of%20Twitter%20Data%20Using%20an%20Approach%20Based%20on%20Ranking.pdf</ee>
+<url>db/journals/rcs/rcs147.html#PenaAA18a</url>
+</article>
+</r>
+<r><article key="journals/rcs/QuintoSPR17" mdate="2023-09-08">
+<author pid="221/3792">Ariatna Quinto</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>Extracci&#243;n autom&#225;tica de eventos indicadores a partir de noticias en espa&#241;ol.</title>
+<pages>9-17</pages>
+<year>2017</year>
+<volume>144</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2017_144/Extraccion%20automatica%20de%20eventos%20indicadores%20a%20partir%20de%20noticias%20en%20espanol.pdf</ee>
+<url>db/journals/rcs/rcs144.html#QuintoSPR17</url>
+</article>
+</r>
+<r><article key="journals/rcs/Sanchez-Sanchez17" mdate="2023-09-08">
+<author pid="06/3324">Christian S&#225;nchez-S&#225;nchez</author>
+<author pid="21/2544">Esa&#250; Villatoro-Tello</author>
+<author pid="98/7929">Gabriela Ram&#237;rez-de-la-Rosa</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>WSDL Information Selection for Improving Web Service Classification.</title>
+<pages>83-96</pages>
+<year>2017</year>
+<volume>144</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2017_144/WSDL%20Information%20Selection%20for%20Improving%20Web%20Service%20Classification.pdf</ee>
+<url>db/journals/rcs/rcs144.html#Sanchez-Sanchez17</url>
+</article>
+</r>
+<r><article key="journals/rcs/BeltranAPM17" mdate="2023-09-08">
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="299/7899">Rodolfo Mart&#237;nez Torres</author>
+<title>Towards the Construction of a Clustering Algorithm with Overlap Directed by Query.</title>
+<pages>97-105</pages>
+<year>2017</year>
+<volume>145</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2017_145/Towards%20the%20Construction%20of%20a%20Clustering%20Algorithm%20with%20Overlap%20Directed%20by%20Query.pdf</ee>
+<url>db/journals/rcs/rcs145.html#BeltranAPM17</url>
+</article>
+</r>
+<r><article key="journals/rcs/FloresPVC17" mdate="2023-09-08">
+<author pid="120/9076">Jos&#233; Andr&#233;s V&#225;zquez Flores</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="178/7826">Mauricio Castro Cardona</author>
+<title>Modelos para la generaci&#243;n autom&#225;tica de di&#225;logos: Una Revisi&#243;n.</title>
+<pages>163-174</pages>
+<year>2017</year>
+<volume>145</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2017_145/Modelos%20para%20la%20generacion%20automatica%20de%20dialogos_%20Una%20Revision.pdf</ee>
+<url>db/journals/rcs/rcs145.html#FloresPVC17</url>
+</article>
+</r>
+<r><article key="journals/soco/Posadas-DuranGS17" mdate="2022-04-22">
+<author orcid="0000-0001-9496-1328" pid="83/10505">Juan Pablo Posadas-Dur&#225;n</author>
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author pid="18/2176">Ildar Z. Batyrshin</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="80/6227">Liliana Chanona-Hern&#225;ndez</author>
+<title>Application of the distributed document representation in the authorship attribution task for small corpora.</title>
+<pages>627-639</pages>
+<year>2017</year>
+<volume>21</volume>
+<journal>Soft Comput.</journal>
+<number>3</number>
+<ee>https://doi.org/10.1007/s00500-016-2446-x</ee>
+<url>db/journals/soco/soco21.html#Posadas-DuranGS17</url>
+</article>
+</r>
+<r><inproceedings key="conf/clef/Gomez-AdornoAAS17" mdate="2023-03-10">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="150/5079">Miguel A. Sanchez-Perez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<title>Author Clustering using Hierarchical Clustering Analysis.</title>
+<year>2017</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1866/paper_108.pdf</ee>
+<crossref>conf/clef/2017w</crossref>
+<url>db/conf/clef/clef2017w.html#Gomez-AdornoAAS17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/Gomez-AdornoMSA17" mdate="2025-05-01">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="224/2040">Carolina Mart&#237;n-Del-Campo-Rodr&#237;guez</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Hierarchical Clustering Analysis: The Best-Performing Approach at PAN 2017 Author Clustering Task.</title>
+<pages>216-223</pages>
+<year>2017</year>
+<booktitle>CLEF</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-98932-7_20</ee>
+<crossref>conf/clef/2018</crossref>
+<url>db/conf/clef/clef2018.html#Gomez-AdornoMSA17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/interaccion/GarciaGGP17" mdate="2022-04-22">
+<author pid="77/3392">Josefina Guerrero Garc&#237;a</author>
+<author orcid="0000-0002-9661-3615" pid="58/1594">Juan Manuel Gonz&#225;lez-Calleros</author>
+<author pid="218/5098">Adelaida Gonz&#225;lez-Monfil</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>A method to align user interface to workflow allocation patterns.</title>
+<pages>7:1-7:8</pages>
+<year>2017</year>
+<booktitle>Interacci&#243;n</booktitle>
+<ee>https://doi.org/10.1145/3123818.3123844</ee>
+<crossref>conf/interaccion/2017</crossref>
+<url>db/conf/interaccion/interaccion2017.html#GarciaGGP17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/interaccion/Vazquez-Valencia17" mdate="2023-06-26">
+<author pid="218/5105">J. Emmanuel V&#225;zquez-Valencia</author>
+<author pid="19/1121">Manuel Mart&#237;n Ortiz</author>
+<author orcid="0000-0003-1698-000X" pid="04/6435">Iv&#225;n Olmos Pineda</author>
+<author pid="94/111">J. Arturo Olvera-L&#243;pez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<title>Automatic gesture recognition for wheelchair control.</title>
+<pages>45:1-45:6</pages>
+<year>2017</year>
+<booktitle>Interacci&#243;n</booktitle>
+<ee>https://doi.org/10.1145/3123818.3123839</ee>
+<crossref>conf/interaccion/2017</crossref>
+<url>db/conf/interaccion/interaccion2017.html#Vazquez-Valencia17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/interaccion/GarciaGP17" mdate="2022-04-22">
+<author pid="77/3392">Josefina Guerrero Garc&#237;a</author>
+<author pid="48/6343">Claudia Gonz&#225;lez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Studying user-defined body gestures for navigating interactive maps.</title>
+<pages>49:1-49:4</pages>
+<year>2017</year>
+<booktitle>Interacci&#243;n</booktitle>
+<ee>https://doi.org/10.1145/3123818.3123851</ee>
+<crossref>conf/interaccion/2017</crossref>
+<url>db/conf/interaccion/interaccion2017.html#GarciaGP17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/interaccion/VazquezPV17" mdate="2025-05-01">
+<author pid="163/7880">Andr&#233;s V&#225;zquez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o</author>
+<title>A computational model for automatic generation of domain-specific dialogues using machine learning.</title>
+<pages>51:1-51:2</pages>
+<year>2017</year>
+<booktitle>Interacci&#243;n</booktitle>
+<ee>https://doi.org/10.1145/3123818.3123860</ee>
+<crossref>conf/interaccion/2017</crossref>
+<url>db/conf/interaccion/interaccion2017.html#VazquezPV17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/TovarPMS17" mdate="2022-04-22">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-4667-0125" pid="17/415">Azucena Montes</author>
+<author orcid="0000-0002-1874-9402" pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</author>
+<title>An Approach Based in LSA for Evaluation of Ontological Relations on Domain Corpora.</title>
+<pages>225-233</pages>
+<year>2017</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-59226-8_22</ee>
+<crossref>conf/mcpr2/2017</crossref>
+<url>db/conf/mcpr2/mcpr2017.html#TovarPMS17</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/vardial/Gomez-AdornoMBS17" mdate="2022-04-22">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="146/9620">Ilia Markov</author>
+<author pid="98/6884">Jorge Baptista</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Discriminating between Similar Languages Using a Combination of Typed and Untyped Character N-grams and Words.</title>
+<pages>137-145</pages>
+<year>2017</year>
+<booktitle>VarDial</booktitle>
+<ee type="oa">https://doi.org/10.18653/v1/w17-1217</ee>
+<ee type="oa">https://aclanthology.org/W17-1217/</ee>
+<crossref>conf/vardial/2017</crossref>
+<url>db/conf/vardial/vardial2017.html#Gomez-AdornoMBS17</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/MajumderPGP16" mdate="2025-03-14">
+<author orcid="0000-0002-9892-4628" pid="178/0389">Goutam Majumder</author>
+<author pid="27/7928">Partha Pakray</author>
+<author orcid="0000-0001-7845-9039" pid="g/AlexanderFGelbukh">Alexander F. Gelbukh</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Semantic Textual Similarity Methods, Tools, and Applications: A Survey.</title>
+<year>2016</year>
+<volume>20</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>4</number>
+<ee type="archive">https://doi.org/10.13053/cys-20-4-2506</ee>
+<ee>https://www.wikidata.org/entity/Q57555785</ee>
+<url>db/journals/cys/cys20.html#MajumderPGP16</url>
+</article>
+</r>
+<r><article key="journals/ida/Perez-TellezCRP16" mdate="2022-10-02">
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0003-1863-4557" pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Prototype/topic based clustering method for weblogs.</title>
+<pages>47-65</pages>
+<year>2016</year>
+<volume>20</volume>
+<journal>Intell. Data Anal.</journal>
+<number>1</number>
+<ee>https://doi.org/10.3233/IDA-150793</ee>
+<url>db/journals/ida/ida20.html#Perez-TellezCRP16</url>
+</article>
+</r>
+<r><article key="journals/rcs/SanchezTVP16" mdate="2023-09-08">
+<author pid="178/7834">Ana Laura Lezama S&#225;nchez</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Aproximaciones para la expansi&#243;n sem&#225;ntica de consultas de un Sistema de Recuperaci&#243;n de Informaci&#243;n Booleano.</title>
+<pages>117-131</pages>
+<year>2016</year>
+<volume>115</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_115/Aproximaciones%20para%20la%20expansion%20semantica%20de%20consultas%20de%20un%20Sistema%20de%20Recuperacion.pdf</ee>
+<url>db/journals/rcs/rcs115.html#SanchezTVP16</url>
+</article>
+</r>
+<r><article key="journals/rcs/QuirogaAPTB16" mdate="2023-09-08">
+<author pid="191/5119">Miguel Angel Rosales Quiroga</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>An&#225;lisis de sentimientos basado en aspectos: un modelo para identificar la polaridad de cr&#237;ticas de usuario.</title>
+<pages>171-180</pages>
+<year>2016</year>
+<volume>115</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_115/Analisis%20de%20sentimientos%20basado%20en%20aspectos_%20un%20modelo%20para%20identificar%20la%20polaridad%20de%20criticas.pdf</ee>
+<url>db/journals/rcs/rcs115.html#QuirogaAPTB16</url>
+</article>
+</r>
+<r><article key="journals/rcs/Tovar0MS16" mdate="2023-09-08">
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="17/415">Azucena Montes</author>
+<author pid="00/6630">Gabriel Gonz&#225;lez Serna</author>
+<title>Use of Text Patterns for Evaluating Concepts in Corpora of Restricted Domain.</title>
+<pages>67-77</pages>
+<year>2016</year>
+<volume>123</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_123/Use%20of%20Text%20Patterns%20for%20Evaluating%20Concepts%20in%20Corpora%20of%20Restricted%20Domain.pdf</ee>
+<url>db/journals/rcs/rcs123.html#Tovar0MS16</url>
+</article>
+</r>
+<r><article key="journals/rcs/UpadhyayK016" mdate="2023-09-08">
+<author pid="222/6303">Jaideep Upadhyay</author>
+<author pid="341/4685">Husain Khambati</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Design of Silent Actuators using Shape Memory Alloy.</title>
+<pages>111-117</pages>
+<year>2016</year>
+<volume>123</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_123/Design%20of%20Silent%20Actuators%20using%20Shape%20Memory%20Alloy.pdf</ee>
+<url>db/journals/rcs/rcs123.html#UpadhyayK016</url>
+</article>
+</r>
+<r><article key="journals/rcs/BeltranV016" mdate="2023-09-08">
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>An&#225;lisis autom&#225;tico de conversaciones para determinar el comportamiento de pederastas.</title>
+<pages>157-164</pages>
+<year>2016</year>
+<volume>124</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_124/Analisis%20automatico%20de%20conversaciones%20para%20determinar%20el%20comportamiento%20de%20pederastas.pdf</ee>
+<url>db/journals/rcs/rcs124.html#BeltranV016</url>
+</article>
+</r>
+<r><article key="journals/rcs/Cardona0VT16" mdate="2023-09-08">
+<author pid="178/7826">Mauricio Castro Cardona</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>An&#225;lisis basados en n-gramas para la clasificaci&#243;n del nivel de Burnout en acad&#233;micos universitarios.</title>
+<pages>135-143</pages>
+<year>2016</year>
+<volume>125</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_125/Analisis%20basados%20en%20n-gramas%20para%20la%20clasificacion%20del%20nivel%20de%20Burnout%20en%20academicos%20universitarios.pdf</ee>
+<url>db/journals/rcs/rcs125.html#Cardona0VT16</url>
+</article>
+</r>
+<r><article key="journals/rcs/VazquezTPR16" mdate="2023-09-08">
+<author pid="216/4487">Karen L. Vazquez</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<title>A Lexical Supervised Approach for Opinion Mining in the Domain of Laptops and Restaurants.</title>
+<pages>45-52</pages>
+<year>2016</year>
+<volume>130</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_130/A%20Lexical%20Supervised%20Approach%20for%20Opinion%20Mining%20in%20the%20Domain%20of%20Laptops%20and%20Restaurants.pdf</ee>
+<url>db/journals/rcs/rcs130.html#VazquezTPR16</url>
+</article>
+</r>
+<r><article key="journals/rcs/SanchezTPV16" mdate="2023-09-08">
+<author pid="178/7834">Ana Laura Lezama S&#225;nchez</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<title>An Algorithm for Semantic Expansion of Queries in a Boolean Information Retrieval System.</title>
+<pages>69-76</pages>
+<year>2016</year>
+<volume>130</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_130/An%20Algorithm%20for%20Semantic%20Expansion%20of%20Queries%20in%20a%20Boolean%20Information%20Retrieval%20System.pdf</ee>
+<url>db/journals/rcs/rcs130.html#SanchezTPV16</url>
+</article>
+</r>
+<r><article key="journals/sensors/Gomez-AdornoSPV16" mdate="2025-05-01">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o</author>
+<author orcid="0000-0001-7845-9039" pid="g/AlexanderFGelbukh">Alexander F. Gelbukh</author>
+<title>Automatic Authorship Detection Using Textual Patterns Extracted from Integrated Syntactic Graphs.</title>
+<pages>1374</pages>
+<year>2016</year>
+<volume>16</volume>
+<journal>Sensors</journal>
+<number>9</number>
+<ee type="oa">https://doi.org/10.3390/s16091374</ee>
+<ee>https://www.wikidata.org/entity/Q41196793</ee>
+<url>db/journals/sensors/sensors16.html#Gomez-AdornoSPV16</url>
+</article>
+</r>
+<r><inproceedings key="conf/mcpr2/PintoVMAT16" mdate="2025-05-01">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="181/4380">Illiana Morales</author>
+<author pid="181/4402">Cristina Aguilar</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<title>Using N-Grams of Quantized EEG Values for Happiness Detection.</title>
+<pages>270-279</pages>
+<year>2016</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-39393-3_27</ee>
+<crossref>conf/mcpr2/2016</crossref>
+<url>db/conf/mcpr2/mcpr2016.html#PintoVMAT16</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/Gomez-AdornoVSA16" mdate="2021-08-06">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>CICBUAPnlp at SemEval-2016 Task 4-A: Discovering Twitter Polarity using Enhanced Embeddings.</title>
+<pages>145-148</pages>
+<year>2016</year>
+<booktitle>SemEval@NAACL-HLT</booktitle>
+<ee type="oa">https://doi.org/10.18653/v1/s16-1021</ee>
+<ee type="oa">https://aclanthology.org/S16-1021/</ee>
+<crossref>conf/semeval/2016</crossref>
+<url>db/conf/semeval/semeval2016.html#Gomez-AdornoVSA16</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/VidalARSA15" mdate="2025-05-01">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author orcid="0000-0003-4667-0125" pid="17/415">Azucena Montes Rend&#243;n</author>
+<author orcid="0000-0002-1874-9402" pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Evaluation of Ontological Relations in Corpora of Restricted Domain.</title>
+<year>2015</year>
+<volume>19</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>1</number>
+<ee type="archive">https://doi.org/10.13053/cys-19-1-1954</ee>
+<url>db/journals/cys/cys19.html#VidalARSA15</url>
+</article>
+</r>
+<r><article key="journals/cys/SanchezP15" mdate="2025-03-14">
+<author orcid="0000-0003-3439-1081" pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Identification of Verbal Phraseological Units in Mexican News Stories.</title>
+<year>2015</year>
+<volume>19</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>4</number>
+<ee type="archive">https://doi.org/10.13053/cys-19-4-2328</ee>
+<url>db/journals/cys/cys19.html#SanchezP15</url>
+</article>
+</r>
+<r><article key="journals/rcs/EspinozaAPTB15" mdate="2023-09-08">
+<author pid="163/7191">Patricia Espinoza</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Identificaci&#243;n de perfiles de usuario.</title>
+<pages>89-98</pages>
+<year>2015</year>
+<volume>95</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2015_95/Identificacion%20de%20perfiles%20de%20usuario.pdf</ee>
+<url>db/journals/rcs/rcs95.html#EspinozaAPTB15</url>
+</article>
+</r>
+<r><article key="journals/rcs/SanchezPM15" mdate="2023-09-08">
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="153/4555">Salah Mejri</author>
+<title>Towards the Automatic Identification of Spanish Verbal Phraseological Units.</title>
+<pages>65-73</pages>
+<year>2015</year>
+<volume>96</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2015_96/Towards%20the%20Automatic%20Identi_cation%20of%20Spanish%20Verbal%20Phraseological%20Units.pdf</ee>
+<url>db/journals/rcs/rcs96.html#SanchezPM15</url>
+</article>
+</r>
+<r><article key="journals/rcs/LeonVPTB15" mdate="2023-09-08">
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Tratamiento de la implicaci&#243;n textual a trav&#233;s de patrones sem&#225;nticos.</title>
+<pages>101-112</pages>
+<year>2015</year>
+<volume>97</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2015_97/Tratamiento%20de%20la%20implicacion%20textual%20a%20traves%20de%20patrones%20semanticos.pdf</ee>
+<url>db/journals/rcs/rcs97.html#LeonVPTB15</url>
+</article>
+</r>
+<r><article key="journals/rcs/EspinozaVPST15" mdate="2023-09-08">
+<author pid="163/7191">Patricia Espinoza</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="27/5654">Josefa Somodevilla</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Metodolog&#237;a basada en grafos para la identicaci&#243;n de perfiles de usuario.</title>
+<pages>127-139</pages>
+<year>2015</year>
+<volume>97</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2015_97/Metodologia%20basada%20en%20grafos%20para%20la%20identicacion%20de%20perfiles%20de%20usuario.pdf</ee>
+<url>db/journals/rcs/rcs97.html#EspinozaVPST15</url>
+</article>
+</r>
+<r><article key="journals/rcs/RamosMGPM15" mdate="2023-09-08">
+<author pid="163/9536">Orlando Ramos</author>
+<author pid="178/7811">Luis Alfredo Moctezuma</author>
+<author pid="09/6745">Jes&#250;s Garc&#237;a</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="299/7899">Rodolfo Mart&#237;nez Torres</author>
+<title>An&#225;lisis sobre el idioma espa&#241;ol en M&#233;xico, con base en la frecuencia de palabras azules, rojas, obscenas y vulgares en Twitter.</title>
+<pages>65-72</pages>
+<year>2015</year>
+<volume>99</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2015_99/Analisis%20sobre%20el%20idioma%20espanol%20en%20Mexico_%20con%20base%20en%20la%20frecuencia%20de%20palabras%20azules_%20rojas_.pdf</ee>
+<url>db/journals/rcs/rcs99.html#RamosMGPM15</url>
+</article>
+</r>
+<r><article key="journals/scientometrics/0001UP15" mdate="2022-04-22">
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<author orcid="0000-0002-2610-4698" pid="97/907-1">Ashraf Uddin 0001</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Computer science research: the top 100 institutions in India and in the world.</title>
+<pages>529-553</pages>
+<year>2015</year>
+<volume>104</volume>
+<journal>Scientometrics</journal>
+<number>2</number>
+<ee>https://doi.org/10.1007/s11192-015-1612-8</ee>
+<url>db/journals/scientometrics/scientometrics104.html#0001UP15</url>
+</article>
+</r>
+<r><article key="journals/scientometrics/Uddin0PO15" mdate="2023-08-28">
+<author orcid="0000-0002-2610-4698" pid="97/907-1">Ashraf Uddin 0001</author>
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="04/6435">Iv&#225;n Olmos</author>
+<title>Scientometric mapping of computer science research in Mexico.</title>
+<pages>97-114</pages>
+<year>2015</year>
+<volume>105</volume>
+<journal>Scientometrics</journal>
+<number>1</number>
+<ee>https://doi.org/10.1007/s11192-015-1654-y</ee>
+<ee>https://www.wikidata.org/entity/Q114263703</ee>
+<url>db/journals/scientometrics/scientometrics105.html#Uddin0PO15</url>
+</article>
+</r>
+<r><inproceedings key="conf/clef/Gomez-AdornoSPM15" mdate="2023-03-10">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="146/9620">Ilia Markov</author>
+<title>A Graph Based Authorship Identification Approach: Notebook for PAN at CLEF 2015.</title>
+<year>2015</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1391/135-CR.pdf</ee>
+<crossref>conf/clef/2015w</crossref>
+<url>db/conf/clef/clef2015w.html#Gomez-AdornoSPM15</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/conielecomp/CastilloACP15" mdate="2025-05-01">
+<author pid="17/10071">Esteban Castillo</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="80/9310">Ofelia Cervantes</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Author attribution using a graph based representation.</title>
+<pages>135-142</pages>
+<year>2015</year>
+<booktitle>CONIELECOMP</booktitle>
+<ee>https://doi.org/10.1109/CONIELECOMP.2015.7086940</ee>
+<crossref>conf/conielecomp/2015</crossref>
+<url>db/conf/conielecomp/conielecomp2015.html#CastilloACP15</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/LeonAPTB15" mdate="2025-05-01">
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>A Graph-Based Textual Entailment Method Aware of Real-World Knowledge.</title>
+<pages>214-223</pages>
+<year>2015</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-319-19264-2_21</ee>
+<crossref>conf/mcpr2/2015</crossref>
+<url>db/conf/mcpr2/mcpr2015.html#LeonAPTB15</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/TovarPMSA15" mdate="2025-05-01">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-4667-0125" pid="17/415">Azucena Montes</author>
+<author orcid="0000-0002-1874-9402" pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Patterns Used to Identify Relations in Corpus Using Formal Concept Analysis.</title>
+<pages>236-245</pages>
+<year>2015</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-319-19264-2_23</ee>
+<crossref>conf/mcpr2/2015</crossref>
+<url>db/conf/mcpr2/mcpr2015.html#TovarPMSA15</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/nafips/SidorovGMPL15" mdate="2022-04-22">
+<author pid="68/4195">Grigori Sidorov</author>
+<author orcid="0000-0002-6966-9912" pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author orcid="0000-0001-9533-748X" pid="146/9620">Ilia Markov</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="117/2875">Nahun Loya</author>
+<title>Computing text similarity using Tree Edit Distance.</title>
+<pages>1-4</pages>
+<year>2015</year>
+<booktitle>NAFIPS/WConSC</booktitle>
+<ee>https://doi.org/10.1109/NAFIPS-WConSC.2015.7284129</ee>
+<crossref>conf/nafips/2015</crossref>
+<url>db/conf/nafips/nafips2015.html#SidorovGMPL15</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/Gomez-AdornoVPS15" mdate="2022-04-22">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<title>CICBUAPnlp: Graph-Based Approach for Answer Selection in Community Question Answering Task.</title>
+<pages>18-22</pages>
+<year>2015</year>
+<booktitle>SemEval@NAACL-HLT</booktitle>
+<ee type="oa">https://doi.org/10.18653/v1/s15-2003</ee>
+<ee type="oa">https://aclanthology.org/S15-2003/</ee>
+<crossref>conf/semeval/2015</crossref>
+<url>db/conf/semeval/semeval2015.html#Gomez-AdornoVPS15</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/SidorovGGP14" mdate="2025-03-14">
+<author pid="68/4195">Grigori Sidorov</author>
+<author orcid="0000-0001-7845-9039" pid="g/AlexanderFGelbukh">Alexander F. Gelbukh</author>
+<author orcid="0000-0002-6966-9912" pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Soft Similarity and Soft Cosine Measure: Similarity of Features in Vector Space Model.</title>
+<year>2014</year>
+<volume>18</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>3</number>
+<ee type="archive">https://doi.org/10.13053/cys-18-3-2043</ee>
+<ee>https://www.wikidata.org/entity/Q29013168</ee>
+<url>db/journals/cys/cys18.html#SidorovGGP14</url>
+</article>
+</r>
+<r><article key="journals/jifs/Perez-TellezCRP14" mdate="2022-10-02">
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0003-1863-4557" pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Weblog and short text feature extraction and impact on categorisation.</title>
+<pages>2529-2544</pages>
+<year>2014</year>
+<volume>27</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/IFS-141227</ee>
+<url>db/journals/jifs/jifs27.html#Perez-TellezCRP14</url>
+</article>
+</r>
+<r><article key="journals/prl/PintoGAS14" mdate="2025-05-01">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-6966-9912" pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<title>A graph-based multi-level linguistic representation for document understanding.</title>
+<pages>93-102</pages>
+<year>2014</year>
+<volume>41</volume>
+<journal>Pattern Recognit. Lett.</journal>
+<ee>https://doi.org/10.1016/j.patrec.2013.12.004</ee>
+<url>db/journals/prl/prl41.html#PintoGAS14</url>
+</article>
+</r>
+<r><article key="journals/rcs/Gomez-AdornoSPV14" mdate="2023-09-08">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<title>Automatic Linguistic Pattern Identification Based on Graph Text Representation.</title>
+<pages>43-52</pages>
+<year>2014</year>
+<volume>71</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_71/Automatic%20Linguistic%20Pattern%20Identi_cation%20Based%20on%20Graph%20Text%20Representation.pdf</ee>
+<url>db/journals/rcs/rcs71.html#Gomez-AdornoSPV14</url>
+</article>
+</r>
+<r><article key="journals/rcs/LoyaOPG14" mdate="2023-09-08">
+<author pid="117/2875">Nahun Loya</author>
+<author pid="04/6435">Iv&#225;n Olmos</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="53/4427">Jes&#250;s A. Gonz&#225;lez</author>
+<title>Graph-Based Representations for Computational Linguistics Tasks.</title>
+<pages>73-83</pages>
+<year>2014</year>
+<volume>71</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_71/Graph-Based%20Representations%20for%20Computational%20Linguistics%20Tasks.pdf</ee>
+<url>db/journals/rcs/rcs71.html#LoyaOPG14</url>
+</article>
+</r>
+<r><article key="journals/rcs/AlemanVPT14" mdate="2023-09-08">
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Detecci&#243;n de depredadores sexuales utilizando un sistema de consulta y clasificaci&#243;n.</title>
+<pages>9-21</pages>
+<year>2014</year>
+<volume>72</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_72/Deteccion%20de%20depredadores%20sexuales%20utilizando%20un%20sistema%20de%20consulta%20y%20clasificacion.pdf</ee>
+<url>db/journals/rcs/rcs72.html#AlemanVPT14</url>
+</article>
+</r>
+<r><article key="journals/rcs/Jasso-Hernandez14" mdate="2023-09-08">
+<author pid="164/0431">Miguel Jasso-Hern&#225;ndez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="164/0383">Cupertino Lucero</author>
+<title>An&#225;lisis de sentimientos en Twitter: impacto de las caracter&#237;sticas morfol&#243;gicas.</title>
+<pages>37-45</pages>
+<year>2014</year>
+<volume>72</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_72/Analisis%20de%20sentimientos%20en%20Twitter_%20impacto%20de%20las%20caracteristicas%20morfologicas.pdf</ee>
+<url>db/journals/rcs/rcs72.html#Jasso-Hernandez14</url>
+</article>
+</r>
+<r><article key="journals/rcs/TovarPMSVB14" mdate="2023-09-08">
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="17/415">Azucena Montes</author>
+<author pid="00/6630">Gabriel Gonz&#225;lez Serna</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Validaci&#243;n de conceptos ontol&#243;gicos usando m&#233;todos de agrupamiento.</title>
+<pages>9-16</pages>
+<year>2014</year>
+<volume>73</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_73/Validacion%20de%20conceptos%20ontologicos%20usando%20metodos%20de%20agrupamiento.pdf</ee>
+<url>db/journals/rcs/rcs73.html#TovarPMSVB14</url>
+</article>
+</r>
+<r><article key="journals/rcs/RamosPSOB14" mdate="2023-09-08">
+<author pid="163/9536">Orlando Ramos</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="04/6435">Iv&#225;n Olmos</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>An&#225;lisis emp&#237;rico de la dispersi&#243;n del espa&#241;ol mexicano.</title>
+<pages>9-19</pages>
+<year>2014</year>
+<volume>74</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_74/Analisis%20empirico%20de%20la%20dispersion%20del%20espanol%20mexicano.pdf</ee>
+<url>db/journals/rcs/rcs74.html#RamosPSOB14</url>
+</article>
+</r>
+<r><article key="journals/rcs/SilverioAPVB14" mdate="2023-09-08">
+<author pid="31/10031">Sa&#250;l Le&#243;n Silverio</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Un modelo simple para la detecci&#243;n del juicio de implicaci&#243;n textual entre sentencias.</title>
+<pages>133-142</pages>
+<year>2014</year>
+<volume>77</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_77/Un%20modelo%20simple%20para%20la%20deteccion%20del%20juicio%20de%20implicacion%20textual%20entre%20sentencias.pdf</ee>
+<url>db/journals/rcs/rcs77.html#SilverioAPVB14</url>
+</article>
+</r>
+<r><article key="journals/rcs/Lavalle-Martinez14" mdate="2026-04-15">
+<author pid="25/7530">Jos&#233; de Jes&#250;s Lavalle-Mart&#237;nez</author>
+<author pid="56/2154">Manuel Montes-y-G&#243;mez</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="53/5047">Luis Villase&#241;or-Pineda</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>Algunas sem&#225;nticas l&#243;gicas para reconocer implicaci&#243;n textual.</title>
+<pages>33-44</pages>
+<year>2014</year>
+<volume>85</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_85/Algunas%20semanticas%20logicas%20para%20reconocer%20implicacion%20textual.pdf</ee>
+<url>db/journals/rcs/rcs85.html#Lavalle-Martinez14</url>
+</article>
+</r>
+<r><article key="journals/rcs/SanchezPM14" mdate="2023-09-08">
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="153/4555">Salah Mejri</author>
+<title>Metodolog&#237;a para la identificaci&#243;n de secuencias verbales fijas.</title>
+<pages>45-56</pages>
+<year>2014</year>
+<volume>85</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_85/Metodologia%20para%20la%20identificacion%20de%20secuencias%20verbales%20fijas.pdf</ee>
+<url>db/journals/rcs/rcs85.html#SanchezPM14</url>
+</article>
+</r>
+<r><article key="journals/rcs/AlemanVP14" mdate="2023-09-08">
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Una metodolog&#237;a para la detecci&#243;n del perfil de un autor.</title>
+<pages>93-103</pages>
+<year>2014</year>
+<volume>85</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2014_85/Una%20metodologia%20para%20la%20deteccion%20del%20perfil%20de%20un%20autor.pdf</ee>
+<url>db/journals/rcs/rcs85.html#AlemanVP14</url>
+</article>
+</r>
+<r><inproceedings key="conf/clef/CastilloCAPL14" mdate="2023-03-10">
+<author pid="17/10071">Esteban Castillo</author>
+<author pid="80/9310">Ofelia Cervantes</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<title>Unsupervised Method for the Authorship Identification Task.</title>
+<pages>1035-1041</pages>
+<year>2014</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1180/CLEF2014wn-Pan-CastilloEt2014.pdf</ee>
+<crossref>conf/clef/2014w</crossref>
+<url>db/conf/clef/clef2014w.html#CastilloCAPL14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/Gomez-AdornoSPG14" mdate="2023-03-10">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="g/AlexanderFGelbukh">Alexander F. Gelbukh</author>
+<title>Graph Based Approach for the Question Answering Task Based on Entrance Exams.</title>
+<pages>1395-1403</pages>
+<year>2014</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1180/CLEF2014wn-QA-GomezAdornoEt2014.pdf</ee>
+<crossref>conf/clef/2014w</crossref>
+<url>db/conf/clef/clef2014w.html#Gomez-AdornoSPG14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/iberamia/Gomez-AdornoPMSA14" mdate="2022-04-22">
+<author orcid="0000-0002-6966-9912" pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="56/2154">Manuel Montes-y-G&#243;mez</author>
+<author pid="68/4195">Grigori Sidorov</author>
+<author orcid="0000-0002-4136-1713" pid="07/9442">Rodrigo Alfaro</author>
+<title>Content and Style Features for Automatic Detection of Users' Intentions in Tweets.</title>
+<pages>120-128</pages>
+<year>2014</year>
+<booktitle>IBERAMIA</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-12027-0_10</ee>
+<crossref>conf/iberamia/2014</crossref>
+<url>db/conf/iberamia/iberamia2014.html#Gomez-AdornoPMSA14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/lanmr/VidalPMSA14" mdate="2023-03-10">
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="17/415">Azucena Montes</author>
+<author pid="00/6630">Gabriel Gonz&#225;lez Serna</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Identification of Ontological Relations Using Formal Concept Analysis.</title>
+<pages>1-9</pages>
+<year>2014</year>
+<booktitle>LANMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1287/lanmr2014_paper_8.pdf</ee>
+<crossref>conf/lanmr/2014</crossref>
+<url>db/conf/lanmr/lanmr2014.html#VidalPMSA14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/TovarPMGAB14" mdate="2025-05-01">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-4667-0125" pid="17/415">Azucena Montes</author>
+<author orcid="0000-0002-1874-9402" pid="00/6630">Gabriel Gonz&#225;lez Serna</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Use of Lexico-Syntactic Patterns for the Evaluation of Taxonomic Relations.</title>
+<pages>331-340</pages>
+<year>2014</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-319-07491-7_34</ee>
+<crossref>conf/mcpr2/2014</crossref>
+<url>db/conf/mcpr2/mcpr2014.html#TovarPMGAB14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/micai/BelemPM14" mdate="2022-04-26">
+<author pid="121/4183">Bel&#233;m Priego S&#225;nchez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="153/4555">Salah Mejri</author>
+<title>Evaluating Polarity for Verbal Phraseological Units.</title>
+<pages>191-200</pages>
+<year>2014</year>
+<booktitle>MICAI (1)</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-13647-9_19</ee>
+<crossref>conf/micai/2014-1</crossref>
+<url>db/conf/micai/micai2014-1.html#BelemPM14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mm/EspinosaEPMAR14" mdate="2026-04-15">
+<author orcid="0000-0002-2331-1800" pid="09/5560">Humberto P&#233;rez Espinosa</author>
+<author pid="86/2693">Hugo Jair Escalante</author>
+<author orcid="0000-0003-1294-9128" pid="53/5047">Luis Villase&#241;or-Pineda</author>
+<author pid="56/2154">Manuel Montes-y-G&#243;mez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author orcid="0000-0002-2745-4032" pid="166/1382">Ver&#243;nica Reyes-Meza</author>
+<title>Fusing Affective Dimensions and Audio-Visual Features from Segmented Video for Depression Recognition: INAOE-BUAP's Participation at AVEC'14 Challenge.</title>
+<pages>49-55</pages>
+<year>2014</year>
+<booktitle>AVEC@MM</booktitle>
+<ee>https://doi.org/10.1145/2661806.2661815</ee>
+<crossref>conf/mm/2014avec</crossref>
+<url>db/conf/mm/avec2014.html#EspinosaEPMAR14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/LeonVPTB14" mdate="2025-12-07">
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>BUAP: Evaluating Compositional Distributional Semantic Models on Full Sentences through Semantic Relatedness and Textual Entailment.</title>
+<pages>145-148</pages>
+<year>2014</year>
+<booktitle>SemEval@COLING</booktitle>
+<ee type="oa">https://doi.org/10.3115/v1/s14-2021</ee>
+<ee type="oa">https://aclanthology.org/S14-2021/</ee>
+<crossref>conf/semeval/2014</crossref>
+<url>db/conf/semeval/semeval2014.html#LeonVPTB14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/VilarinoPLTB14" mdate="2025-12-07">
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>BUAP: Evaluating Features for Multilingual and Cross-Level Semantic Textual Similarity.</title>
+<pages>149-153</pages>
+<year>2014</year>
+<booktitle>SemEval@COLING</booktitle>
+<ee type="oa">https://doi.org/10.3115/v1/s14-2022</ee>
+<ee type="oa">https://aclanthology.org/S14-2022/</ee>
+<crossref>conf/semeval/2014</crossref>
+<url>db/conf/semeval/semeval2014.html#VilarinoPLTB14</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/PintoVLJL14" mdate="2026-02-25">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="164/0431">Miguel Jasso-Hern&#225;ndez</author>
+<author orcid="0000-0003-4548-1568" pid="164/0383">Cupertino Lucero</author>
+<title>BUAP: Polarity Classification of Short Texts.</title>
+<pages>154-159</pages>
+<year>2014</year>
+<booktitle>SemEval@COLING</booktitle>
+<ee type="oa">https://doi.org/10.3115/v1/s14-2023</ee>
+<ee type="oa">https://aclanthology.org/S14-2023/</ee>
+<crossref>conf/semeval/2014</crossref>
+<url>db/conf/semeval/semeval2014.html#PintoVLJL14</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/ReyesMGP13" mdate="2025-03-14">
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="17/415">Azucena Montes</author>
+<author pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</author>
+<author pid="p/DavidPinto">David Eduardo Pinto</author>
+<title>Clasificaci&#243;n de roles sem&#225;nticos usando caracter&#237;sticas sint&#225;cticas, sem&#225;nticas y contextuales.</title>
+<year>2013</year>
+<volume>17</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/1531</ee>
+<url>db/journals/cys/cys17.html#ReyesMGP13</url>
+</article>
+</r>
+<r><article key="journals/lre/RossoEP13" mdate="2022-04-22">
+<author pid="05/3463">Paolo Rosso</author>
+<author orcid="0000-0001-5605-8963" pid="66/1156">Marcelo Errecalde</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Analysis of short texts on the Web: introduction to special issue.</title>
+<pages>123-126</pages>
+<year>2013</year>
+<volume>47</volume>
+<journal>Lang. Resour. Evaluation</journal>
+<number>1</number>
+<ee>https://doi.org/10.1007/s10579-013-9220-9</ee>
+<ee>https://www.wikidata.org/entity/Q57500418</ee>
+<url>db/journals/lre/lre47.html#RossoEP13</url>
+</article>
+</r>
+<r><article key="journals/rcs/MontesPT13" mdate="2026-04-28">
+<author pid="17/415">Azucena Montes</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Methodology for automatic evaluation of restricted domain ontologies.</title>
+<pages>63-72</pages>
+<year>2013</year>
+<volume>61</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2013_61/Methodology%20for%20automatic%20evaluation%20of%20restricted%20domain%20ontologies.pdf</ee>
+<url>db/journals/rcs/rcs61.html#MontesPT13</url>
+</article>
+</r>
+<r><article key="journals/rcs/PintoOGL13" mdate="2026-04-28">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="04/6435">Iv&#225;n Olmos</author>
+<author pid="53/4427">Jes&#250;s A. Gonz&#225;lez</author>
+<author pid="117/2875">Nahun Loya</author>
+<title>Representaci&#243;n basada en grafos para la identificaci&#243;n de autor&#237;a en textos para el idioma espa&#241;ol.</title>
+<pages>119-128</pages>
+<year>2013</year>
+<volume>62</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2013_62/Representaci%C3%B3n%20basada%20en%20grafos%20para%20la%20identificaci%C3%B3n%20de%20autor%C3%ADa%20en%20textos%20para%20el%20idioma%20espa%C3%B1ol.pdf</ee>
+<url>db/journals/rcs/rcs62.html#PintoOGL13</url>
+</article>
+</r>
+<r><article key="journals/rcs/VilarinoPA13" mdate="2026-04-28">
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<title>Clasificaci&#243;n de acosadores en l&#237;nea utilizando Bootstrapping.</title>
+<pages>139-150</pages>
+<year>2013</year>
+<volume>62</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2013_62/Clasificadores%20de%20acosadores%20en%20linea%20utilizando%20Bootstrapping.pdf</ee>
+<url>db/journals/rcs/rcs62.html#VilarinoPA13</url>
+</article>
+</r>
+<r><inproceedings key="conf/amw/AlemanAP13" mdate="2023-03-10">
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Searching Sexual Predators in Social Network Dialogues.</title>
+<year>2013</year>
+<booktitle>AMW</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1087/shortpaper3.pdf</ee>
+<crossref>conf/amw/2013</crossref>
+<url>db/conf/amw/amw2013.html#AlemanAP13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/amw/Gomez-AdornoPA13" mdate="2023-03-10">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Semantic Answer Validation in Question Answering Systems for Reading Comprehension Tests.</title>
+<year>2013</year>
+<booktitle>AMW</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1087/paper13.pdf</ee>
+<crossref>conf/amw/2013</crossref>
+<url>db/conf/amw/amw2013.html#Gomez-AdornoPA13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/AlemanLAP13" mdate="2023-03-10">
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author pid="117/2875">Nahun Loya</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Two Methodologies Applied to the Author Profiling Task.</title>
+<year>2013</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1179/CLEF2013wn-PAN-AlemanEt2013.pdf</ee>
+<crossref>conf/clef/2013w</crossref>
+<url>db/conf/clef/clef2013w.html#AlemanLAP13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/AyalaPGLC13" mdate="2023-03-10">
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="17/10071">Esteban Castillo</author>
+<title>Lexical-Syntactic and Graph-Based Features for Authorship Verification Notebook for PAN at CLEF 2013.</title>
+<year>2013</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1179/CLEF2013wn-PAN-VilarinoEt2013.pdf</ee>
+<crossref>conf/clef/2013w</crossref>
+<url>db/conf/clef/clef2013w.html#AyalaPGLC13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/Gomez-AdornoPA13" mdate="2023-03-10">
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Two Approaches for QA4MRE: Information Retrieval and Graph-based Knowledge Representation.</title>
+<year>2013</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1179/CLEF2013wn-QA4MRE-GomezAdornoEt2013.pdf</ee>
+<crossref>conf/clef/2013w</crossref>
+<url>db/conf/clef/clef2013w.html#Gomez-AdornoPA13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/Gomez-AdornoPA13" mdate="2025-05-01">
+<author orcid="0000-0002-6966-9912" pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>A Question Answering System for Reading Comprehension Tests.</title>
+<pages>354-363</pages>
+<year>2013</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-642-38989-4_36</ee>
+<crossref>conf/mcpr2/2013</crossref>
+<url>db/conf/mcpr2/mcpr2013.html#Gomez-AdornoPA13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/TovarPMA13" mdate="2025-05-01">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-4667-0125" pid="17/415">Azucena Montes</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<title>Determining the Degree of Semantic Similarity Using Prototype Vectors.</title>
+<pages>364-373</pages>
+<year>2013</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-642-38989-4_37</ee>
+<crossref>conf/mcpr2/2013</crossref>
+<url>db/conf/mcpr2/mcpr2013.html#TovarPMA13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/miwai/SinghPUP13" mdate="2022-04-22">
+<author orcid="0000-0002-7348-6545" pid="00/6451-1">Vivek Kumar Singh 0001</author>
+<author orcid="0000-0003-3374-0657" pid="138/3081">Rajesh Piryani</author>
+<author orcid="0000-0002-2610-4698" pid="97/907-1">Ashraf Uddin 0001</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>A Content-Based eResource Recommender System to Augment eBook-Based Learning.</title>
+<pages>257-268</pages>
+<year>2013</year>
+<booktitle>MIWAI</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-44949-9_24</ee>
+<crossref>conf/miwai/2013</crossref>
+<url>db/conf/miwai/miwai2013.html#SinghPUP13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/VilarinoPLAG13" mdate="2022-04-22">
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<title>BUAP: N-gram based Feature Evaluation for the Cross-Lingual Textual Entailment Task.</title>
+<pages>124-127</pages>
+<year>2013</year>
+<booktitle>SemEval@NAACL-HLT</booktitle>
+<ee type="oa">https://aclanthology.org/S13-2022/</ee>
+<crossref>conf/semeval/2013</crossref>
+<url>db/conf/semeval/semeval2013.html#VilarinoPLAG13</url>
+</inproceedings>
+</r>
+<r><article key="journals/ijcopi/LorancaARRB12" mdate="2025-01-14">
+<author pid="03/890">Mar&#237;a Beatr&#237;z Bern&#225;be-Loranca</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="35/2081">Jorge A. Ruiz-Vanoye</author>
+<author pid="63/10793">Jos&#233; E. Espinosa Rosales</author>
+<author pid="93/10792">El&#237;as Olivares Ben&#237;tez</author>
+<title>A multi-objective proposal for the aggregation of economically inactive population.</title>
+<pages>70-79</pages>
+<year>2012</year>
+<volume>3</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>1</number>
+<ee>http://ijcopi.org/ojs/index.php?journal=ijcopi&#38;page=article&#38;op=view&#38;path%5B%5D=103</ee>
+<url>db/journals/ijcopi/ijcopi3.html#LorancaARRB12</url>
+</article>
+</r>
+<r><article key="journals/rcs/VilarinoPCOC12" mdate="2026-04-28">
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="17/10071">Esteban Castillo</author>
+<author pid="04/6435">Iv&#225;n Olmos</author>
+<author pid="19/2712">Maya Carrillo</author>
+<title>Evaluaci&#243;n de caracter&#237;sticas para el proceso de atribuci&#243;n de autor&#237;a.</title>
+<pages>37-44</pages>
+<year>2012</year>
+<volume>55</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2012_55/Evaluaci%C3%B3n%20de%20caracter%C3%ADsticas%20para%20el%20proceso%20de%20atribuci%C3%B3n%20de%20autor%C3%ADa.pdf</ee>
+<url>db/journals/rcs/rcs55.html#VilarinoPCOC12</url>
+</article>
+</r>
+<r><article key="journals/rcs/PintoGLA12" mdate="2026-04-28">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="117/2875">Nahun Loya</author>
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<title>An&#225;lisis del conjunto de datos PISA 2009 mediante t&#233;cnicas de agrupamiento.</title>
+<pages>57-68</pages>
+<year>2012</year>
+<volume>55</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2012_55/An%C3%A1lisis%20del%20conjunto%20de%20datos%20PISA%202009%20mediante%20t%C3%A9cnicas%20de%20agrupamiento.pdf</ee>
+<url>db/journals/rcs/rcs55.html#PintoGLA12</url>
+</article>
+</r>
+<r><article key="journals/rcs/BeltranVPT12" mdate="2026-04-28">
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="433/0628">Darmes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Una aproximaci&#243;n basada en redes neuronales para el problema de implicaci&#243;n textual transling&#252;e.</title>
+<pages>285-296</pages>
+<year>2012</year>
+<volume>60</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2012_60/Una%20aproximaci%C3%B3n%20basada%20en%20redes%20neuronales%20para%20el%20problema%20de%20implicaci%C3%B3n%20textual%20transling%C3%BCe.pdf</ee>
+<url>db/journals/rcs/rcs60.html#BeltranVPT12</url>
+</article>
+</r>
+<r><inproceedings key="conf/clef/AyalaCPOL12" mdate="2023-03-10">
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="17/10071">Esteban Castillo</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="04/6435">Iv&#225;n Olmos</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<title>Information Retrieval and Classification based Approaches for the Sexual Predator Identification.</title>
+<year>2012</year>
+<booktitle>CLEF (Online Working Notes/Labs/Workshop)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1178/CLEF2012wn-PAN-VilarinoEt2012.pdf</ee>
+<ee>http://www.clef-initiative.eu/documents/71612/5860be8f-4b34-40c5-bd3e-54b9d8c831a7</ee>
+<crossref>conf/clef/2012w</crossref>
+<url>db/conf/clef/clef2012w.html#AyalaCPOL12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/CastilloAPOGC12" mdate="2023-03-10">
+<author pid="17/10071">Esteban Castillo</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="04/6435">Iv&#225;n Olmos</author>
+<author pid="53/4427">Jesus A. Gonzalez</author>
+<author pid="19/2712">Maya Carrillo</author>
+<title>Graph-based and Lexical-Syntactic Approaches for the Authorship Attribution Task.</title>
+<year>2012</year>
+<booktitle>CLEF (Online Working Notes/Labs/Workshop)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1178/CLEF2012wn-PAN-CastilloEt2012.pdf</ee>
+<ee>http://www.clef-initiative.eu/documents/71612/38724007-41f0-4477-86d5-f07734cf9a5b</ee>
+<crossref>conf/clef/2012w</crossref>
+<url>db/conf/clef/clef2012w.html#CastilloAPOGC12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/AyalaPBLCT12" mdate="2025-05-01">
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="17/10071">Esteban Castillo</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<title>A Machine-Translation Method for Normalization of SMS.</title>
+<pages>293-302</pages>
+<year>2012</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-642-31149-9_30</ee>
+<crossref>conf/mcpr2/2012</crossref>
+<url>db/conf/mcpr2/mcpr2012.html#AyalaPBLCT12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/micai/LoyaPPGA12" mdate="2022-04-22">
+<author pid="117/2875">Nahun Loya</author>
+<author pid="04/6435">Iv&#225;n Olmos Pineda</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-6966-9912" pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<title>Forecast of Air Quality Based on Ozone by Decision Trees and Neural Networks.</title>
+<pages>97-106</pages>
+<year>2012</year>
+<booktitle>MICAI (1)</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-37807-2_9</ee>
+<crossref>conf/micai/2012-1</crossref>
+<url>db/conf/micai/micai2012-1.html#LoyaPPGA12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/nabic/LorancaVBARF12" mdate="2025-01-14">
+<author pid="03/890">Mar&#237;a Beatr&#237;z Bern&#225;be-Loranca</author>
+<author pid="124/0798">Rogelio Gonz&#225;lez-Vel&#225;zquez</author>
+<author pid="93/10792">El&#237;as Olivares Ben&#237;tez</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="198/3806">Javier Ram&#237;rez Rodr&#237;guez</author>
+<author pid="70/5280">Jos&#233; Luis Mart&#237;nez Flores</author>
+<title>Partitioning with Variable Neighborhood Search: A bioinspired approach.</title>
+<pages>150-155</pages>
+<year>2012</year>
+<booktitle>NaBIC</booktitle>
+<ee>https://doi.org/10.1109/NaBIC.2012.6402254</ee>
+<crossref>conf/nabic/2012</crossref>
+<url>db/conf/nabic/nabic2012.html#LorancaVBARF12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/TovarRMVPL12" mdate="2022-04-22">
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author pid="17/415">Azucena Montes</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<title>BUAP: A First Approximation to Relational Similarity Measuring.</title>
+<pages>502-505</pages>
+<year>2012</year>
+<booktitle>SemEval@NAACL-HLT</booktitle>
+<ee type="oa">https://aclanthology.org/S12-1071/</ee>
+<crossref>conf/semeval/2012</crossref>
+<url>db/conf/semeval/semeval2012.html#TovarRMVPL12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/CarrilloVPTLC12" mdate="2022-04-22">
+<author pid="19/2712">Maya Carrillo</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="17/10071">Esteban Castillo</author>
+<title>FCC: Three Approaches for Semantic Textual Similarity.</title>
+<pages>631-634</pages>
+<year>2012</year>
+<booktitle>SemEval@NAACL-HLT</booktitle>
+<ee type="oa">https://aclanthology.org/S12-1093/</ee>
+<crossref>conf/semeval/2012</crossref>
+<url>db/conf/semeval/semeval2012.html#CarrilloVPTLC12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/VilarinoPTLC12" mdate="2022-04-22">
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="17/10071">Esteban Castillo</author>
+<title>BUAP: Lexical and Semantic Similarity for Cross-lingual Textual Entailment.</title>
+<pages>706-709</pages>
+<year>2012</year>
+<booktitle>SemEval@NAACL-HLT</booktitle>
+<ee type="oa">https://aclanthology.org/S12-1106/</ee>
+<crossref>conf/semeval/2012</crossref>
+<url>db/conf/semeval/semeval2012.html#VilarinoPTLC12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/tsd/PintoAAGLJ12" mdate="2025-05-01">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="117/2848">Yuridiana Alem&#225;n</author>
+<author orcid="0000-0002-6966-9912" pid="117/2917">Helena G&#243;mez-Adorno</author>
+<author pid="117/2875">Nahun Loya</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<title>The Soundex Phonetic Algorithm Revisited for SMS Text Representation.</title>
+<pages>47-55</pages>
+<year>2012</year>
+<booktitle>TSD</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-32790-2_5</ee>
+<crossref>conf/tsd/2012</crossref>
+<url>db/conf/tsd/tsd2012.html#PintoAAGLJ12</url>
+</inproceedings>
+</r>
+<r><article key="journals/cj/PintoRJ11" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<title>A Self-enriching Methodology for Clustering Narrow Domain Short Texts.</title>
+<pages>1148-1165</pages>
+<year>2011</year>
+<volume>54</volume>
+<journal>Comput. J.</journal>
+<number>7</number>
+<ee>https://doi.org/10.1093/comjnl/bxq069</ee>
+<url>db/journals/cj/cj54.html#PintoRJ11</url>
+</article>
+</r>
+<r><article key="journals/cys/PintoABTB11" mdate="2025-03-14">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="79/9092">Carlos Balderas</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>Evaluating n-grams Models for the Bilingual Word Sense Disambiguation Task.</title>
+<year>2011</year>
+<volume>15</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/1320</ee>
+<url>db/journals/cys/cys15.html#PintoABTB11</url>
+</article>
+</r>
+<r><inproceedings key="conf/clef/AyalaCPLT11" mdate="2023-03-10">
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="17/10071">Esteban Castillo</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Baseline Approaches for the Authorship Identification Task - Notebook for PAN at CLEF 2011.</title>
+<year>2011</year>
+<booktitle>CLEF (Notebook Papers/Labs/Workshop)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1177/CLEF2011wn-PAN-VilarinoEt2011.pdf</ee>
+<ee>http://www.clef-initiative.eu/documents/71612/86377/CLEF2011wn-PAN-Vilari%C3%B1oEt2011.pdf</ee>
+<crossref>conf/clef/2011w</crossref>
+<url>db/conf/clef/clef2011w.html#AyalaCPLT11</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/fire/AyalaPLCT11" mdate="2025-05-01">
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<author pid="17/10071">Esteban Castillo</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<title>Two Models for the SMS-Based FAQ Retrieval Task of FIRE 2011.</title>
+<pages>175-183</pages>
+<year>2011</year>
+<booktitle>FIRE</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-40087-2_17</ee>
+<crossref>conf/fire/2011</crossref>
+<url>db/conf/fire/fire2011.html#AyalaPLCT11</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/inex/AyalaPSCV11" mdate="2025-05-01">
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n Silverio</author>
+<author pid="17/10071">Esteban Castillo</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<title>BUAP: A Recursive Approach to the Data-Centric Track of INEX 2011.</title>
+<pages>161-166</pages>
+<year>2011</year>
+<booktitle>INEX</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-35734-3_14</ee>
+<crossref>conf/inex/2011</crossref>
+<url>db/conf/inex/inex2011.html#AyalaPSCV11</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/AyalaPBTBR11" mdate="2025-05-01">
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="79/9092">Carlos Balderas</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="45/505">Sofia Paniagua Rivera</author>
+<title>Use of Elliptic Curves in Term Discrimination.</title>
+<pages>341-349</pages>
+<year>2011</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-642-21587-2_37</ee>
+<crossref>conf/mcpr2/2011</crossref>
+<url>db/conf/mcpr2/mcpr2011.html#AyalaPBTBR11</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/wassa/Perez-TellezPCR11" mdate="2022-04-22">
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>On the Difficulty of Clustering Microblog Texts for Online Reputation Management.</title>
+<pages>146-152</pages>
+<year>2011</year>
+<booktitle>WASSA@ACL</booktitle>
+<ee type="oa">https://aclanthology.org/W11-1719/</ee>
+<crossref>conf/wassa/2011</crossref>
+<url>db/conf/wassa/wassa2011.html#Perez-TellezPCR11</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/cicling/Juarez-GonzalezMPAC10" mdate="2026-04-15">
+<author pid="60/5873">Antonio Ju&#225;rez-Gonz&#225;lez</author>
+<author pid="56/2154">Manuel Montes-y-G&#243;mez</author>
+<author orcid="0000-0003-1294-9128" pid="53/5047">Luis Villase&#241;or-Pineda</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="77/1554">Manuel Alberto P&#233;rez-Couti&#241;o</author>
+<title>Selecting the N-Top Retrieval Result Lists for an Effective Data Fusion.</title>
+<pages>580-589</pages>
+<year>2010</year>
+<booktitle>CICLing</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-12116-6_49</ee>
+<crossref>conf/cicling/2010</crossref>
+<url>db/conf/cicling/cicling2010.html#Juarez-GonzalezMPAC10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/cikm/Perez-TellezPCR10" mdate="2022-10-02">
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-1863-4557" pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>On the difficulty of clustering company tweets.</title>
+<pages>95-102</pages>
+<year>2010</year>
+<booktitle>SMUC@CIKM</booktitle>
+<ee>https://doi.org/10.1145/1871985.1872001</ee>
+<crossref>conf/cikm/2010smuc</crossref>
+<url>db/conf/cikm/smuc2010.html#Perez-TellezPCR10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/inex/AyalaPBTL10" mdate="2025-05-01">
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="79/9092">Carlos Balderas</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n</author>
+<title>BUAP: A First Approach to the Data-Centric Track of INEX 2010.</title>
+<pages>219-226</pages>
+<year>2010</year>
+<booktitle>INEX</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-23577-1_19</ee>
+<crossref>conf/inex/2010</crossref>
+<url>db/conf/inex/inex2010.html#AyalaPBTL10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/inex/SomodevillaBPAA10" mdate="2025-05-01">
+<author pid="27/5654">Mar&#237;a Josefa Somodevilla Garc&#237;a</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="65/10031">Jos&#233; Cruz Aaron</author>
+<title>The BUAP Participation at the Web Service Discovery Track of INEX 2010.</title>
+<pages>347-350</pages>
+<year>2010</year>
+<booktitle>INEX</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-23577-1_33</ee>
+<crossref>conf/inex/2010</crossref>
+<url>db/conf/inex/inex2010.html#SomodevillaBPAA10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/inex/TovarCVPAM10" mdate="2025-05-01">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author pid="25/10031">Adri&#225;n Cruz</author>
+<author orcid="0000-0001-7708-8424" pid="33/10031">Blanca V&#225;zquez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0003-4667-0125" pid="17/415">Azucena Montes</author>
+<title>An Iterative Clustering Method for the XML-Mining Task of the INEX 2010.</title>
+<pages>377-382</pages>
+<year>2010</year>
+<booktitle>INEX</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-23577-1_36</ee>
+<ee>https://www.wikidata.org/entity/Q66693509</ee>
+<crossref>conf/inex/2010</crossref>
+<url>db/conf/inex/inex2010.html#TovarCVPAM10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/Perez-TellezPCR10" mdate="2022-10-02">
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-1863-4557" pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>Clustering Weblogs on the Basis of a Topic Detection Method.</title>
+<pages>342-351</pages>
+<year>2010</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-642-15992-3_36</ee>
+<crossref>conf/mcpr2/2010</crossref>
+<url>db/conf/mcpr2/mcpr2010.html#Perez-TellezPCR10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/PintoABTB10" mdate="2025-05-01">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="79/9092">Carlos Balderas</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>A Na&#239;ve Bayes Approach to Cross-Lingual Word Sense Disambiguation and Lexical Substitution.</title>
+<pages>352-361</pages>
+<year>2010</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-642-15992-3_37</ee>
+<crossref>conf/mcpr2/2010</crossref>
+<url>db/conf/mcpr2/mcpr2010.html#PintoABTB10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/micai/AyalaPTBB10" mdate="2025-05-01">
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author pid="79/9092">Carlos Balderas</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<title>A Probabilistic Model Based on <i>n</i>-Grams for Bilingual Word Sense Disambiguation.</title>
+<pages>82-91</pages>
+<year>2010</year>
+<booktitle>MICAI (1)</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-16761-4_8</ee>
+<crossref>conf/micai/2010-1</crossref>
+<url>db/conf/micai/micai2010-1.html#AyalaPTBB10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/AyalaPAHS10" mdate="2021-08-06">
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="79/9092">Carlos Balderas Posada</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="187/0932">Miguel Rodr&#237;guez 0001</author>
+<author pid="31/10031">Sa&#250;l Le&#243;n Silverio</author>
+<title>FCC: Modeling Probabilities with GIZA++ for Task 2 and 3 of SemEval-2.</title>
+<pages>112-116</pages>
+<year>2010</year>
+<booktitle>SemEval@ACL</booktitle>
+<ee type="oa">https://aclanthology.org/S10-1023/</ee>
+<crossref>conf/semeval/2010</crossref>
+<url>db/conf/semeval/semeval2010.html#AyalaPAHS10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/OrtizPTJ10" mdate="2022-04-22">
+<author pid="95/86">Roberto Ortiz</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<title>BUAP: An Unsupervised Approach to Automatic Keyphrase Extraction from Scientific Articles.</title>
+<pages>174-177</pages>
+<year>2010</year>
+<booktitle>SemEval@ACL</booktitle>
+<ee type="oa">https://aclanthology.org/S10-1037/</ee>
+<crossref>conf/semeval/2010</crossref>
+<url>db/conf/semeval/semeval2010.html#OrtizPTJ10</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/tal/Ramirez-de-la-RosaMPAS10" mdate="2026-04-15">
+<author orcid="0000-0003-4730-5613" pid="98/7929">Gabriela Ram&#237;rez-de-la-Rosa</author>
+<author pid="56/2154">Manuel Montes-y-G&#243;mez</author>
+<author orcid="0000-0003-1294-9128" pid="53/5047">Luis Villase&#241;or-Pineda</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="79/3530">Thamar Solorio</author>
+<title>Using Information from the Target Language to Improve Crosslingual Text Classification.</title>
+<pages>305-313</pages>
+<year>2010</year>
+<booktitle>IceTAL</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-14770-8_34</ee>
+<crossref>conf/tal/2010</crossref>
+<url>db/conf/tal/icetal2010.html#Ramirez-de-la-RosaMPAS10</url>
+</inproceedings>
+</r>
+<r><article key="journals/jal/PintoCBJR09" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-0963-0143" pid="24/4840">Jorge Civera</author>
+<author pid="40/3383">Alberto Barr&#243;n-Cede&#241;o</author>
+<author pid="j/AlfonsJuan">Alfons Juan</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>A statistical approach to crosslingual natural language tasks.</title>
+<pages>51-60</pages>
+<year>2009</year>
+<volume>64</volume>
+<journal>J. Algorithms</journal>
+<number>1</number>
+<ee>https://doi.org/10.1016/j.jalgor.2009.02.005</ee>
+<url>db/journals/jal/jal64.html#PintoCBJR09</url>
+</article>
+</r>
+<r><article key="journals/pdln/Avendano09" mdate="2021-02-17">
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>On Clustering and Evaluation of Narrow Domain Short-Text Corpora.</title>
+<year>2009</year>
+<volume>42</volume>
+<journal>Proces. del Leng. Natural</journal>
+<ee type="oa">http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/2813/1312</ee>
+<url>db/journals/pdln/pdln42.html#Avendano09</url>
+</article>
+</r>
+<r><article key="journals/rcs/BeltranVPFT09" mdate="2026-04-28">
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="433/2680">H&#233;ctor Furlog</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Feature Selection on the Web People Search task.</title>
+<pages>77-88</pages>
+<year>2009</year>
+<volume>44</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2009_44/Feature%20Selection%20on%20the%20Web%20People%20Search%20Task.pdf</ee>
+<url>db/journals/rcs/rcs44.html#BeltranVPFT09</url>
+</article>
+</r>
+<r><inproceedings key="conf/cicling/Guzman-CabreraRMPP09" mdate="2026-04-15">
+<author orcid="0000-0002-9320-7021" pid="78/4860">Rafael Guzm&#225;n-Cabrera</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="56/2154">Manuel Montes-y-G&#243;mez</author>
+<author orcid="0000-0003-1294-9128" pid="53/5047">Luis Villase&#241;or-Pineda</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>Semi-supervised Word Sense Disambiguation Using the Web as Corpus.</title>
+<pages>256-265</pages>
+<year>2009</year>
+<booktitle>CICLing</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-00382-0_21</ee>
+<crossref>conf/cicling/2009</crossref>
+<url>db/conf/cicling/cicling2009.html#Guzman-CabreraRMPP09</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/iicai/Perez-TellezPCR09" mdate="2022-04-22">
+<author pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>A Methodology to Cluster Informal Language Register Data.</title>
+<pages>1391-1401</pages>
+<year>2009</year>
+<booktitle>IICAI</booktitle>
+<crossref>conf/iicai/2009</crossref>
+<url>db/conf/iicai/iicai2009.html#Perez-TellezPCR09</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/inex/PintoTABJC09" mdate="2025-05-01">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0002-3539-2783" pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author orcid="0000-0003-4528-4222" pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="00/8284">Basilia Campos</author>
+<title>BUAP: Performance of K-Star at the INEX'09 Clustering Task.</title>
+<pages>434-440</pages>
+<year>2009</year>
+<booktitle>INEX</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-14556-8_43</ee>
+<crossref>conf/inex/2009</crossref>
+<url>db/conf/inex/inex2009.html#PintoTABJC09</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/nldb/PintoRJ09" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<title>On the Assessment of Text Corpora.</title>
+<pages>281-290</pages>
+<year>2009</year>
+<booktitle>NLDB</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-12550-8_23</ee>
+<crossref>conf/nldb/2009</crossref>
+<url>db/conf/nldb/nldb2009.html#PintoRJ09</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/nldb/Perez-TellezPCR09" mdate="2022-10-02">
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-1863-4557" pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>Characterizing Weblog Corpora.</title>
+<pages>299-300</pages>
+<year>2009</year>
+<booktitle>NLDB</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-12550-8_28</ee>
+<crossref>conf/nldb/2009</crossref>
+<url>db/conf/nldb/nldb2009.html#Perez-TellezPCR09</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/tsd/Perez-TellezPCR09" mdate="2022-10-02">
+<author orcid="0000-0003-4978-2843" pid="92/7247">Fernando P&#233;rez-T&#233;llez</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author orcid="0000-0003-1863-4557" pid="35/220">John Cardiff</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>Improving the Clustering of Blogosphere with a Self-term Enriching Technique.</title>
+<pages>40-47</pages>
+<year>2009</year>
+<booktitle>TSD</booktitle>
+<ee>https://doi.org/10.1007/978-3-642-04208-9_9</ee>
+<crossref>conf/tsd/2009</crossref>
+<url>db/conf/tsd/tsd2009.html#Perez-TellezPCR09</url>
+</inproceedings>
+</r>
+<r><inproceedings publtype="informal" key="conf/tac/PintoTVBS09" mdate="2022-04-22">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n</author>
+<author pid="27/5654">Josefa Somodevilla</author>
+<title>BUAP_1: A Na&#239;ve Approach to the Entity Linking Task.</title>
+<year>2009</year>
+<booktitle>TAC</booktitle>
+<ee type="oa">https://tac.nist.gov/publications/2009/participant.papers/BUAP_1.proceedings.pdf</ee>
+<crossref>conf/tac/2009</crossref>
+<url>db/conf/tac/tac2009.html#PintoTVBS09</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/cicling/IngaramoPRE08" mdate="2022-04-22">
+<author pid="48/5445">Diego Ingaramo</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author orcid="0000-0001-5605-8963" pid="66/1156">Marcelo Errecalde</author>
+<title>Evaluation of Internal Validity Measures in Short-Text Corpora.</title>
+<pages>555-567</pages>
+<year>2008</year>
+<crossref>conf/cicling/2008</crossref>
+<booktitle>CICLing</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-78135-6_48</ee>
+<ee>https://www.wikidata.org/entity/Q57500425</ee>
+<url>db/conf/cicling/cicling2008.html#IngaramoPRE08</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/ecai/Barron-CendenoRPJ08" mdate="2023-03-10">
+<author pid="40/3383">Alberto Barr&#243;n-Cede&#241;o</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="j/AlfonsJuan">Alfons Juan</author>
+<title>On Cross-lingual Plagiarism Analysis using a Statistical Model.</title>
+<year>2008</year>
+<booktitle>PAN</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-377/paper1.pdf</ee>
+<crossref>conf/ecai/2008pan</crossref>
+<url>db/conf/ecai/pan2008.html#Barron-CendenoRPJ08</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/lanmr/PintoCJRB08" mdate="2023-03-10">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="24/4840">Jorge Civera</author>
+<author pid="j/AlfonsJuan">Alfons Juan</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="40/3383">Alberto Barr&#243;n-Cede&#241;o</author>
+<title>A statistical approach to crosslingual natural language tasks.</title>
+<year>2008</year>
+<booktitle>LA-NMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-408/Paper06.pdf</ee>
+<crossref>conf/lanmr/2008</crossref>
+<url>db/conf/lanmr/lanmr2008.html#PintoCJRB08</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/cicling/LopezJP07" mdate="2022-04-22">
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>A Competitive Term Selection Method for Information Retrieval.</title>
+<pages>468-475</pages>
+<year>2007</year>
+<crossref>conf/cicling/2007</crossref>
+<booktitle>CICLing</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-70939-8_41</ee>
+<url>db/conf/cicling/cicling2007.html#LopezJP07</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/cicling/PintoBR07" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="04/2129">Jos&#233;-Miguel Bened&#237;</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>Clustering Narrow-Domain Short Texts by Using the Kullback-Leibler Distance.</title>
+<pages>611-622</pages>
+<year>2007</year>
+<crossref>conf/cicling/2007</crossref>
+<booktitle>CICLing</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-70939-8_54</ee>
+<url>db/conf/cicling/cicling2007.html#PintoBR07</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/micai/LevnerPRAS07" mdate="2022-04-22">
+<author pid="56/6482">Eugene Levner</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author orcid="0000-0001-9056-2194" pid="87/1643">David Alcaide</author>
+<author pid="17/1935">R. R. K. Sharma</author>
+<title>Fuzzifying Clustering Algorithms: The Case Study of MajorClust.</title>
+<pages>821-830</pages>
+<year>2007</year>
+<crossref>conf/micai/2007</crossref>
+<booktitle>MICAI</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-76631-5_78</ee>
+<url>db/conf/micai/micai2007.html#LevnerPRAS07</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/semeval/PintoRJ07" mdate="2022-04-22">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<title>UPV-SI: Word Sense Induction using Self Term Expansion.</title>
+<pages>430-433</pages>
+<year>2007</year>
+<booktitle>SemEval@ACL</booktitle>
+<ee type="oa">https://aclanthology.org/S07-1096/</ee>
+<crossref>conf/semeval/2007</crossref>
+<url>db/conf/semeval/semeval2007.html#PintoRJ07</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/tsd/PintoR07" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>On the Relative Hardness of Clustering Corpora.</title>
+<pages>155-161</pages>
+<year>2007</year>
+<crossref>conf/tsd/2007</crossref>
+<booktitle>TSD</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-74628-7_22</ee>
+<url>db/conf/tsd/tsd2007.html#PintoR07</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/tsd/PintoJR07" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="j/AlfonsJuan">Alfons Juan</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>Using Query-Relevant Documents Pairs for Cross-Lingual Information Retrieval.</title>
+<pages>630-637</pages>
+<year>2007</year>
+<crossref>conf/tsd/2007</crossref>
+<booktitle>TSD</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-74628-7_81</ee>
+<url>db/conf/tsd/tsd2007.html#PintoJR07</url>
+</inproceedings>
+</r>
+<r><article key="journals/pdln/PintoRJJ06" mdate="2022-04-22">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="j/AlfonsJuan">Alfons Juan</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<title>A Comparative Study of Clustering Algorithms on Narrow-Domain Abstracts.</title>
+<year>2006</year>
+<volume>37</volume>
+<journal>Proces. del Leng. Natural</journal>
+<ee type="oa">http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/2731/1249</ee>
+<url>db/journals/pdln/pdln37.html#PintoRJJ06</url>
+</article>
+</r>
+<r><article key="journals/rcs/Lopez-LopezALJ06" mdate="2026-04-28">
+<author pid="94/4015">Aurelio L&#243;pez-L&#243;pez</author>
+<author pid="p/DavidPinto">David Eduardo Pinto Avenda&#241;o</author>
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<title>Dimensionality Reduction for Information Retrieval.</title>
+<pages>107-112</pages>
+<year>2006</year>
+<volume>20</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2006_20/Dimensionality%20Reduction%20for%20Information%20Retrieval.pdf</ee>
+<url>db/journals/rcs/rcs20.html#Lopez-LopezALJ06</url>
+</article>
+</r>
+<r><inproceedings key="conf/cicling/PintoJR06" mdate="2022-04-09">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>Clustering Abstracts of Scientific Texts Using the Transition Point Technique.</title>
+<pages>536-546</pages>
+<year>2006</year>
+<crossref>conf/cicling/2006</crossref>
+<booktitle>CICLing</booktitle>
+<ee>https://doi.org/10.1007/11671299_55</ee>
+<url>db/conf/cicling/cicling2006.html#PintoJR06</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/PintoRJ06" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="56/2550">Ernesto Jim&#233;nez</author>
+<title>A Penalisation-Based Ranking Approach for the Mixed Monolingual Task of WebCLEF 2006.</title>
+<pages>826-829</pages>
+<year>2006</year>
+<crossref>conf/clef/2006</crossref>
+<booktitle>CLEF</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-74999-8_103</ee>
+<url>db/conf/clef/clef2006.html#PintoRJ06</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/LopezJP06" mdate="2022-04-22">
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<title>Vocabulary Reduction and Text Enrichment at WebCLEF.</title>
+<pages>838-843</pages>
+<year>2006</year>
+<crossref>conf/clef/2006</crossref>
+<booktitle>CLEF</booktitle>
+<ee>https://doi.org/10.1007/978-3-540-74999-8_106</ee>
+<url>db/conf/clef/clef2006.html#LopezJP06</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/LopezJP06a" mdate="2023-03-10">
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Text Reduction-Enrichment at WebCLEF.</title>
+<year>2006</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1172/CLEF2006wn-WebCLEF-RojasEt2006.pdf</ee>
+<crossref>conf/clef/2006w</crossref>
+<url>db/conf/clef/clef2006w.html#LopezJP06a</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/PintoRJ06a" mdate="2023-03-10">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="56/2550">Ernesto Jim&#233;nez</author>
+<title>UPV/BUAP Participation in WebCLEF 2006.</title>
+<year>2006</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1172/CLEF2006wn-WebCLEF-PintoEt2006.pdf</ee>
+<crossref>conf/clef/2006w</crossref>
+<url>db/conf/clef/clef2006w.html#PintoRJ06a</url>
+</inproceedings>
+</r>
+<r><article key="journals/pdln/Jimenez-SalazarPR05" mdate="2022-04-22">
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="05/3463">Paolo Rosso</author>
+<title>Uso del punto de transici&#243;n en la selecci&#243;n de t&#233;rminos &#237;ndice para agrupamiento de textos cortos.</title>
+<year>2005</year>
+<volume>35</volume>
+<journal>Proces. del Leng. Natural</journal>
+<ee type="oa">http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/2991/1485</ee>
+<url>db/journals/pdln/pdln35.html#Jimenez-SalazarPR05</url>
+</article>
+</r>
+<r><article key="journals/rcs/VilarinoPJC05" mdate="2026-04-28">
+<author pid="83/8670">Darnes Vilari&#241;o</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="433/8333">Rubi J. Cabrera</author>
+<title>Una nueva ponderaci&#243;b para el modelo de espacio vectorial de recuperacion de informacion.</title>
+<pages>75-82</pages>
+<year>2005</year>
+<volume>13</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2005_13/Una%20nueva%20ponderaci%C3%B3b%20para%20el%20modelo%20de%20espacio%20vectorial%20de%20recuperacion%20de%20informacion.pdf</ee>
+<url>db/journals/rcs/rcs13.html#VilarinoPJC05</url>
+</article>
+</r>
+<r><article key="journals/rcs/Burno-Tecpanecatl05" mdate="2026-04-28">
+<author pid="433/8355">Claudia Burno-Tecpanecatl</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="25/7530">Jes&#250;s Lavalle</author>
+<title>El p&#225;rrafo virtual en la generacion de extractos.</title>
+<pages>83-90</pages>
+<year>2005</year>
+<volume>13</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2005_13/El%20p%C3%A1rrafo%20virtual%20en%20la%20generacion%20de%20extractos.pdf</ee>
+<url>db/journals/rcs/rcs13.html#Burno-Tecpanecatl05</url>
+</article>
+</r>
+<r><article key="journals/rcs/PintoHJL05" mdate="2026-04-28">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="433/7864">Erika Hern&#225;ndez</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="25/7530">Jes&#250;s Lavalle</author>
+<title>Un lenguaje de apoyo para tareas de preprocesamiento de textos.</title>
+<pages>91-100</pages>
+<year>2005</year>
+<volume>13</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2005_13/Un%20lenguaje%20de%20apoyo%20para%20tareas%20de%20preprocesamiento%20de%20textos.pdf</ee>
+<url>db/journals/rcs/rcs13.html#PintoHJL05</url>
+</article>
+</r>
+<r><article key="journals/rcs/PintoJCT05" mdate="2026-04-28">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="19/2712">Maya Carrillo</author>
+<author pid="66/8283">Mireya Tovar</author>
+<title>Combining Keyword Identification Techniques.</title>
+<pages>157-162</pages>
+<year>2005</year>
+<volume>14</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2005_14/Combining%20Keyword%20Identification%20Techniques.pdf</ee>
+<url>db/journals/rcs/rcs14.html#PintoJCT05</url>
+</article>
+</r>
+<r><article key="journals/rcs/PintoMLJCC05" mdate="2026-04-28">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="433/9514">Ernesto Mi&#241;&#243;n</author>
+<author pid="71/5611">Franco Rojas L&#243;pez</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="433/9604">Helena F. Carcedo</author>
+<author pid="178/7826">Mauricio Castro Cardona</author>
+<title>Unsupervised Term Selection using Entropy.</title>
+<pages>163-172</pages>
+<year>2005</year>
+<volume>14</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2005_14/Unsupervised%20Term%20Selection%20using%20Entropy.pdf</ee>
+<url>db/journals/rcs/rcs14.html#PintoMLJCC05</url>
+</article>
+</r>
+<r><inproceedings key="conf/clef/PintoJRS05" mdate="2022-04-22">
+<author orcid="0000-0002-8516-5925" pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="91/5813">Emilio Sanchis</author>
+<title>BUAP-UPV TPIRS: A System for Document Indexing Reduction at WebCLEF.</title>
+<pages>873-879</pages>
+<year>2005</year>
+<crossref>conf/clef/2005</crossref>
+<booktitle>CLEF</booktitle>
+<ee>https://doi.org/10.1007/11878773_96</ee>
+<url>db/conf/clef/clef2005.html#PintoJRS05</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/clef/PintoJRS05a" mdate="2023-03-10">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="05/3463">Paolo Rosso</author>
+<author pid="91/5813">Emilio Sanchis</author>
+<title>TPIRS: A System for Document Indexing Reduction on WebCLEF.</title>
+<year>2005</year>
+<booktitle>CLEF (Working Notes)</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-1171/CLEF2005wn-WebCLEF-PintoEt2005.pdf</ee>
+<crossref>conf/clef/2005w</crossref>
+<url>db/conf/clef/clef2005w.html#PintoJRS05a</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/iicai/RiveraJP05" mdate="2006-11-10">
+<author pid="45/505">Sofia Paniagua Rivera</author>
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<title>An Unsupervised Method for Senses Clustering.</title>
+<pages>840-848</pages>
+<year>2005</year>
+<crossref>conf/iicai/2005</crossref>
+<booktitle>IICAI</booktitle>
+<url>db/conf/iicai/iicai2005.html#RiveraJP05</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/dgo/WeiCP04" mdate="2022-04-26">
+<author pid="14/4301">Xing Wei</author>
+<author pid="c/WBruceCroft">W. Bruce Croft</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>Question Answering Performance on Table Data.</title>
+<year>2004</year>
+<crossref>conf/dgo/2004</crossref>
+<booktitle>DG.O</booktitle>
+<ee>http://dl.acm.org/citation.cfm?id=1124297</ee>
+<url>db/conf/dgo/dgo2004.html#WeiCP04</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/micai/LamaP04" mdate="2026-04-16">
+<author pid="o/MariaAOsorioLama">Mar&#237;a Auxilio Osorio-Lama</author>
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<title>A Preprocessing That Combines Heuristic and Surrogate Constraint Analysis to Fix Variables in TSP.</title>
+<pages>727-734</pages>
+<ee>https://doi.org/10.1007/978-3-540-24694-7_75</ee>
+<year>2004</year>
+<crossref>conf/micai/2004</crossref>
+<booktitle>MICAI</booktitle>
+<url>db/conf/micai/micai2004.html#LamaP04</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/dgo/PintoMWC03" mdate="2022-04-26">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="m/AndrewMcCallum">Andrew McCallum</author>
+<author pid="14/4301">Xing Wei</author>
+<author pid="c/WBruceCroft">W. Bruce Croft</author>
+<title>Table Extraction Using Conditional Random Fields.</title>
+<year>2003</year>
+<crossref>conf/dgo/2003</crossref>
+<booktitle>DG.O</booktitle>
+<ee>http://dl.acm.org/citation.cfm?id=1123294</ee>
+<url>db/conf/dgo/dgo2003.html#PintoMWC03</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/iicai/Jimenez-SalazarPS03" mdate="2006-11-10">
+<author pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</author>
+<author pid="p/DavidPinto">David Pinto Avenda&#241;o</author>
+<author pid="80/4130">H. Salazar-Mart&#237;nez</author>
+<title>Information Retrieval Based on Text Extraction.</title>
+<pages>443-454</pages>
+<year>2003</year>
+<crossref>conf/iicai/2003</crossref>
+<booktitle>IICAI</booktitle>
+<url>db/conf/iicai/iicai2003.html#Jimenez-SalazarPS03</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/sigir/PintoMWC03" mdate="2022-04-26">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="m/AndrewMcCallum">Andrew McCallum</author>
+<author pid="14/4301">Xing Wei</author>
+<author pid="c/WBruceCroft">W. Bruce Croft</author>
+<title>Table extraction using conditional random fields.</title>
+<pages>235-242</pages>
+<year>2003</year>
+<crossref>conf/sigir/2003</crossref>
+<booktitle>SIGIR</booktitle>
+<ee>https://doi.org/10.1145/860435.860479</ee>
+<ee>https://www.wikidata.org/entity/Q108170411</ee>
+<url>db/conf/sigir/sigir2003.html#PintoMWC03</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/jcdl/PintoBCCKLW02" mdate="2022-04-26">
+<author pid="p/DavidPinto">David Pinto 0001</author>
+<author pid="33/2728">Michael Branstein</author>
+<author pid="63/1189">Ryan G. Coleman</author>
+<author pid="c/WBruceCroft">W. Bruce Croft</author>
+<author pid="13/868">Matthew King</author>
+<author pid="64/6025-10">Wei Li 0010</author>
+<author pid="14/4301">Xing Wei</author>
+<title>QuASM: a system for question answering using semi-structured data.</title>
+<pages>46-55</pages>
+<year>2002</year>
+<crossref>conf/jcdl/2002</crossref>
+<booktitle>JCDL</booktitle>
+<ee>https://doi.org/10.1145/544220.544228</ee>
+<url>db/conf/jcdl/jcdl2002.html#PintoBCCKLW02</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/iberamia/ItaPN98" mdate="2022-01-05">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="p/DavidPinto">David Eduardo Pinto</author>
+<author pid="02/5026">M. Nu&#241;o</author>
+<title>Heuristics for Improving the Non-oblivious Local Search for MaxSAT.</title>
+<pages>219-229</pages>
+<ee>https://doi.org/10.1007/3-540-49795-1_19</ee>
+<year>1998</year>
+<crossref>conf/iberamia/1998</crossref>
+<booktitle>IBERAMIA</booktitle>
+<url>db/conf/iberamia/iberamia1998.html#ItaPN98</url>
+</inproceedings>
+</r>
+<coauthors n="182" nc="3">
+<co c="0"><na f="a/Aaron:Jos=eacute=_Cruz" pid="65/10031">Jos&#233; Cruz Aaron</na></co>
+<co c="0"><na f="a/Aguilar:Cristina" pid="181/4402">Cristina Aguilar</na></co>
+<co c="0"><na f="a/Alem=aacute=n:Yuridiana" pid="117/2848">Yuridiana Alem&#225;n</na></co>
+<co c="0"><na f="a/Alfaro:Rodrigo" pid="07/9442">Rodrigo Alfaro</na></co>
+<co c="0" n="2"><na f="a/Arnal:Emilio_Sanchis" pid="91/5813">Emilio Sanchis Arnal</na><na>Emilio Sanchis</na></co>
+<co c="0" n="2"><na f="a/Ayala:Darnes_Vilari=ntilde=o" pid="83/8670">Darnes Vilari&#241;o Ayala</na><na>Darnes Vilari&#241;o</na></co>
+<co c="0"><na f="b/Badhani:Ritika" pid="387/5796">Ritika Badhani</na></co>
+<co c="0"><na f="b/Baptista:Jorge" pid="98/6884">Jorge Baptista</na></co>
+<co c="0"><na f="b/Barr=oacute=n=Cede=ntilde=o:Alberto" pid="40/3383">Alberto Barr&#243;n-Cede&#241;o</na></co>
+<co c="0"><na f="b/Batyrshin:Ildar_Z=" pid="18/2176">Ildar Z. Batyrshin</na></co>
+<co c="0" n="2"><na f="b/Beltr=aacute=n:Beatr=iacute=z" pid="167/7530">Beatr&#237;z Beltr&#225;n</na><na>Beatr&#237;z Beltr&#225;n Mart&#237;nez</na></co>
+<co c="0"><na f="b/Bened=iacute=:Jos=eacute==Miguel" pid="04/2129">Jos&#233;-Miguel Bened&#237;</na></co>
+<co c="0"><na f="b/Ben=iacute=tez:El=iacute=as_Olivares" pid="93/10792">El&#237;as Olivares Ben&#237;tez</na></co>
+<co c="0"><na f="b/Bern=aacute=be=Loranca:Mar=iacute=a_Beatr=iacute=z" pid="03/890" bibtex="Mar{\'{\i}}a Beatr{\'{\i}}z {Bern{\'{a}}be Loranca}">Mar&#237;a Beatr&#237;z Bern&#225;be-Loranca</na></co>
+<co c="0"><na f="b/Botello=Ojeda:Anette_Gisela" pid="397/5658">Anette Gisela Botello-Ojeda</na></co>
+<co c="1"><na f="b/Branstein:Michael" pid="33/2728">Michael Branstein</na></co>
+<co c="0"><na f="b/Burno=Tecpanecatl:Claudia" pid="433/8355">Claudia Burno-Tecpanecatl</na></co>
+<co c="0"><na f="c/Cabrera:Rubi_J=" pid="433/8333">Rubi J. Cabrera</na></co>
+<co c="0"><na f="c/Calvo=L=oacute=pez:Francisco_D=" pid="397/4910">Francisco D. Calvo-L&#243;pez</na></co>
+<co c="0"><na f="c/Campos:Basilia" pid="00/8284">Basilia Campos</na></co>
+<co c="0"><na f="c/Carcedo:Helena_F=" pid="433/9604">Helena F. Carcedo</na></co>
+<co c="0"><na f="c/Cardiff:John" pid="35/220">John Cardiff</na></co>
+<co c="0"><na f="c/Cardona:Mauricio_Castro" pid="178/7826">Mauricio Castro Cardona</na></co>
+<co c="0" n="2"><na f="c/Carrasco=Ochoa:Jes=uacute=s_Ariel" pid="88/6286">Jes&#250;s Ariel Carrasco-Ochoa</na><na>Jos&#233; Ariel Carrasco-Ochoa</na></co>
+<co c="0"><na f="c/Carrillo:Maya" pid="19/2712">Maya Carrillo</na></co>
+<co c="0"><na f="c/Castillo:Esteban" pid="17/10071">Esteban Castillo</na></co>
+<co c="0"><na f="c/Cervantes:Ofelia" pid="80/9310">Ofelia Cervantes</na></co>
+<co c="0"><na f="c/Chanona=Hern=aacute=ndez:Liliana" pid="80/6227">Liliana Chanona-Hern&#225;ndez</na></co>
+<co c="0"><na f="c/Civera:Jorge" pid="24/4840">Jorge Civera</na></co>
+<co c="1"><na f="c/Coleman:Ryan_G=" pid="63/1189">Ryan G. Coleman</na></co>
+<co c="0"><na f="c/Conde=Hern=aacute=ndez:Lilia_Alejandra" pid="397/5024">Lilia Alejandra Conde-Hern&#225;ndez</na></co>
+<co c="0"><na f="c/Contreras:Brian_Manuel_Gonz=aacute=les" pid="419/2962">Brian Manuel Gonz&#225;les Contreras</na></co>
+<co c="0"><na f="c/Cort=eacute=s=Miranda:Ilyan_Alexey" pid="361/0742">Ilyan Alexey Cort&#233;s-Miranda</na></co>
+<co c="0"><na f="c/Cortez:Alexander_Tapia" pid="432/2324">Alexander Tapia Cortez</na></co>
+<co c="1"><na f="c/Croft:W=_Bruce" pid="c/WBruceCroft">W. Bruce Croft</na></co>
+<co c="0"><na f="c/Cruz:Adri=aacute=n" pid="25/10031">Adri&#225;n Cruz</na></co>
+<co c="0"><na f="d/Das_0001:Dipankar" pid="48/3180-1">Dipankar Das 0001</na></co>
+<co c="0"><na f="d/Das:Ranjita" pid="190/2464">Ranjita Das</na></co>
+<co c="0"><na f="d/Delice:Pierre" pid="361/0661">Pierre Delice</na></co>
+<co c="0" n="2"><na f="e/Errecalde:Marcelo_Luis" pid="66/1156">Marcelo Luis Errecalde</na><na>Marcelo Errecalde</na></co>
+<co c="0"><na f="e/Escalante:Hugo_Jair" pid="86/2693">Hugo Jair Escalante</na></co>
+<co c="0"><na f="e/Espinosa:Humberto_P=eacute=rez" pid="09/5560">Humberto P&#233;rez Espinosa</na></co>
+<co c="0"><na f="e/Espinoza:Patricia" pid="163/7191">Patricia Espinoza</na></co>
+<co c="0"><na f="f/Figueroa:Juan_Huetle" pid="269/8520">Juan Huetle Figueroa</na></co>
+<co c="0"><na f="f/Flores:Jos=eacute=_Andr=eacute=s_V=aacute=zquez" pid="120/9076">Jos&#233; Andr&#233;s V&#225;zquez Flores</na></co>
+<co c="0"><na f="f/Flores:Jos=eacute=_Luis_Mart=iacute=nez" pid="70/5280">Jos&#233; Luis Mart&#237;nez Flores</na></co>
+<co c="0"><na f="f/Flores:Orlando_Ramos" pid="269/9049">Orlando Ramos Flores</na></co>
+<co c="0"><na f="f/Franco:N=eacute=stor_David_Garc=iacute=a" pid="432/2508">N&#233;stor David Garc&#237;a Franco</na></co>
+<co c="0"><na f="f/Furlog:H=eacute=ctor" pid="433/2680">H&#233;ctor Furlog</na></co>
+<co c="0"><na f="g/Garc=iacute=a:Jes=uacute=s" pid="09/6745">Jes&#250;s Garc&#237;a</na></co>
+<co c="0"><na f="g/Garc=iacute=a:Josefina_Guerrero" pid="77/3392">Josefina Guerrero Garc&#237;a</na></co>
+<co c="0" n="2"><na f="g/Garc=iacute=a:Mar=iacute=a_Josefa_Somodevilla" pid="27/5654">Mar&#237;a Josefa Somodevilla Garc&#237;a</na><na>Josefa Somodevilla</na></co>
+<co c="0"><na f="g/Gelbukh:Alexander_F=" pid="g/AlexanderFGelbukh">Alexander F. Gelbukh</na></co>
+<co c="0"><na f="g/G=oacute=mez=Adorno:Helena" pid="117/2917">Helena G&#243;mez-Adorno</na></co>
+<co c="0"><na f="g/G=oacute=mez=Ter=aacute=n:Alejandro" pid="287/7876">Alejandro G&#243;mez-Ter&#225;n</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:Carlos_Andr=eacute=s_Mart=iacute=nez" pid="432/3086">Carlos Andr&#233;s Mart&#237;nez Gonz&#225;lez</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:Claudia" pid="48/6343">Claudia Gonz&#225;lez</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:Erick_Barrios" pid="321/6262">Erick Barrios Gonz&#225;lez</na></co>
+<co c="0" n="2"><na f="g/Gonzalez:Jesus_A=" pid="53/4427">Jesus A. Gonzalez</na><na>Jes&#250;s A. Gonz&#225;lez</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez=Calleros:Juan_Manuel" pid="58/1594">Juan Manuel Gonz&#225;lez-Calleros</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez=Monfil:Adelaida" pid="218/5098">Adelaida Gonz&#225;lez-Monfil</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez=Vel=aacute=zquez:Rogelio" pid="124/0798">Rogelio Gonz&#225;lez-Vel&#225;zquez</na></co>
+<co c="0" n="2"><na f="g/Guevara=Flores:Diana_K=" pid="222/7364">Diana K. Guevara-Flores</na><na>Diana-Karina Guevara-Flores</na></co>
+<co c="0"><na f="g/Gupta:Gauri" pid="52/11174">Gauri Gupta</na></co>
+<co c="0"><na f="g/Gupta:Vedika" pid="199/4761">Vedika Gupta</na></co>
+<co c="0"><na f="g/Guzm=aacute=n=Cabrera:Rafael" pid="78/4860">Rafael Guzm&#225;n-Cabrera</na></co>
+<co c="0"><na f="h/Hern=aacute=ndez:Erika" pid="433/7864">Erika Hern&#225;ndez</na></co>
+<co c="0"><na f="h/Hern=aacute=ndez:Joctan_Maceda" pid="432/4233">Joctan Maceda Hern&#225;ndez</na></co>
+<co c="0"><na f="h/Hern=aacute=ndez=Ibarra:Fernando" pid="341/4460">Fernando Hern&#225;ndez-Ibarra</na></co>
+<co c="0"><na f="i/Ingaramo:Diego" pid="48/5445">Diego Ingaramo</na></co>
+<co c="0"><na f="j/Jasso=Gardu=ntilde=o:Arturo_Enrique" pid="397/5030">Arturo Enrique Jasso-Gardu&#241;o</na></co>
+<co c="0"><na f="j/Jasso=Hern=aacute=ndez:Miguel" pid="164/0431">Miguel Jasso-Hern&#225;ndez</na></co>
+<co c="0"><na f="j/Jim=eacute=nez:Ernesto" pid="56/2550">Ernesto Jim&#233;nez</na></co>
+<co c="0"><na f="j/Jim=eacute=nez:Rigoberto_Cerino" pid="347/7706">Rigoberto Cerino Jim&#233;nez</na></co>
+<co c="0"><na f="j/Jim=eacute=nez=Mart=iacute=nez:Carolina" pid="397/5480">Carolina Jim&#233;nez-Mart&#237;nez</na></co>
+<co c="0"><na f="j/Jim=eacute=nez=Salazar:H=eacute=ctor" pid="23/1416">H&#233;ctor Jim&#233;nez-Salazar</na></co>
+<co c="0" n="2"><na f="j/Juan=C=iacute=scar:Alfons" pid="j/AlfonsJuan">Alfons Juan-C&#237;scar</na><na>Alfons Juan</na></co>
+<co c="0"><na f="j/Ju=aacute=rez=Gonz=aacute=lez:Antonio" pid="60/5873">Antonio Ju&#225;rez-Gonz&#225;lez</na></co>
+<co c="0"><na f="j/Ju=aacute=rez=Guerra:Ever" pid="152/1755">Ever Ju&#225;rez-Guerra</na></co>
+<co c="0"><na f="k/Karmakar:Mousumi" pid="270/0497">Mousumi Karmakar</na></co>
+<co c="2"><na f="k/Khambati:Husain" pid="341/4685">Husain Khambati</na></co>
+<co c="1"><na f="k/King:Matthew" pid="13/868">Matthew King</na></co>
+<co c="0"><na f="l/Laskar:Sahinur_Rahman" pid="247/6547">Sahinur Rahman Laskar</na></co>
+<co c="0" n="2"><na f="l/Lavalle=Mart=iacute=nez:Jos=eacute=_de_Jes=uacute=s" pid="25/7530">Jos&#233; de Jes&#250;s Lavalle-Mart&#237;nez</na><na>Jes&#250;s Lavalle</na></co>
+<co c="0" n="2"><na f="l/Le=oacute=n:Sa=uacute=l" pid="31/10031">Sa&#250;l Le&#243;n</na><na>Sa&#250;l Le&#243;n Silverio</na></co>
+<co c="0"><na f="l/Levner:Eugene" pid="56/6482">Eugene Levner</na></co>
+<co c="1"><na f="l/Li_0010:Wei" pid="64/6025-10">Wei Li 0010</na></co>
+<co c="0"><na f="l/L=oacute=pez:Franco_Rojas" pid="71/5611">Franco Rojas L&#243;pez</na></co>
+<co c="0"><na f="l/L=oacute=pez=Cort=eacute=s:Francisco_Jos=eacute=" pid="397/6211">Francisco Jos&#233; L&#243;pez-Cort&#233;s</na></co>
+<co c="0"><na f="l/L=oacute=pez=L=oacute=pez:Aurelio" pid="94/4015">Aurelio L&#243;pez-L&#243;pez</na></co>
+<co c="0"><na f="l/Loya:Nahun" pid="117/2875">Nahun Loya</na></co>
+<co c="0"><na f="l/Lucero:Cupertino" pid="164/0383">Cupertino Lucero</na></co>
+<co c="0"><na f="l/Lucero==Aacute=lvarez:Cupertino" pid="329/9431">Cupertino Lucero-&#193;lvarez</na></co>
+<co c="0" n="2"><na f="l/Luna:Guillermo_De_Ita" pid="86/5311">Guillermo De Ita Luna</na><na>Guillermo De Ita</na></co>
+<co c="0"><na f="m/Majumder:Goutam" pid="178/0389">Goutam Majumder</na></co>
+<co c="0"><na f="m/Markov:Ilia" pid="146/9620">Ilia Markov</na></co>
+<co c="0"><na f="m/Mart=iacute=n=Del=Campo=Rodr=iacute=guez:Carolina" pid="224/2040">Carolina Mart&#237;n-Del-Campo-Rodr&#237;guez</na></co>
+<co c="0"><na f="m/Mart=iacute=nez:Yolanda_Moyao" pid="120/8905">Yolanda Moyao Mart&#237;nez</na></co>
+<co c="0"><na f="m/Mart=iacute=nez=Trinidad:Jos=eacute=_Fco=" pid="94/4588">Jos&#233; Fco. Mart&#237;nez-Trinidad</na></co>
+<co c="1"><na f="m/McCallum:Andrew" pid="m/AndrewMcCallum">Andrew McCallum</na></co>
+<co c="0"><na f="m/Mejri:Salah" pid="153/4555">Salah Mejri</na></co>
+<co c="0"><na f="m/Mi=ntilde==oacute=n:Ernesto" pid="433/9514">Ernesto Mi&#241;&#243;n</na></co>
+<co c="0"><na f="m/Moctezuma:Luis_Alfredo" pid="178/7811">Luis Alfredo Moctezuma</na></co>
+<co c="0"><na f="m/Montes=y=G=oacute=mez:Manuel" pid="56/2154">Manuel Montes-y-G&#243;mez</na></co>
+<co c="0"><na f="m/Montiel:Mar=iacute=a_del_Roc=iacute=o_Ochoa" pid="189/6447" bibtex="Mar{\'{\i}}a del Roc{\'{\i}}o {Ochoa Montiel}">Mar&#237;a del Roc&#237;o Ochoa Montiel</na></co>
+<co c="0"><na f="m/Morales:Illiana" pid="181/4380">Illiana Morales</na></co>
+<co c="0"><na f="m/Morales=M=aacute=rquez:Luis_Enrique" pid="361/0711">Luis Enrique Morales-M&#225;rquez</na></co>
+<co c="0" n="2"><na f="m/Mu=ntilde=iz=Sanchez:Victor" pid="275/1373">Victor Mu&#241;iz-Sanchez</na><na>Victor Mu&#241;iz-S&#225;nchez</na></co>
+<co c="0"><na f="m/Mu=ntilde=oz:David" pid="44/6920">David Mu&#241;oz</na></co>
+<co c="0"><na f="m/Mu=ntilde=oz=M=aacute=ximo:Ignacio" pid="397/5689">Ignacio Mu&#241;oz-M&#225;ximo</na></co>
+<co c="0"><na f="m/Murillo:Victor_Giovanni_Morales" pid="327/9777">Victor Giovanni Morales Murillo</na></co>
+<co c="0"><na f="n/Nu=ntilde=o:M=" pid="02/5026">M. Nu&#241;o</na></co>
+<co c="0" n="2"><na f="o/Olmos:Iv=aacute=n" pid="04/6435">Iv&#225;n Olmos</na><na>Iv&#225;n Olmos Pineda</na></co>
+<co c="0" n="2"><na f="o/Olvera=L=oacute=pez:Jos=eacute=_Arturo" pid="94/111">Jos&#233; Arturo Olvera-L&#243;pez</na><na>J. Arturo Olvera-L&#243;pez</na></co>
+<co c="0"><na f="o/Ortiz:Manuel_Mart=iacute=n" pid="19/1121">Manuel Mart&#237;n Ortiz</na></co>
+<co c="0"><na f="o/Ortiz:Roberto" pid="95/86">Roberto Ortiz</na></co>
+<co c="0"><na f="o/Osorio=Lama:Mar=iacute=a_Auxilio" pid="o/MariaAOsorioLama">Mar&#237;a Auxilio Osorio-Lama</na></co>
+<co c="0" n="2"><na f="p/Pablo:David_Alcaide_L=oacute=pez_de" pid="87/1643">David Alcaide L&#243;pez de Pablo</na><na>David Alcaide</na></co>
+<co c="0"><na f="p/Padilla=Luis:Edgar_Abid=aacute=n" pid="397/5100">Edgar Abid&#225;n Padilla-Luis</na></co>
+<co c="0"><na f="p/Paic:Guy" pid="285/2600">Guy Paic</na></co>
+<co c="0"><na f="p/Pakray:Partha" pid="27/7928">Partha Pakray</na></co>
+<co c="0"><na f="p/Pallares:Juan" pid="273/7644">Juan Pallares</na></co>
+<co c="0"><na f="p/Pe=ntilde=a:Cecilia_Reyes" pid="281/3523">Cecilia Reyes Pe&#241;a</na></co>
+<co c="0"><na f="p/Percino=Zacar=iacute=as:Mar=iacute=a_Judith" pid="397/5885">Mar&#237;a Judith Percino-Zacar&#237;as</na></co>
+<co c="0"><na f="p/P=eacute=rez:Karen_Esmeralda_Delgado" pid="432/2564">Karen Esmeralda Delgado P&#233;rez</na></co>
+<co c="0"><na f="p/P=eacute=rez=Couti=ntilde=o:Manuel_Alberto" pid="77/1554">Manuel Alberto P&#233;rez-Couti&#241;o</na></co>
+<co c="0"><na f="p/P=eacute=rez=Guti=eacute=rrez:Enrique" pid="397/5345">Enrique P&#233;rez-Guti&#233;rrez</na></co>
+<co c="0"><na f="p/P=eacute=rez=T=eacute=llez:Fernando" pid="92/7247">Fernando P&#233;rez-T&#233;llez</na></co>
+<co c="0"><na f="p/Piryani:Bhawna" pid="273/7469">Bhawna Piryani</na></co>
+<co c="0"><na f="p/Piryani:Rajesh" pid="138/3081">Rajesh Piryani</na></co>
+<co c="0" n="2"><na f="p/Posada:Carlos_Balderas" pid="79/9092">Carlos Balderas Posada</na><na>Carlos Balderas</na></co>
+<co c="0"><na f="p/Posadas=Dur=aacute=n:Juan_Pablo" pid="83/10505">Juan Pablo Posadas-Dur&#225;n</na></co>
+<co c="0"><na f="q/Quintero=Flores:Perfecto_Malaqu=iacute=as" pid="96/10057">Perfecto Malaqu&#237;as Quintero-Flores</na></co>
+<co c="0"><na f="q/Quinto:Ariatna" pid="221/3792">Ariatna Quinto</na></co>
+<co c="0"><na f="q/Quiroga:Miguel_Angel_Rosales" pid="191/5119">Miguel Angel Rosales Quiroga</na></co>
+<co c="0"><na f="r/Ram=iacute=rez=Cort=eacute=s:Juan_Manuel" pid="48/2822">Juan Manuel Ram&#237;rez-Cort&#233;s</na></co>
+<co c="0"><na f="r/Ram=iacute=rez=de=la=Rosa:Gabriela" pid="98/7929">Gabriela Ram&#237;rez-de-la-Rosa</na></co>
+<co c="0"><na f="r/Ramos:Orlando" pid="163/9536">Orlando Ramos</na></co>
+<co c="0" n="2"><na f="r/Rend=oacute=n:Azucena_Montes" pid="17/415">Azucena Montes Rend&#243;n</na><na>Azucena Montes</na></co>
+<co c="0"><na f="r/Reyes=Meza:Ver=oacute=nica" pid="166/1382">Ver&#243;nica Reyes-Meza</na></co>
+<co c="0"><na f="r/Reyes=Ort=iacute=z:Jos=eacute=_Alejandro" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</na></co>
+<co c="0"><na f="r/Reyes=Peralta:Alberto_Esteban" pid="397/6121">Alberto Esteban Reyes-Peralta</na></co>
+<co c="0"><na f="r/Rios=Rosas:Isai_Josue" pid="397/5167">Isai Josue Rios-Rosas</na></co>
+<co c="0"><na f="r/Rivera:Sofia_Paniagua" pid="45/505">Sofia Paniagua Rivera</na></co>
+<co c="0"><na f="r/Rodr=iacute=guez:Javier_Ram=iacute=rez" pid="198/3806">Javier Ram&#237;rez Rodr&#237;guez</na></co>
+<co c="0"><na f="r/Rodr=iacute=guez_0001:Miguel" pid="187/0932">Miguel Rodr&#237;guez 0001</na></co>
+<co c="0"><na f="r/Rosa:Rafael_de_la" pid="192/0638">Rafael de la Rosa</na></co>
+<co c="0"><na f="r/Rosales:Jos=eacute=_E=_Espinosa" pid="63/10793">Jos&#233; E. Espinosa Rosales</na></co>
+<co c="0"><na f="r/Rosso:Paolo" pid="05/3463">Paolo Rosso</na></co>
+<co c="0"><na f="r/Ruiz=Vanoye:Jorge_A=" pid="35/2081">Jorge A. Ruiz-Vanoye</na></co>
+<co c="0"><na f="s/Salazar=Ibarg=uuml=en:Humberto" pid="68/9342">Humberto Salazar-Ibarg&#252;en</na></co>
+<co c="0"><na f="s/Salazar=Mart=iacute=nez:H=" pid="80/4130">H. Salazar-Mart&#237;nez</na></co>
+<co c="0"><na f="s/S=aacute=nchez:Ana_Laura_Lezama" pid="178/7834">Ana Laura Lezama S&#225;nchez</na></co>
+<co c="0"><na f="s/S=aacute=nchez:Bel=eacute=m_Priego" pid="121/4183">Bel&#233;m Priego S&#225;nchez</na></co>
+<co c="0"><na f="s/S=aacute=nchez:Jos=eacute=_Alejandro_Tejeda" pid="432/2326">Jos&#233; Alejandro Tejeda S&#225;nchez</na></co>
+<co c="0" n="2"><na f="s/S=aacute=nchez=P=eacute=rez:Miguel_A=" pid="150/5079">Miguel A. S&#225;nchez-P&#233;rez</na><na>Miguel A. Sanchez-Perez</na></co>
+<co c="0"><na f="s/S=aacute=nchez=S=aacute=nchez:Christian" pid="06/3324">Christian S&#225;nchez-S&#225;nchez</na></co>
+<co c="0"><na f="s/Sarkar:Sandip" pid="33/5860">Sandip Sarkar</na></co>
+<co c="0" n="2"><na f="s/Serna:Juan_Gabriel_Gonz=aacute=lez" pid="00/6630">Juan Gabriel Gonz&#225;lez Serna</na><na>Gabriel Gonz&#225;lez Serna</na></co>
+<co c="0"><na f="s/Sharma:R=_R=_K=" pid="17/1935">R. R. K. Sharma</na></co>
+<co c="0"><na f="s/Sidorov:Grigori" pid="68/4195">Grigori Sidorov</na></co>
+<co c="0"><na f="s/Singh:Prashasti" pid="270/0331">Prashasti Singh</na></co>
+<co c="0"><na f="s/Singh:Vivek" pid="73/5575">Vivek Singh</na></co>
+<co c="0"><na f="s/Singh_0001:Vivek_Kumar" pid="00/6451-1">Vivek Kumar Singh 0001</na></co>
+<co c="0"><na f="s/Solorio:Thamar" pid="79/3530">Thamar Solorio</na></co>
+<co c="0"><na f="s/Soto=Camacho:Rab=iacute=" pid="285/2716">Rab&#237; Soto-Camacho</na></co>
+<co c="0"><na f="t/Tecotl:Elia" pid="273/7688">Elia Tecotl</na></co>
+<co c="0"><na f="t/Torres:Rodolfo_Mart=iacute=nez" pid="299/7899">Rodolfo Mart&#237;nez Torres</na></co>
+<co c="0" n="2"><na f="t/Tovar:Mireya" pid="66/8283">Mireya Tovar</na><na>Mireya Tovar Vidal</na></co>
+<co c="-1"><na f="t/Tovar:Ricardo_Villegas" pid="416/9815">Ricardo Villegas Tovar</na></co>
+<co c="0"><na f="u/Uddin_0001:Ashraf" pid="97/907-1">Ashraf Uddin 0001</na></co>
+<co c="2"><na f="u/Upadhyay:Jaideep" pid="222/6303">Jaideep Upadhyay</na></co>
+<co c="0" n="2"><na f="v/Vargas=Trevi=ntilde=o:Mar=iacute=a_Aurora_Diozcora" pid="78/9531">Mar&#237;a Aurora Diozcora Vargas-Trevi&#241;o</na><na>Mar&#237;a Aurora Vargas-Trevi&#241;o</na></co>
+<co c="0"><na f="v/V=aacute=zquez:Andr=eacute=s" pid="163/7880">Andr&#233;s V&#225;zquez</na></co>
+<co c="0"><na f="v/V=aacute=zquez:Blanca" pid="33/10031">Blanca V&#225;zquez</na></co>
+<co c="0"><na f="v/Vazquez:Karen_L=" pid="216/4487">Karen L. Vazquez</na></co>
+<co c="0"><na f="v/V=aacute=zquez=Valencia:J=_Emmanuel" pid="218/5105">J. Emmanuel V&#225;zquez-Valencia</na></co>
+<co c="0"><na f="v/Vergara=Lim=oacute=n:Sergio" pid="161/2785">Sergio Vergara-Lim&#243;n</na></co>
+<co c="0"><na f="v/Vilari=ntilde=o:Darmes" pid="433/0628">Darmes Vilari&#241;o</na></co>
+<co c="0"><na f="v/Villase=ntilde=or=Pineda:Luis" pid="53/5047">Luis Villase&#241;or-Pineda</na></co>
+<co c="0"><na f="v/Villatoro=Tello:Esa=uacute=" pid="21/2544">Esa&#250; Villatoro-Tello</na></co>
+<co c="1"><na f="w/Wei:Xing" pid="14/4301">Xing Wei</na></co>
+</coauthors>
+</dblpperson>
+

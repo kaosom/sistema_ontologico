@@ -1,0 +1,533 @@
+<?xml version="1.0"?>
+<dblpperson name="Meliza Contreras Gonz&#225;lez" pid="59/6631" n="36">
+<person key="homepages/59/6631" mdate="2013-06-21">
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="59/6631">Meliza Contreras</author>
+</person>
+<r><article key="journals/cys/GonzalezVG25" mdate="2025-04-27">
+<author pid="321/6262">Erick Barrios Gonz&#225;lez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Detection of Depression Using Depression Indicators.</title>
+<pages>135-143</pages>
+<year>2025</year>
+<volume>29</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>1</number>
+<ee>https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5537</ee>
+<url>db/journals/cys/cys29.html#GonzalezVG25</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/cys/GomezVC25" mdate="2025-04-27">
+<author pid="378/9568">Octavio Mendoza G&#243;mez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="59/6631">Meliza Contreras</author>
+<title>Applied Unsupervised Learning for Pattern Recognition of Depression cases within a Young Adult Population.</title>
+<pages>241-251</pages>
+<year>2025</year>
+<volume>29</volume>
+<journal>Computaci&#243;n y Sistemas (CyS)</journal>
+<number>1</number>
+<ee>https://cys.cic.ipn.mx/ojs/index.php/CyS/article/view/5502</ee>
+<url>db/journals/cys/cys29.html#GomezVC25</url>
+<stream>streams/journals/cys</stream>
+</article>
+</r>
+<r><article key="journals/ijcopi/HidalgoVG25" mdate="2025-11-06">
+<author pid="419/3228">Ricardo Ulises Caballero Hidalgo</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Four Supervised Models for Identifying Suicide Indicators in Text Data.</title>
+<pages>505-514</pages>
+<year>2025</year>
+<volume>16</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>4</number>
+<ee>https://ijcopi.org/ojs/article/view/582</ee>
+<url>db/journals/ijcopi/ijcopi16.html#HidalgoVG25</url>
+<stream>streams/journals/ijcopi</stream>
+</article>
+</r>
+<r><article key="journals/ijcopi/LunaLGM24" mdate="2025-03-03">
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author orcid="0000-0002-5808-5727" pid="04/5876">Jos&#233; Raymundo Marcial-Romero</author>
+<title>Extremal graphs for the number of independent sets on polygonal chains joined by cutting edges.</title>
+<pages>173-184</pages>
+<year>2024</year>
+<volume>15</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>2</number>
+<ee>https://doi.org/10.61467/2007.1558.2024.v15i2.448</ee>
+<url>db/journals/ijcopi/ijcopi15.html#LunaLGM24</url>
+<stream>streams/journals/ijcopi</stream>
+</article>
+</r>
+<r><inproceedings key="conf/mcpr2/GomezVG24" mdate="2024-07-19">
+<author orcid="0009-0003-7925-2285" pid="378/9568">Octavio Mendoza G&#243;mez</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0003-3375-4493" pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Detection of Depression Symptoms Through Unsupervised Learning.</title>
+<pages>223-232</pages>
+<year>2024</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-62836-8_21</ee>
+<crossref>conf/mcpr2/2024</crossref>
+<url>db/conf/mcpr2/mcpr2024.html#GomezVG24</url>
+</inproceedings>
+</r>
+<r><article key="journals/ijcopi/ItaLG23" mdate="2023-03-24">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Extreme Topologies on Bipolygonal Graphs and Dinamic Trees.</title>
+<pages>19-26</pages>
+<year>2023</year>
+<volume>14</volume>
+<journal>Int. J. Comb. Optim. Probl. Informatics</journal>
+<number>1</number>
+<ee>https://ijcopi.org/ojs/article/view/335</ee>
+<url>db/journals/ijcopi/ijcopi14.html#ItaLG23</url>
+</article>
+</r>
+<r><article key="journals/rcc/GonzalezVL21" mdate="2022-05-16">
+<author orcid="0000-0003-3375-4493" pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita Luna</author>
+<title>Caracterizaci&#243;n de complejidad sem&#225;ntica en pasajes tipo TOEFL.</title>
+<pages>72-79</pages>
+<year>2021</year>
+<volume>22</volume>
+<journal>Rev. Colomb. de Computaci&#243;n</journal>
+<number>2</number>
+<ee type="oa">https://doi.org/10.29375/25392115.4301</ee>
+<url>db/journals/rcc/rcc22.html#GonzalezVL21</url>
+</article>
+</r>
+<r><inproceedings key="conf/mcpr2/GonzalezVI21" mdate="2021-07-13">
+<author orcid="0000-0003-3375-4493" pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita</author>
+<title>Inferential Rules for Identifying Answers in TOEFL Texts.</title>
+<pages>13-22</pages>
+<year>2021</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-030-77004-4_2</ee>
+<crossref>conf/mcpr2/2021</crossref>
+<url>db/conf/mcpr2/mcpr2021.html#GonzalezVI21</url>
+</inproceedings>
+</r>
+<r><article key="journals/cys/GonzalezVLL20" mdate="2025-03-14">
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="94/4015">Aurelio L&#243;pez-L&#243;pez</author>
+<title>Knowledge Representation in TOEFL Expository Texts.</title>
+<year>2020</year>
+<volume>24</volume>
+<journal>Computaci&#243;n y Sistemas</journal>
+<number>2</number>
+<ee type="archive">https://doi.org/10.13053/cys-24-2-3375</ee>
+<url>db/journals/cys/cys24.html#GonzalezVLL20</url>
+</article>
+</r>
+<r><article key="journals/rcs/GarciaMAMG20" mdate="2023-09-08">
+<author pid="269/8677">Rafael Gallardo Garc&#237;a</author>
+<author pid="167/7530">Beatr&#237;z Beltr&#225;n Mart&#237;nez</author>
+<author pid="83/8670">Darnes Vilari&#241;o Ayala</author>
+<author pid="299/7899">Rodolfo Mart&#237;nez Torres</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Approaches to EEG-based Brain-Computer Interfaces: A Survey.</title>
+<pages>23-31</pages>
+<year>2020</year>
+<volume>149</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>4</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2020_149_4/Approaches%20to%20EEG-based%20Brain-Computer%20Interfaces_%20A%20Survey.pdf</ee>
+<url>db/journals/rcs/rcs149.html#GarciaMAMG20</url>
+</article>
+</r>
+<r><article key="journals/rcs/LopezLGH20" mdate="2023-09-08">
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="187/0932">Miguel Rodr&#237;guez Hern&#225;ndez</author>
+<title>Algoritmo para el conteo de modelos en FNC.</title>
+<pages>147-158</pages>
+<year>2020</year>
+<volume>149</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>11</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2020_149_11/Algoritmo%20para%20el%20conteo%20de%20modelos%20en%20FNC.pdf</ee>
+<url>db/journals/rcs/rcs149.html#LopezLGH20</url>
+</article>
+</r>
+<r><inproceedings key="conf/mcpr2/ItaRBC20" mdate="2023-03-03">
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita</author>
+<author orcid="0000-0002-6628-462X" pid="187/0932">Miguel Rodr&#237;guez 0001</author>
+<author orcid="0000-0001-8862-064X" pid="93/3215">Pedro Bello 0001</author>
+<author orcid="0000-0003-3375-4493" pid="59/6631">Meliza Contreras</author>
+<title>Basic Pattern Graphs for the Efficient Computation of Its Number of Independent Sets.</title>
+<pages>57-66</pages>
+<year>2020</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-030-49076-8_6</ee>
+<crossref>conf/mcpr2/2020</crossref>
+<url>db/conf/mcpr2/mcpr2020.html#ItaRBC20</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/MorenoVLG19" mdate="2023-09-08">
+<author pid="285/3696">Irvin Yair Cabrera Moreno</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="25/7530">Jos&#233; de Jes&#250;s Lavalle-Mart&#237;nez</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Algoritmo basado en reglas de asociaci&#243;n para la extracci&#243;n de relaciones no taxon&#243;micas en corpus de dominio.</title>
+<pages>277-288</pages>
+<year>2019</year>
+<volume>148</volume>
+<journal>Res. Comput. Sci.</journal>
+<number>7</number>
+<ee type="oa">https://rcs.cic.ipn.mx/2019_148_7/Algoritmo%20basado%20en%20reglas%20de%20asociacion%20para%20la%20extraccion%20de%20relaciones%20no%20taxonomicas.pdf</ee>
+<url>db/journals/rcs/rcs148.html#MorenoVLG19</url>
+</article>
+</r>
+<r><inproceedings key="conf/lanmr/GonzalezVL19" mdate="2023-03-10">
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<title>Cognitive relations for argumentative texts.</title>
+<pages>97-105</pages>
+<year>2019</year>
+<booktitle>LANMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-2585/paper9.pdf</ee>
+<crossref>conf/lanmr/2019</crossref>
+<url>db/conf/lanmr/lanmr2019.html#GonzalezVL19</url>
+</inproceedings>
+</r>
+<r><article key="journals/endm/LunaLG18" mdate="2025-03-03">
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<author orcid="0000-0001-6010-2023" pid="221/3760">Cristina L&#243;pez-Ram&#237;rez</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Modelling 3-Coloring of Outerplanar Graphs via Incremental Satisfiability.</title>
+<pages>101-108</pages>
+<year>2018</year>
+<volume>69</volume>
+<journal>Electron. Notes Discret. Math.</journal>
+<ee>https://doi.org/10.1016/j.endm.2018.07.014</ee>
+<ee>https://www.wikidata.org/entity/Q129396190</ee>
+<url>db/journals/endm/endm69.html#LunaLG18</url>
+</article>
+</r>
+<r><article key="journals/jifs/LunaMBC18" mdate="2025-01-19">
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita Luna</author>
+<author orcid="0000-0002-5808-5727" pid="04/5876">Jos&#233; Raymundo Marcial-Romero</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="59/6631">Meliza Contreras</author>
+<title>Belief revision between conjunctive normal forms.</title>
+<pages>3155-3164</pages>
+<year>2018</year>
+<volume>34</volume>
+<journal>J. Intell. Fuzzy Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.3233/JIFS-169499</ee>
+<ee>https://www.wikidata.org/entity/Q129803571</ee>
+<url>db/journals/jifs/jifs34.html#LunaMBC18</url>
+</article>
+</r>
+<r><inproceedings key="conf/lanmr/GonzalezVL18" mdate="2023-03-10">
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="66/8283">Mireya Tovar Vidal</author>
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<title>Knowledge representation of passages type TOEFL.</title>
+<pages>88-100</pages>
+<year>2018</year>
+<booktitle>LANMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-2264/paper8.pdf</ee>
+<crossref>conf/lanmr/2018</crossref>
+<url>db/conf/lanmr/lanmr2018.html#GonzalezVL18</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/TovarFRC18" mdate="2026-03-13">
+<author orcid="0000-0002-9086-7446" pid="66/8283">Mireya Tovar</author>
+<author orcid="0000-0002-1394-9288" pid="213/8100-3">Gerardo Flores 0003</author>
+<author orcid="0000-0003-2111-4982" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</author>
+<author orcid="0000-0003-3375-4493" pid="59/6631">Meliza Contreras</author>
+<title>Validation of Semantic Relation of Synonymy in Domain Ontologies Using Lexico-Syntactic Patterns and Acronyms.</title>
+<pages>199-208</pages>
+<year>2018</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-92198-3_20</ee>
+<crossref>conf/mcpr2/2018</crossref>
+<url>db/conf/mcpr2/mcpr2018.html#TovarFRC18</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/ItaC016" mdate="2023-09-08">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="59/6631">Meliza Contreras</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<title>Applying an Incremental Satisfiability Algorithm to Automatic Test Pattern Generation.</title>
+<pages>39-49</pages>
+<year>2016</year>
+<volume>123</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_123/Applying%20an%20Incremental%20Satisfiability%20Algorithm%20to%20Automatic%20Test%20Pattern%20Generation.pdf</ee>
+<url>db/journals/rcs/rcs123.html#ItaC016</url>
+</article>
+</r>
+<r><article key="journals/rcs/0001CG16" mdate="2023-09-08">
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="59/6631">Meliza Contreras</author>
+<author pid="341/4524">Diana A. Gonz&#225;lez</author>
+<title>Visualizaci&#243;n de elementos de Cienciometr&#237;a con grafos.</title>
+<pages>39-49</pages>
+<year>2016</year>
+<volume>124</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2016_124/Visualizacion%20de%20elementos%20de%20Cienciometria%20con%20grafos.pdf</ee>
+<url>db/journals/rcs/rcs124.html#0001CG16</url>
+</article>
+</r>
+<r><inproceedings key="conf/mcpr2/ItaBCC16" mdate="2024-05-07">
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="59/6631">Meliza Contreras</author>
+<author pid="181/4361">Juan C. Catana-Salazar</author>
+<title>Efficient Counting of the Number of Independent Sets on Polygonal Trees.</title>
+<pages>167-176</pages>
+<year>2016</year>
+<booktitle>MCPR</booktitle>
+<ee>https://doi.org/10.1007/978-3-319-39393-3_17</ee>
+<crossref>conf/mcpr2/2016</crossref>
+<url>db/conf/mcpr2/mcpr2016.html#ItaBCC16</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/mcpr2/LunaBC13" mdate="2023-03-03">
+<author orcid="0000-0001-7948-8253" pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="59/6631">Meliza Contreras</author>
+<title>Recognizing Structural Patterns on Graphs for the Efficient Computation of #2SAT.</title>
+<pages>274-283</pages>
+<year>2013</year>
+<booktitle>MCPR</booktitle>
+<ee type="oa">https://doi.org/10.1007/978-3-642-38989-4_28</ee>
+<crossref>conf/mcpr2/2013</crossref>
+<url>db/conf/mcpr2/mcpr2013.html#LunaBC13</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/intenv/AguirreBCC12" mdate="2023-03-03">
+<author pid="118/5258">Rodolfo Aguirre</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="118/5141">Ana Patricia Cervantes</author>
+<author pid="59/6631">Meliza Contreras</author>
+<title>Generation of instances for the revision of beliefs.</title>
+<pages>122-129</pages>
+<year>2012</year>
+<booktitle>Intelligent Environments (Workshops)</booktitle>
+<ee>https://doi.org/10.3233/978-1-61499-080-2-122</ee>
+<crossref>conf/intenv/2012w</crossref>
+<url>db/conf/intenv/intenv2012w.html#AguirreBCC12</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/lanmr/LopezFGH12" mdate="2023-03-10">
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<author pid="120/9076">Jos&#233; Andr&#233;s V&#225;zquez Flores</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="120/8966">Marco Rodr&#237;guez Hern&#237;ndez</author>
+<title>Detection of inconsistencies in knowledge bases for emission of foreign judgments.</title>
+<pages>101-108</pages>
+<year>2012</year>
+<booktitle>LA-NMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-911/08_LANMR12.pdf</ee>
+<crossref>conf/lanmr/2012</crossref>
+<url>db/conf/lanmr/lanmr2012.html#LopezFGH12</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/ItaCBM11" mdate="2026-04-28">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="59/6631">Meliza Contreras</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="120/8905">Yolanda Moyao</author>
+<title>Increasing the Reliability of a Network via the Number of Edge Covers.</title>
+<pages>179-188</pages>
+<year>2011</year>
+<volume>53</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2011_53/Increasing%20the%20Reliability%20of%20a%20Network%20via%20the%20Number%20of%20Edge%20Covers.pdf</ee>
+<url>db/journals/rcs/rcs53.html#ItaCBM11</url>
+</article>
+</r>
+<r><inproceedings key="conf/flairs/ItaGQ11" mdate="2022-10-26">
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="24/9799">Isaac Chantes Quechol</author>
+<title>A Multiagent System for Modeling Democratic Elections.</title>
+<year>2011</year>
+<booktitle>FLAIRS</booktitle>
+<ee type="oa">http://aaai.org/ocs/index.php/FLAIRS/FLAIRS11/paper/view/2576</ee>
+<crossref>conf/flairs/2011</crossref>
+<url>db/conf/flairs/flairs2011.html#ItaGQ11</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/lanmr/ContrerasRBG11" mdate="2023-03-10">
+<author pid="59/6631">Meliza Contreras</author>
+<author pid="187/0932">Miguel Rodr&#237;guez 0001</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="120/8699">B&#225;rbara M. Gonz&#225;lez</author>
+<title>An Introduction to Belief Revision and Knowledge Representation with 2CNF.</title>
+<pages>13-22</pages>
+<year>2011</year>
+<booktitle>LA-NMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-804/02_LANMR11.pdf</ee>
+<crossref>conf/lanmr/2011</crossref>
+<url>db/conf/lanmr/lanmr2011.html#ContrerasRBG11</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/ItaCB10" mdate="2026-04-28">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="59/6631">Meliza Contreras</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<title>Building a Minimal Spanning Tree for the #2SAT Problem.</title>
+<pages>15-26</pages>
+<year>2010</year>
+<volume>45</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2010_45/Building%20a%20Mnimal%20Spanning%20Tree%20for%20the%202SAT%20Problem.pdf</ee>
+<url>db/journals/rcs/rcs45.html#ItaCB10</url>
+</article>
+</r>
+<r><article key="journals/rcs/ItaCB09" mdate="2026-04-28">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="59/6631">Meliza Contreras</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<title>Counting Edge Covers Sets for Estimating the Relevance of Communication Lines.</title>
+<pages>3-16</pages>
+<year>2009</year>
+<volume>42</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2009_42/Counting%20Edge%20Covers%20Sets%20for%20Estimating%20the%20Relevance%20of%20Communication%20Lines.pdf</ee>
+<url>db/journals/rcs/rcs42.html#ItaCB09</url>
+</article>
+</r>
+<r><article key="journals/rcs/ItaGL08" mdate="2026-04-30">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<title>Applying Fibonacci Recurrences for Counting Combinatorial Objects in Graphs.</title>
+<pages>3-14</pages>
+<year>2008</year>
+<volume>34</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2008_34/V34%20C1-Applying%20Fibonacci%20Recurrences%20for%20Counting%20Combinatorial%20Objects%20in%20Graphs.pdf</ee>
+<url>db/journals/rcs/rcs34.html#ItaGL08</url>
+</article>
+</r>
+<r><article key="journals/rcs/ItaTBC08" mdate="2026-04-28">
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="93/3215">Pedro Bello 0001</author>
+<author pid="59/6631">Meliza Contreras</author>
+<title>Selecting a Representative using Resources, Supports and Oppositions in Agents's Competition.</title>
+<pages>141-152</pages>
+<year>2008</year>
+<volume>38</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2008_38/V38%20C12-Selecting%20a%20Representative%20using%20Resources%2C%20Supports%20and%20Oppositions%20in%20Agents%E2%80%99s%20Competition.pdf</ee>
+<url>db/journals/rcs/rcs38.html#ItaTBC08</url>
+</article>
+</r>
+<r><inproceedings key="conf/lanmr/LunaTC08" mdate="2023-03-10">
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="66/8283">Mireya Tovar</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Agents's competition for selecting a representative.</title>
+<year>2008</year>
+<booktitle>LA-NMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-408/Poster1.pdf</ee>
+<crossref>conf/lanmr/2008</crossref>
+<url>db/conf/lanmr/lanmr2008.html#LunaTC08</url>
+</inproceedings>
+</r>
+<r><article key="journals/engl/ItaLC07" mdate="2020-09-29">
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>New Polynomial Classes for #2SAT Established Via Graph-Topological Structure.</title>
+<pages>250-258</pages>
+<year>2007</year>
+<volume>15</volume>
+<journal>Eng. Lett.</journal>
+<number>2</number>
+<ee type="oa">http://www.engineeringletters.com/issues_v15/issue_2/EL_15_2_11.pdf</ee>
+<url>db/journals/engl/engl15.html#ItaLC07</url>
+</article>
+</r>
+<r><inproceedings key="conf/lanmr/LunaLG07" mdate="2023-03-10">
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="93/3215">Pedro Bello L&#243;pez</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>Efficient counting of models for boolean formulas represented by embedded cycles.</title>
+<year>2007</year>
+<crossref>conf/lanmr/2007</crossref>
+<booktitle>LA-NMR</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-286/LANMR07_03.pdf</ee>
+<url>db/conf/lanmr/lanmr2007.html#LunaLG07</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/micai/ItaG06" mdate="2023-03-10">
+<author pid="86/5311">Guillermo De Ita Luna</author>
+<author pid="59/6631">Meliza Contreras Gonz&#225;lez</author>
+<title>A Polynomial Graphical Reduction to Speed Up the Counting of Models for Boolean Formulas.</title>
+<year>2006</year>
+<booktitle>LoLaCOM</booktitle>
+<ee type="oa">https://ceur-ws.org/Vol-220/LoLaCOM06_07.pdf</ee>
+<crossref>conf/micai/2006lolacom</crossref>
+<url>db/conf/micai/lolacom2006.html#ItaG06</url>
+</inproceedings>
+</r>
+<r><article key="journals/rcs/CervantesIC05" mdate="2026-04-28">
+<author pid="163/7468">Eugenia Erica Vera Cervantes</author>
+<author pid="86/5311">Guillermo De Ita</author>
+<author pid="59/6631">Meliza Contreras</author>
+<title>A New Efficient Approximation Algorithm for Chromatic Number.</title>
+<pages>113-124</pages>
+<year>2005</year>
+<volume>27</volume>
+<journal>Res. Comput. Sci.</journal>
+<ee type="oa">https://rcs.cic.ipn.mx/2005_27/Art10_A%20New%20Efficient%20Approximation%20Algorithm%20for%20Chromatic%20Number.pdf</ee>
+<url>db/journals/rcs/rcs27.html#CervantesIC05</url>
+</article>
+</r>
+<coauthors n="28" nc="1">
+<co c="0"><na f="a/Aguirre:Rodolfo" pid="118/5258">Rodolfo Aguirre</na></co>
+<co c="0"><na f="a/Ayala:Darnes_Vilari=ntilde=o" pid="83/8670">Darnes Vilari&#241;o Ayala</na></co>
+<co c="0" n="2"><na f="b/Beltr=aacute=n:Beatr=iacute=z" pid="167/7530">Beatr&#237;z Beltr&#225;n</na><na>Beatr&#237;z Beltr&#225;n Mart&#237;nez</na></co>
+<co c="0"><na f="c/Catana=Salazar:Juan_C=" pid="181/4361">Juan C. Catana-Salazar</na></co>
+<co c="0"><na f="c/Cervantes:Ana_Patricia" pid="118/5141">Ana Patricia Cervantes</na></co>
+<co c="0"><na f="c/Cervantes:Eugenia_Erica_Vera" pid="163/7468">Eugenia Erica Vera Cervantes</na></co>
+<co c="0"><na f="f/Flores_0003:Gerardo" pid="213/8100-3">Gerardo Flores 0003</na></co>
+<co c="0"><na f="f/Flores:Jos=eacute=_Andr=eacute=s_V=aacute=zquez" pid="120/9076">Jos&#233; Andr&#233;s V&#225;zquez Flores</na></co>
+<co c="0"><na f="g/Garc=iacute=a:Rafael_Gallardo" pid="269/8677">Rafael Gallardo Garc&#237;a</na></co>
+<co c="0"><na f="g/G=oacute=mez:Octavio_Mendoza" pid="378/9568">Octavio Mendoza G&#243;mez</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:B=aacute=rbara_M=" pid="120/8699">B&#225;rbara M. Gonz&#225;lez</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:Diana_A=" pid="341/4524">Diana A. Gonz&#225;lez</na></co>
+<co c="0"><na f="g/Gonz=aacute=lez:Erick_Barrios" pid="321/6262">Erick Barrios Gonz&#225;lez</na></co>
+<co c="0"><na f="h/Hern=iacute=ndez:Marco_Rodr=iacute=guez" pid="120/8966">Marco Rodr&#237;guez Hern&#237;ndez</na></co>
+<co c="0"><na f="h/Hidalgo:Ricardo_Ulises_Caballero" pid="419/3228">Ricardo Ulises Caballero Hidalgo</na></co>
+<co c="0"><na f="l/Lavalle=Mart=iacute=nez:Jos=eacute=_de_Jes=uacute=s" pid="25/7530">Jos&#233; de Jes&#250;s Lavalle-Mart&#237;nez</na></co>
+<co c="0" n="2"><na f="l/L=oacute=pez:Pedro_Bello" pid="93/3215">Pedro Bello L&#243;pez</na><na>Pedro Bello 0001</na></co>
+<co c="0"><na f="l/L=oacute=pez=L=oacute=pez:Aurelio" pid="94/4015">Aurelio L&#243;pez-L&#243;pez</na></co>
+<co c="0"><na f="l/L=oacute=pez=Ram=iacute=rez:Cristina" pid="221/3760">Cristina L&#243;pez-Ram&#237;rez</na></co>
+<co c="0" n="2"><na f="l/Luna:Guillermo_De_Ita" pid="86/5311">Guillermo De Ita Luna</na><na>Guillermo De Ita</na></co>
+<co c="0"><na f="m/Marcial=Romero:Jos=eacute=_Raymundo" pid="04/5876">Jos&#233; Raymundo Marcial-Romero</na></co>
+<co c="0" n="2"><na f="m/Mart=iacute=nez:Yolanda_Moyao" pid="120/8905">Yolanda Moyao Mart&#237;nez</na><na>Yolanda Moyao</na></co>
+<co c="0"><na f="m/Moreno:Irvin_Yair_Cabrera" pid="285/3696">Irvin Yair Cabrera Moreno</na></co>
+<co c="0"><na f="q/Quechol:Isaac_Chantes" pid="24/9799">Isaac Chantes Quechol</na></co>
+<co c="0"><na f="r/Reyes=Ort=iacute=z:Jos=eacute=_Alejandro" pid="163/7278">Jos&#233; Alejandro Reyes-Ort&#237;z</na></co>
+<co c="0" n="2"><na f="r/Rodr=iacute=guez_0001:Miguel" pid="187/0932">Miguel Rodr&#237;guez 0001</na><na>Miguel Rodr&#237;guez Hern&#225;ndez</na></co>
+<co c="0"><na f="t/Torres:Rodolfo_Mart=iacute=nez" pid="299/7899">Rodolfo Mart&#237;nez Torres</na></co>
+<co c="0" n="2"><na f="t/Tovar:Mireya" pid="66/8283">Mireya Tovar</na><na>Mireya Tovar Vidal</na></co>
+</coauthors>
+</dblpperson>
+

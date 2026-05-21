@@ -1,0 +1,281 @@
+\documentclass[journal]{IEEEtran}
+
+% Useful LaTeX packages
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{booktabs}
+\usepackage{listings}
+
+% correct bad hyphenation here
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+\begin{document}
+
+\title{Modelo Ontológico para la Gestión de una Base de Datos Bibliográfica DBLP}
+
+\author{Angel Gabriel Sosa Morales, \IEEEmembership{Matrícula: 202161606}%
+\thanks{Materia: Web Semántica. Fecha: Mayo 2026.}}
+
+\markboth{Benemérita Universidad Autónoma de Puebla - Web Semántica, Mayo 2026}%
+{Sosa Morales: Modelo Ontológico para la Gestión de una Base de Datos Bibliográfica DBLP}
+
+\maketitle
+
+\begin{abstract}
+Este artículo detalla el proceso de construcción de una ontología de dominio enfocada en la catalogación y gestión de publicaciones científicas extraídas del índice DBLP (Computer Science Bibliography), centrándose en el registro de investigación de la Dra. Mireya Tovar Vidal. Utilizando el estándar OWL 2, el modelo formaliza la jerarquía de las publicaciones (distinguiendo entre artículos de revista y de congreso) y sus interconexiones lógicas con coautores y foros de publicación (revistas y conferencias). Asimismo, se detalla la validación del modelo mediante consultas SPARQL y la integración en una plataforma web interactiva de gestión semántica.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Web Semántica, OWL, SPARQL, DBLP, Ingeniería Ontológica, Mireya Tovar Vidal.
+\end{IEEEkeywords}
+
+\section{Introducción}
+\IEEEPARstart{E}{l} seguimiento de la producción académica e investigativa en las instituciones de educación superior ha cobrado una importancia crítica para evaluar el impacto del conocimiento científico generado. Sin embargo, los sistemas de bases de datos relacionales tradicionales a menudo carecen de la flexibilidad y la semántica formal requeridas para modelar de manera enriquecida los lazos entre artículos científicos, coautores y las entidades editoras correspondientes. La Web Semántica, a través del Lenguaje de Ontologías Web (OWL), ofrece las directrices técnicas para estructurar este conocimiento de forma estructurada e interpretable por máquinas. 
+
+Este trabajo presenta ``DBLP OntoSystem'', un sistema integral diseñado para registrar y estructurar la trayectoria de investigación de la Dra. Mireya Tovar Vidal mediante una ontología formal en OWL 2. La base de conocimiento no solo almacena el inventario de publicaciones, sino que modela semánticamente las relaciones conceptuales que unen a los investigadores con sus publicaciones y eventos de difusión científica.
+
+\section{Estado del Arte}
+Dentro del ámbito de catalogación de metadatos bibliográficos en internet, existen esquemas globales altamente consolidados como Dublin Core (DC), el cual proporciona un conjunto básico de propiedades como creador, fecha y título. De igual manera, DBLP utiliza esquemas XML personalizados para almacenar y vincular millones de registros de ciencias de la computación. No obstante, al estructurar repositorios de investigación a nivel institucional o individual para su uso en razonadores semánticos locales, es fundamental contar con un esquema ontológico formal que distinga explícitamente entre diferentes foros editoriales y asigne tipologías estrictas a las publicaciones. Nuestra propuesta integra lo mejor de los metadatos tradicionales con la expresividad del estándar OWL 2 para habilitar búsquedas complejas basadas en lógica formal.
+
+\section{Marco Teórico}
+La arquitectura lógica de este proyecto escolar se sustenta sobre tres pilares conceptuales clave:
+\begin{enumerate}
+    \item \textbf{OWL 2 (Web Ontology Language):} Estándar de la W3C diseñado para representar el conocimiento de manera explícita y formal mediante clases, propiedades e individuos, lo que permite inferir nuevos hechos a partir del conocimiento explícitamente declarado.
+    \item \textbf{Ingeniería Ontológica:} Disciplina que proporciona metodologías estructuradas para el desarrollo y mantenimiento de ontologías a lo largo de su ciclo de vida.
+    \item \textbf{SPARQL Protocol and RDF Query Language (SPARQL):} Lenguaje estándar de consulta para extraer datos semánticos que permite formular búsquedas transversales sobre la red de tripletas.
+\end{enumerate}
+
+\section{Metodología de Solución}
+Para guiar el diseño y construcción de la base de conocimientos, se adoptó la metodología clásica de \textbf{Grüninger y Fox}. Esta se centra en el cumplimiento de metas lógicas mediante el planteamiento y resolución de preguntas de competencia precisas.
+
+\subsection{Escenario Motivador}
+El departamento de investigación requiere un consolidado interactivo para rastrear la producción científica de los docentes. La información actualmente se encuentra dispersa en textos planos de DBLP. Es apremiante contar con un sistema web centralizado donde se puedan realizar operaciones CRUD de las publicaciones mientras se sincroniza dinámicamente un archivo de ontología OWL para su análisis en herramientas externas como Protégé, permitiendo además realizar búsquedas y validaciones semánticas directas sobre la plataforma.
+
+\subsection{Preguntas de Competencia (PC)}
+Las preguntas formuladas para delimitar la ontología de publicaciones son las siguientes:
+\begin{itemize}
+    \item \textbf{PC1:} ¿Cuáles son las publicaciones registradas y en qué año se publicaron?
+    \item \textbf{PC2:} ¿Qué autores participaron en la redacción de cada artículo científico?
+    \item \textbf{PC3:} ¿En qué revista o congreso específico fue publicado cada trabajo de investigación?
+    \item \textbf{PC4:} ¿Qué artículos fueron publicados recientemente (después del año 2025)?
+    \item \textbf{PC5:} ¿Cuáles son los autores o colaboradores que registran participación en la ontología?
+    \item \textbf{PC6:} ¿Cuáles son los artículos y sus años de publicación correspondientes a un autor específico (ej. ``Ana Laura Lezama Sánchez'')?
+    \item \textbf{PC7:} ¿Qué coautores han colaborado en publicaciones con un autor específico (ej. ``Mireya Tovar Vidal'')?
+\end{itemize}
+
+\subsection{Descripción de clases y jerarquía de clases (Taxonomía)}
+La estructura jerárquica de la ontología de publicaciones se define de la siguiente manera:
+\begin{itemize}
+    \item \textbf{Publicacion:} Clase raíz para representar los trabajos de investigación.
+    \begin{itemize}
+        \item \textbf{ArticuloJournal:} Subclase de \texttt{Publicacion} para representar artículos de revistas científicas indexadas.
+        \item \textbf{ArticuloConferencia:} Subclase de \texttt{Publicacion} para representar trabajos publicados en memorias de congresos, simposios y coloquios científicos.
+    \end{itemize}
+    \item \textbf{Autor:} Clase encargada de almacenar las entidades que redactan los artículos.
+    \item \textbf{RevistaConferencia:} Clase dedicada a catalogar los diferentes foros (journals, conferencias) donde se presentan los resultados de la investigación.
+\end{itemize}
+
+\subsection{Propiedades de dato (Datatype Properties)}
+A continuación se detallan las propiedades de dato utilizadas en el modelo ontológico, especificando formalmente su dominio y rango para garantizar la consistencia en el razonamiento semántico:
+
+\begin{table}[htbp]
+\caption{Propiedades de dato (Datatype Properties)}
+\label{tab:datatype_properties}
+\centering
+\begin{tabular}{llp{2cm}p{1.5cm}}
+\hline
+\textbf{Propiedad} & \textbf{Descripción} & \textbf{Dominio (\texttt{rdfs:domain})} & \textbf{Rango (\texttt{rdfs:range})} \\
+\hline
+\textbf{titulo} & Asigna la cadena de texto con el título original de la obra. & \texttt{Publicacion} & \texttt{xsd:string} \\
+\textbf{año} & Almacena el número entero con el año de publicación original. & \texttt{Publicacion} & \texttt{xsd:integer} \\
+\textbf{volumen} & Detalla el identificador de volumen y número para revistas. & \texttt{ArticuloJournal} & \texttt{xsd:string} \\
+\textbf{paginas} & Indica el rango de páginas del artículo en el foro. & \texttt{Publicacion} & \texttt{xsd:string} \\
+\textbf{clave} & Cadena de texto con el identificador único DBLP de la obra. & \texttt{Publicacion} & \texttt{xsd:string} \\
+\textbf{nombre} & Almacena el nombre de los autores o foros editoriales. & \texttt{Autor} $\cup$ \texttt{RevistaConferencia} & \texttt{xsd:string} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Propiedades de objeto (Object Properties)}
+Las propiedades de objeto definen las relaciones semánticas dirigidas entre las clases de nuestra ontología, limitando formalmente los tipos de sujetos (dominio) y objetos (rango) permitidos:
+
+\begin{table}[htbp]
+\caption{Propiedades de objeto (Object Properties)}
+\label{tab:object_properties}
+\centering
+\begin{tabular}{llp{2cm}p{2cm}}
+\hline
+\textbf{Propiedad} & \textbf{Descripción} & \textbf{Dominio (\texttt{rdfs:domain})} & \textbf{Rango (\texttt{rdfs:range})} \\
+\hline
+\textbf{tieneAutor} & Vincula a una publicación con uno o más autores. & \texttt{Publicacion} & \texttt{Autor} \\
+\textbf{publicadoEn} & Asocia una publicación con el foro editorial correspondiente. & \texttt{Publicacion} & \texttt{RevistaConferencia} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Instancias (Individuos)}
+Para validar el sistema con datos reales de la Dra. Mireya Tovar Vidal, se registraron las siguientes 5 publicaciones iniciales:
+\begin{enumerate}
+    \item \textbf{j64} (\texttt{ArticuloJournal}): ``Comparative Analysis of Machine Learning and Deep Learning Models for Harassment and Discrimination Detection in Text'' - Año: 2026 - Venue: ``Computación y Sistemas (CyS)'' - Autores: ``Ana Laura Lezama Sánchez'', ``Mireya Tovar Vidal'' - Páginas: ``1-15''.
+    \item \textbf{j63} (\texttt{ArticuloJournal}): ``Evaluation of GRU with Attention and DistilBERT in Text Classification Tasks'' - Año: 2026 - Venue: ``Int. J. Comb. Optim. Probl. Informatics'' - Autores: ``Ana Laura Lezama Sánchez'', ``Mireya Tovar Vidal'' - Páginas: ``55-61''.
+    \item \textbf{j62} (\texttt{ArticuloJournal}): ``Detection of Depression Using Depression Indicators'' - Año: 2025 - Venue: ``Computación y Sistemas (CyS)'' - Autores: ``Erick Barrios González'', ``Mireya Tovar Vidal'', ``Meliza Contreras González'' - Páginas: ``135-143''.
+    \item \textbf{c42} (\texttt{ArticuloConferencia}): ``Synthetic Corpus of Emotions for Detection of Depression in Social Networks'' - Año: 2025 - Venue: ``MCPR 2025'' - Autores: ``Erick Barrios González'', ``Mireya Tovar Vidal'', ``María Teresa Torrijos Muñoz'' - Páginas: ``133-143''.
+    \item \textbf{c41} (\texttt{ArticuloConferencia}): ``Multi-label Classification of Texts on Harassment and Discrimination with Neural Networks'' - Año: 2025 - Venue: ``MCPR 2025'' - Autores: ``Ana Laura Lezama Sánchez'', ``Mireya Tovar Vidal'' - Páginas: ``165-174''.
+\end{enumerate}
+
+\subsection{Diagrama de la ontología}
+\begin{figure}[htbp]
+\centering
+% Agregue aquí la imagen del diagrama de su ontología
+% \includegraphics[width=0.9\columnwidth]{ruta/a/su/imagen.png}
+\vspace{4cm} % Espacio provisional para la imagen
+\caption{Diagrama de la ontología generada (Mermaid).}
+\label{fig_diagrama_ontologia}
+\end{figure}
+
+\section{Resultados}
+La validación funcional se realizó traduciendo las preguntas de competencia en consultas SPARQL ejecutadas directamente sobre el motor simulado de la aplicación, obteniendo resultados consistentes con la base de conocimiento cargada en OWL.
+
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  breaklines=true,
+  frame=single,
+  captionpos=b,
+  showstringspaces=false
+}
+
+\textbf{PC1: Listado de publicaciones y su respectivo año}
+\begin{lstlisting}[language=SQL]
+PREFIX : <http://www.semanticweb.org/ontologies/dblp#>
+SELECT ?titulo ?año
+WHERE {
+  ?x rdf:type :Publicacion .
+  ?x :titulo ?titulo .
+  ?x :año ?año .
+}
+\end{lstlisting}
+
+\textbf{PC2: Relación de artículos científicos y sus autores}
+\begin{lstlisting}[language=SQL]
+PREFIX : <http://www.semanticweb.org/ontologies/dblp#>
+SELECT ?titulo ?nombreAutor
+WHERE {
+  ?x rdf:type :Publicacion .
+  ?x :titulo ?titulo .
+  ?x :tieneAutor ?autor .
+  ?autor :nombre ?nombreAutor .
+}
+\end{lstlisting}
+
+\textbf{PC3: Publicaciones registradas y sus revistas o congresos de procedencia (Venues)}
+\begin{lstlisting}[language=SQL]
+PREFIX : <http://www.semanticweb.org/ontologies/dblp#>
+SELECT ?titulo ?nombreVenue
+WHERE {
+  ?x rdf:type :Publicacion .
+  ?x :titulo ?titulo .
+  ?x :publicadoEn ?venue .
+  ?venue :nombre ?nombreVenue .
+}
+\end{lstlisting}
+
+\textbf{PC4: Artículos publicados recientemente (Después del año 2025)}
+\begin{lstlisting}[language=SQL]
+PREFIX : <http://www.semanticweb.org/ontologies/dblp#>
+SELECT ?titulo ?año
+WHERE {
+  ?x rdf:type :Publicacion .
+  ?x :titulo ?titulo .
+  ?x :año ?año .
+  FILTER (?año > 2025)
+}
+\end{lstlisting}
+
+\textbf{PC5: Listado consolidado de todos los autores y coautores registrados}
+\begin{lstlisting}[language=SQL]
+PREFIX : <http://www.semanticweb.org/ontologies/dblp#>
+SELECT ?nombreAutor
+WHERE {
+  ?autor rdf:type :Autor .
+  ?autor :nombre ?nombreAutor .
+}
+\end{lstlisting}
+
+\textbf{PC6: Artículos y años de publicación filtrados por un autor en particular}
+\begin{lstlisting}[language=SQL]
+PREFIX : <http://www.semanticweb.org/ontologies/dblp#>
+SELECT ?titulo ?año
+WHERE {
+  ?x rdf:type :Publicacion .
+  ?x :titulo ?titulo .
+  ?x :año ?año .
+  ?x :tieneAutor ?autor .
+  ?autor :nombre "Ana Laura Lezama Sánchez" .
+}
+\end{lstlisting}
+
+\textbf{PC7: Coautores que han colaborado con un autor específico y las publicaciones correspondientes}
+\begin{lstlisting}[language=SQL]
+PREFIX : <http://www.semanticweb.org/ontologies/dblp#>
+SELECT ?coautor ?publicacion
+WHERE {
+  ?x rdf:type :Publicacion .
+  ?x :titulo ?publicacion .
+  ?x :tieneAutor ?autor1 .
+  ?autor1 :nombre "Mireya Tovar Vidal" .
+  ?x :tieneAutor ?autor2 .
+  ?autor2 :nombre ?coautor .
+  FILTER (?coautor != "Mireya Tovar Vidal")
+}
+\end{lstlisting}
+
+\section{Imágenes del Sistema}
+
+(Las capturas de pantalla de la interfaz web, incluyendo la visualización de la tabla de publicaciones DBLP y la ejecución de las consultas SPARQL correspondientes, pueden incorporarse en esta sección para el reporte final).
+
+\begin{figure}[htbp]
+\centering
+% Agregue aquí la captura de pantalla de la interfaz principal web
+% \includegraphics[width=\columnwidth]{ruta/a/su/imagen1.png}
+\vspace{4cm} % Espacio provisional para la imagen
+\caption{Interfaz web de gestión de publicaciones (Panel Principal).}
+\label{fig_interfaz_principal}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+% Agregue aquí la captura de pantalla de la validación y ejecución de SPARQL
+% \includegraphics[width=\columnwidth]{ruta/a/su/imagen2.png}
+\vspace{4cm} % Espacio provisional para la imagen
+\caption{Ejecución de consultas SPARQL y visualización de resultados.}
+\label{fig_ejecucion_sparql}
+\end{figure}
+
+\section{Disponibilidad del Código}
+El código fuente de la aplicación, incluyendo la interfaz en React, el servidor de la API en Node.js y el archivo ontológico OWL, se encuentra disponible para su consulta y ejecución en el siguiente repositorio de GitHub: \url{https://github.com/tu-usuario/tu-repositorio-act8}.
+
+\section{Conclusiones}
+La transición de un esquema tradicional de inventario comercial a una ontología adaptada a los estándares académicos de indexación bibliográfica (DBLP) demuestra la versatilidad de la ingeniería ontológica para estructurar cualquier dominio del conocimiento. Mediante OWL 2, se logró una categorización limpia y una formalización robusta de la trayectoria científica de la investigadora, permitiendo un cruce rápido de coautores y venues a través de SPARQL. La sincronización automática en tiempo real del backend en NodeJS con el archivo \texttt{.owl} final garantiza que los investigadores puedan alimentar la plataforma y exportar inmediatamente el modelo consolidado para su análisis exhaustivo en razonadores externos.
+
+\begin{thebibliography}{99}
+
+\bibitem{ref:noy}
+N.~F. Noy y D.~L. McGuinness, \emph{Ontology Development 101: A Guide to Creating Your First Ontology}. Stanford University, 2001.
+
+\bibitem{ref:w3c}
+W3C Semantic Web Activity, \emph{OWL 2 Web Ontology Language Document Overview}, 2026. [Online]. Available: \url{http://www.w3.org/TR/owl2-overview/}
+
+\bibitem{ref:horridge}
+M.~Horridge, \emph{A Practical Guide To Building OWL Ontologies Using Protégé 4}. University of Manchester, 2011.
+
+\end{thebibliography}
+
+\end{document}
